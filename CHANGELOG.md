@@ -6,7 +6,7 @@ Neueste Änderungen stehen oben.
 - Neue Datei `vorlesungen.js`: Im Fach Logistik steht oben jetzt „Klausur: Vorlesung 1 bis 5“ mit 25 Lernzielen. Jedes Lernziel geht in drei Schritten: Verstehen (Erklärung und Denkfrage), Lernkarten mit „Warum?“, Aufgaben. Dazu „Wiederholen“, „Gemischt üben“ und „Nachschlagen“ mit Suche. Adressen: `#vl/...`.
 - Neue Datei `aufgaben.js`: sieben Aufgabentypen (zuordnen, mehrere richtige, eine richtige, Reihenfolge, rechnen, offene Frage mit Punkteraster wie in der Klausur, Tour auf der Karte planen).
 - Neue Datei `touren.js`: Rechenaufgaben mit immer neuen Zahlen und die Verfahren Nächster Nachfolger, Sweep und Savings mit Lösungsweg.
-- Neue Dateien `data/logistik-vl01.json` bis `vl05.json`: 55 Lernkarten und 56 Aufgaben. Texte selbst formuliert, Übungen und Zahlen selbst erstellt, weil die Seite öffentlich ist.
+- Neue Dateien `data/logistik-vl01.json` bis `vl05.json`: 55 Lernkarten und 56 Aufgaben. Texte selbst formuliert, Übungen und Zahlen selbst erstellt, weil die Seite öffentlich ist. Mit den Folien abgeglichen: Zu ähnliche Sätze sind umformuliert, nur Fachbegriffe stehen gleich da.
 - `bilder.js`: 12 neue, selbst entworfene Bilder zu den Lernzielen (Namen beginnen mit `vl_`).
 - `app.js`: Vorlesungen angebunden, Fachseite zeigt sie über den Paketen. `data/faecher.json`: Logistik zählt jetzt bis zur Klausur am 29.01.2027. Der Kurztest mit allen 92 Begriffen bleibt unverändert darunter.
 - Lernfortschritt: Alte Daten bleiben, wie sie sind. Neue Karten stehen unter `logistik:vl…` im selben Speicher, dazu kommt ein eigener Teil `vorlesung` (gelesen, Datum der letzten Antwort, eigene Texte).

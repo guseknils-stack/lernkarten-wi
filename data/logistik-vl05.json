@@ -59,7 +59,7 @@
    "titel": "D-I-Diagramm",
    "stufe": "Anwendung",
    "verstehen": {
-    "text": "<p>D steht für Distanz, I für Intensität (Menge). Die Idee: <b>Große Mengen über weite Strecken sind teuer.</b> Das Diagramm zeigt dir, wo das passiert.</p><ol><li>x-Achse = Menge, y-Achse = Entfernung.</li><li>Jede Verbindung als Punkt eintragen und beschriften.</li><li>In vier Felder teilen und auswerten.</li></ol>",
+    "text": "<p>D steht für Distanz, I für Intensität (Menge). Die Idee: <b>Viel Ware auf langen Wegen kostet viel Geld.</b> Das Diagramm zeigt dir, wo das passiert.</p><ol><li>x-Achse = Menge, y-Achse = Entfernung.</li><li>Jede Verbindung als Punkt eintragen und beschriften.</li><li>In vier Felder teilen und auswerten.</li></ol>",
     "bild": "vl_di",
     "bildtext": "Rechts oben fängst du an",
     "denkfrage": "Ein Punkt liegt links oben: weit weg, aber kleine Menge. Warum ist er weniger dringend?",
@@ -78,7 +78,7 @@
      "antwort": [
       "<b>Rechts oben:</b> viel und weit, sehr relevant",
       "<b>Links unten:</b> wenig und nah, weniger relevant",
-      "<b>Die anderen zwei:</b> nur bei besonders extremen Werten anschauen"
+      "<b>Die anderen zwei:</b> nur wichtig, wenn ein Wert ungewöhnlich groß ist"
      ],
      "warum": "Menge mal Entfernung ist die Transportleistung aus VL 2. Rechts oben ist sie am größten.°",
      "quelle": "VL 5, Folie 15"

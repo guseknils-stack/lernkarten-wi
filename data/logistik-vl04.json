@@ -16,9 +16,9 @@
     {
      "frage": "Was ist das Ziel der Distributionslogistik?",
      "antwort": [
-      "Güter so beim Kunden bereitstellen, dass",
-      "<b>Lieferzusagen eingehalten</b> werden (Make-to-Order) bzw.",
-      "<b>erwartete Nachfragen befriedigt</b> werden (Make-to-Stock)"
+      "Der Kunde bekommt, was er erwarten darf:",
+      "<b>Make-to-Order:</b> Ware zum versprochenen Termin, also die Lieferzusage halten",
+      "<b>Make-to-Stock:</b> genug Ware auf Vorrat, also die erwartete Nachfrage decken"
      ],
      "warum": "Order = es gibt schon einen Kunden mit Zusage. Stock = es gibt nur eine Erwartung.",
      "quelle": "VL 4, Folie 8"
@@ -56,7 +56,7 @@
      "frage": "<p>Ein Kunde bestellt eine Sondermaschine mit festem Liefertermin. Woran misst sich die Distributionslogistik?</p>",
      "optionen": [
       ["Die Lieferzusage wird eingehalten.", "Das ist Make-to-Order: Erst die Bestellung, dann die Fertigung. Es zählt die Zusage."],
-      ["Die erwartete Nachfrage wird befriedigt.", "Das wäre Make-to-Stock. Hier gibt es keine Erwartung, sondern einen konkreten Auftrag."],
+      ["Die erwartete Nachfrage ist gedeckt.", "Das wäre Make-to-Stock. Hier gibt es keine Erwartung, sondern einen konkreten Auftrag."],
       ["Es liegen genug Maschinen auf Vorrat.", "Eine Sondermaschine legt man nicht auf Vorrat."]
      ],
      "quelle": "Nach VL 4, Folie 8"
@@ -98,7 +98,7 @@
     },
     {
      "frage": "Selektive Bevorratung und selektive Belieferung: Von wo kommt die Ware direkt zum Kunden?",
-     "antwort": ["Selektive <b>Bevorratung</b>: direkt vom <b>Zentrallager</b>", "Selektive <b>Belieferung</b>: direkt vom <b>Werk</b>"],
+     "antwort": ["Bei selektiver <b>Bevorratung</b> kommt sie aus dem <b>Zentrallager</b>", "Bei selektiver <b>Belieferung</b> kommt sie gleich aus dem <b>Werk</b>"],
      "warum": "Bevorratung braucht einen Vorrat, also ein Lager. Belieferung geht am Lager vorbei.",
      "quelle": "VL 4, Folie 21"
     }
@@ -149,7 +149,7 @@
      "antwort": [
       "<b>Direktnetz:</b> alle direkt verbunden, kein Umschlag",
       "<b>Hub-and-Spoke:</b> einstufig, alles über einen Hub",
-      "<b>Regional-Hub:</b> zweistufig, über zwei Hubs",
+      "<b>Regional-Hub:</b> zwei Stufen, die Ware wird also zweimal umgeschlagen",
       "<b>Feeder-Hub:</b> dreistufig",
       "<b>Gemischt:</b> in der Praxis am häufigsten"
      ],
@@ -180,11 +180,11 @@
       "Gemischt"
      ],
      "eintraege": [
-      ["Sendungen laufen über zwei Hubs.", 2],
+      ["Jede Sendung wird zweimal umgeschlagen.", 2],
       ["Kein Umschlag, jedes Lager ist mit jedem verbunden.", 0],
       ["Dreistufige Struktur.", 3],
       ["Ein zentraler Punkt, keine Verbindung der Lager untereinander.", 1],
-      ["Häufigste Variante in der Praxis.", 4]
+      ["Das findet man in echten Firmen am meisten.", 4]
      ],
      "quelle": "VL 4, Folie 22–24"
     }
@@ -204,22 +204,22 @@
    "karten": [
     {
      "frage": "Was ist Cross-Docking, und was bringt es?",
-     "antwort": ["Lagerfreies Verteilkonzept, reiner Umschlag von LKW zu LKW", "Ziel: weniger <b>Lagerstufen</b>, dadurch weniger <b>Bestände</b> und kürzere <b>Durchlaufzeit</b>"],
+     "antwort": ["Verteilen ohne Lager: Die Ware geht gleich vom einen LKW in den anderen", "Eine <b>Lagerstufe</b> fällt weg. Das senkt die <b>Bestände</b> und verkürzt die <b>Durchlaufzeit</b>"],
      "warum": "Wie Umsteigen am Bahnhof: Niemand übernachtet dort.",
      "quelle": "VL 4, Folie 25"
     },
     {
      "frage": "Ein- und zweistufiges Cross-Docking: Wo liegt der Unterschied?",
-     "antwort": ["<b>Einstufig:</b> Der Hersteller kommissioniert, verpackt und etikettiert schon je Endempfänger", "<b>Zweistufig (Transshipment):</b> Ware kommt sortenrein an, kommissioniert wird im Cross-Dock"],
+     "antwort": ["<b>Einstufig:</b> Der Hersteller liefert fertig gepackt und beschriftet für jeden einzelnen Endempfänger", "<b>Zweistufig (Transshipment):</b> Ware kommt sortenrein an, kommissioniert wird im Cross-Dock"],
      "warum": "Zähl die Arbeit im Cross-Dock: nur zusammenführen (einstufig) oder erst kommissionieren, dann zusammenführen (zweistufig).",
      "quelle": "VL 4, Folie 26"
     },
     {
      "frage": "Welche drei Voraussetzungen braucht Cross-Docking?",
      "antwort": [
-      "Zuverlässige Planung",
-      "Zuverlässige Transporte",
-      "Hoher Umschlag in kurzer Zeit"
+      "Die <b>Planung</b> muss stimmen",
+      "Die <b>Transporte</b> müssen pünktlich sein",
+      "Das Cross-Dock muss in kurzer Zeit <b>viel umschlagen</b> können"
      ],
      "warum": "Ohne Lager gibt es nichts, was Fehler auffängt. Also muss alles pünktlich und schnell sein.",
      "quelle": "VL 4, Folie 25"
@@ -243,7 +243,7 @@
      "typ": "offen",
      "punkte": 5,
      "frage": "<p>Eine Supermarktkette möchte ihr Zentrallager durch ein Cross-Dock ersetzen. Vergleichen Sie ein- und zweistufiges Cross-Docking (3 P) und nennen Sie zwei Voraussetzungen, die erfüllt sein müssen (2 P).</p>",
-     "musterloesung": "<table><thead><tr><th></th><th>Einstufig</th><th>Zweistufig</th></tr></thead><tbody><tr><td><b>Anlieferung</b></td><td>vorkommissioniert je Filiale</td><td>sortenrein</td></tr><tr><td><b>Wer kommissioniert je Filiale?</b></td><td>Hersteller</td><td>Cross-Dock</td></tr><tr><td><b>Arbeit im Cross-Dock</b></td><td>nur zusammenführen</td><td>kommissionieren, verpacken, etikettieren</td></tr></tbody></table><p><b>Voraussetzungen (zwei genügen):</b> zuverlässige Planung, zuverlässige Transporte, hoher Umschlag in kurzer Zeit.</p>",
+     "musterloesung": "<table><thead><tr><th></th><th>Einstufig</th><th>Zweistufig</th></tr></thead><tbody><tr><td><b>Anlieferung</b></td><td>vorkommissioniert je Filiale</td><td>sortenrein</td></tr><tr><td><b>Wer kommissioniert je Filiale?</b></td><td>Hersteller</td><td>Cross-Dock</td></tr><tr><td><b>Arbeit im Cross-Dock</b></td><td>nur zusammenführen</td><td>kommissionieren, verpacken, etikettieren</td></tr></tbody></table><p><b>Voraussetzungen (zwei genügen):</b> verlässliche Planung, pünktliche Transporte, viel Umschlag in wenig Zeit.</p>",
      "raster": [
       ["Anlieferung gegenübergestellt", 1],
       ["Ort der Kommissionierung gegenübergestellt", 1],

@@ -45,7 +45,7 @@
      ],
      "eintraege": [
       ["„Nennen Sie die logistischen Kernprozesse.“", 0],
-      ["„Erläutern Sie den Unterschied zwischen …“", 1],
+      ["„Worin unterscheiden sich A und B? Erläutern Sie.“", 1],
       ["„Erstellen Sie eine Tour mit dem Savings-Verfahren.“", 2],
       ["„Begründen Sie, warum …“", 1],
       ["„Berechnen Sie die Transportleistung.“", 2]
@@ -286,7 +286,7 @@
     {
      "frage": "Drei Argumente: Warum ist Logistik so bedeutend?",
      "antwort": [
-      "<b>Volkswirtschaft:</b> drittgrößter Wirtschaftsbereich, über 3 Mio. Beschäftigte",
+      "<b>Volkswirtschaft:</b> Nur zwei Bereiche der deutschen Wirtschaft sind größer, mehr als 3 Mio. Menschen arbeiten in der Logistik",
       "<b>Kosten:</b> etwa 3,5 bis 8,7 % des Umsatzes, je nach Branche",
       "<b>Wettbewerb:</b> schnelle, flexible Lieferung bringt Vorteile (Zara)"
      ],

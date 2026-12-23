@@ -23,7 +23,7 @@
      "frage": "Verkehrsmittel oder Verkehrsträger: Was ist was? Und welcher Sonderfall ist beides?",
      "antwort": [
       "<b>Verkehrsmittel</b> (= Transportmittel): das Fahrzeug, z. B. LKW, Zug, Schiff",
-      "<b>Verkehrsträger:</b> der Weg, z. B. Straße, Schiene, Fluss, Meer, Luft",
+      "<b>Verkehrsträger:</b> der Weg, z. B. Straße, Schiene, Wasser oder Luft",
       "Sonderfall: die <b>Pipeline</b> ist beides in einem"
      ],
      "warum": "Der Träger „trägt“ das Fahrzeug. Die Straße trägt den LKW.",
@@ -70,7 +70,7 @@
      "antwort": [
       "<b>Stückgut:</b> bleibt in Form, als eine Einheit handhabbar (Karton)",
       "<b>Schüttgut:</b> verändert die Gestalt, körnig oder staubförmig (Sand)",
-      "<b>Flüssigkeiten und Gase:</b> Stoffeigenschaften beachten (Tankwagen)"
+      "<b>Flüssigkeiten und Gase:</b> brauchen ein Gefäß, das zum Stoff passt (Tankwagen)"
      ],
      "warum": "Frag dich: Was passiert, wenn ich es ohne Behälter auf den Boden stelle?",
      "quelle": "VL 2, Folie 13"
@@ -255,7 +255,7 @@
    "stufe": "Anwendung",
    "verstehen": {
     "text": "<p>Geh immer gleich vor:°</p><ol><li><b>Herauslesen:</b> Entfernung, Menge, Eile, Warenwert, Gleis oder Hafen?</li><li><b>Ausschließen:</b> Kein Hafen, kein Schiff. Zu wenig Menge, keine Bahn.</li><li><b>Abwägen:</b> Zeit gegen Kosten.</li><li><b>Kette bauen:</b> Vor- und Nachlauf fast immer per LKW.</li><li><b>Begründen.</b></li></ol>",
-    "denkfrage": "Nur etwa 2 % der Warenbewegungen laufen per Flugzeug, aber über ein Drittel des Warenwerts. Was sagt dir das?",
+    "denkfrage": "Flugzeuge bewegen nur etwa 2 % der Waren. Gemessen am Wert ist es aber mehr als ein Drittel. Was sagt dir das?",
     "antwort": "Geflogen wird fast nur, was <b>wertvoll oder eilig</b> ist. Bei teurer Ware fallen die hohen Frachtkosten kaum ins Gewicht.°",
     "quelle": "VL 2, Folie 33–43"
    },
@@ -275,8 +275,8 @@
     {
      "frage": "Ab wann lohnt sich die Bahn?",
      "antwort": [
-      "Ab <b>30 bis 35 LKW-Einheiten</b>",
-      "Bei Hauptläufen ab <b>300 km</b>",
+      "Wenn genug Ware für <b>30 bis 35 LKW</b> zusammenkommt",
+      "Wenn der Hauptlauf mindestens <b>300 km</b> lang ist",
       "Gleisanschluss nötig, sonst muss die Lücke überbrückt werden"
      ],
      "warum": "Ein ganzer Zug muss erst voll werden, und das Umladen am Anfang und Ende kostet. Das lohnt nur bei viel Ware und langer Strecke.°",

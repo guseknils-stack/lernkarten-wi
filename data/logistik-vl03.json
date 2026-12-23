@@ -9,7 +9,7 @@
    "verstehen": {
     "text": "<p>Frag bei jedem Papier: <b>Wer will das sehen, und wozu?</b></p><ul><li>Der <b>Zoll</b> will Geld: zollrechtliche Dokumente.</li><li>Der <b>Staat</b> will erlauben oder verbieten: außenwirtschaftsrechtliche Dokumente.</li><li>Die <b>Geschäftspartner</b> wollen abwickeln: Handelsdokumente, also Begleitpapiere (Rechnung, Packliste) und Versanddokumente (Frachtbrief).</li></ul>",
     "denkfrage": "Commercial Invoice und Pro-forma-Invoice können fast gleich aussehen. Warum braucht man trotzdem beide?",
-    "antwort": "Die <b>Commercial Invoice</b> ist die echte Rechnung, der Käufer muss zahlen. Die <b>Pro-forma-Invoice</b> kommt vorher, in der Angebotsphase. Sie löst keine Zahlung aus, hilft aber zum Beispiel beim Antrag auf eine Importlizenz.",
+    "antwort": "Die <b>Commercial Invoice</b> ist die echte Rechnung, der Käufer muss zahlen. Die <b>Pro-forma-Invoice</b> gibt es schon vorher, solange noch verhandelt wird. Sie löst keine Zahlung aus, hilft aber zum Beispiel beim Antrag auf eine Importlizenz.",
     "quelle": "VL 3, Folie 6, 14–19"
    },
    "karten": [
@@ -97,7 +97,7 @@
    "verstehen": {
     "text": "<p>Zwei Firmen aus zwei Ländern schließen einen Vertrag. Jede hat andere Gewohnheiten. Damit später niemand streitet, nutzen sie eine gemeinsame Kurzsprache: die <b>Incoterms</b>.</p><p>Ein Kürzel wie „FCA Hamburg“ klärt drei Dinge: <b>Pflichten</b> (wer macht was), <b>Kosten</b> (wer zahlt bis wohin) und <b>Risiko</b> (wer trägt den Schaden).</p>",
     "denkfrage": "Incoterms sind kein Gesetz. Warum halten sich trotzdem alle daran?",
-    "antwort": "Sie gelten, weil Käufer und Verkäufer sie <b>im Kaufvertrag vereinbaren</b>. Danach sind sie bindend. Die Nutzung ist freiwillig, aber üblich, weil sie Missverständnisse und Rechtsstreit vermeidet.",
+    "antwort": "Beide Seiten schreiben sie <b>in den Kaufvertrag</b>. Ab dann sind sie bindend. Die Nutzung ist freiwillig, aber üblich, weil sie Missverständnisse und Rechtsstreit vermeidet.",
     "quelle": "VL 3, Folie 23–26"
    },
    "karten": [
@@ -180,7 +180,7 @@
     {
      "frage": "Erkläre EXW, FCA und DDP in je einem Satz.",
      "antwort": [
-      "<b>EXW</b> (Ex Works): Der Käufer organisiert den kompletten Transport und alle Formalitäten.",
+      "<b>EXW</b> (Ex Works): Der Verkäufer stellt die Ware nur bereit, um alles Weitere kümmert sich der Käufer.",
       "<b>FCA</b> (Free Carrier): Der Verkäufer verpackt, macht die Exportanmeldung und übergibt an den Frachtführer.",
       "<b>DDP</b> (Delivery Duty Paid): Der Verkäufer trägt alles bis zum Kunden, auch Zoll."
      ],
@@ -255,7 +255,7 @@
      "frage": "Was machen 1PL, 2PL, 3PL und 4PL?",
      "antwort": [
       "<b>1PL:</b> Transport",
-      "<b>2PL:</b> Transport, Umschlag, Lagerung (TUL)",
+      "<b>2PL:</b> fährt, schlägt um und lagert (kurz TUL)",
       "<b>3PL:</b> Kontraktlogistik, TUL plus Mehrwertdienste (Verpacken, Montage, Rechnungsstellung)",
       "<b>4PL:</b> plant und steuert die ganze Kette, ohne eigene Ressourcen"
      ],
@@ -311,17 +311,17 @@
    "verstehen": {
     "text": "<p>Denk an dich selbst: Warum bringst du dein Auto in die Werkstatt? Weil es nicht dein Beruf ist, weil die Werkstatt mehr davon versteht und weil sie es günstiger hinbekommt. Genau so denken Hersteller über Logistik.</p>",
     "denkfrage": "Was passiert laut Vorlesung, wenn ein Hersteller Logistik nur nebenbei macht?",
-    "antwort": "Die Prozesse sind häufig nicht optimal und voller Verschwendung. Die Folgen: hohe Kosten, lange Lieferzeiten, schlechte Termintreue und hohe Bestände.",
+    "antwort": "Die Abläufe sind oft schlecht eingespielt, und es steckt viel Verschwendung darin. Das merkt man an vier Stellen: Es kostet zu viel, es dauert zu lange, es kommt unpünktlich, und im Lager liegt zu viel.",
     "quelle": "VL 3, Folie 34"
    },
    "karten": [
     {
      "frage": "Drei Gründe: Warum setzen Unternehmen auf Logistikdienstleister?",
      "antwort": [
-      "Logistik ist <b>kein Kerngeschäft</b> und keine Kernkompetenz",
+      "Die Firma verdient ihr Geld mit etwas anderem, Logistik gehört <b>nicht zum Kerngeschäft</b>",
       "<b>Spezialwissen</b> ist nötig",
       "Das <b>Lohnniveau</b> ist beim LDL häufig niedriger (Tarifstruktur)",
-      "Ergebnis: oft günstiger und zuverlässiger, Trend zum Outsourcing"
+      "Ergebnis: Der Dienstleister macht es oft billiger und pünktlicher, deshalb lagern viele Firmen aus (Outsourcing)"
      ],
      "warum": "Das Werkstatt-Bild: nicht mein Beruf, die können es besser, die sind günstiger.",
      "quelle": "VL 3, Folie 34"
