@@ -2,15 +2,13 @@
 
 Kostenlose Karteikarten-Web-App (PWA) fürs Studium. Läuft offline und lässt sich auf dem iPhone über Safari → Teilen → „Zum Home-Bildschirm“ installieren.
 
-- **Fächer** stehen in `data/faecher.json`, die Karten pro Fach in `data/<fach>.json`.
+- **Fächer** stehen in `data/faecher.json`. Zurzeit: Logistik (Vorbereitung auf die Klausur) und Python-Grundlagen.
 - **Lernfortschritt** wird nur lokal im Browser gespeichert (localStorage).
-- **PaukBär:** Sein Trainingsfortschritt steigt pro Trainingstag (Tagesziel: 15 Minuten Lernzeit am Tag, alle Fächer zusammen) um 1, bis er nach 22 Tagen voll entwickelt ist. Ein verpasster Tag kostet 3 (nicht unter 0), danach 1 pro Tag bis -10 (dann ist er krank). Dazu gibt es eine goldene Sonnenbrille bei der Hälfte grüner Pakete und eine Goldkette, wenn alle Pakete grün sind. Der **Trainingskalender** zeigt trainierte und verpasste Tage.
-- **Schwerpunkte und Fehler-Test:** Falsche Begriffe kommen in den Karteikarten öfter dran, die Seite „Schwerpunkte“ listet sie pro Paket, der Fehler-Test fragt nur sie ab.
-- **Bilder** sind in `bilder.js` als SVG gezeichnet. Eine Karte zeigt ein Bild, wenn sie das Feld `bild` hat.
+- **PaukBär:** Sein Trainingsfortschritt steigt pro Trainingstag (Tagesziel: 15 Minuten Lernzeit am Tag, alle Fächer zusammen) um 1, bis er nach 22 Tagen voll entwickelt ist. Ein verpasster Tag kostet 3 (nicht unter 0), danach 1 pro Tag bis -10 (dann ist er krank). Dazu gibt es eine goldene Sonnenbrille, wenn die Hälfte der Lernziele grün ist, und eine Goldkette, wenn alle grün sind. Wer beides schon im früheren Kurztest verdient hat, behält es. Der **Trainingskalender** zeigt trainierte und verpasste Tage.
+- **Bilder** sind in `bilder.js` als SVG gezeichnet. Ein Lernziel zeigt ein Bild, wenn unter `verstehen` das Feld `bild` steht.
 - **Vorlesungen für die Klausur** (`vorlesungen.js`): Im Fach Logistik gibt es pro Vorlesung Lernziele mit drei Schritten: Verstehen, Lernkarten, Aufgaben. „Wiederholen“ zeigt Karten nach 1, 4 und 10 Tagen wieder.
-- **Karten** haben optional ein Feld `frage` (was vorne steht, z. B. nur die Abkürzung) und `mc` (schwere Wissensfrage: `frage`, `optionen` mit der richtigen Antwort an erster Stelle, `erklaerung`).
 
-Ein neues Fach anlegen: eine neue JSON-Datei nach dem Muster von `data/logistik.json` anlegen und in `data/faecher.json` eintragen.
+Ein neues Fach anlegen: das Fach in `data/faecher.json` eintragen, eine eigene JavaScript-Datei nach dem Muster von `vorlesungen.js` oder `python.js` anlegen und in `app.js` anbinden (`fachSeite` und `route`).
 
 ## Neue Vorlesung ergänzen
 

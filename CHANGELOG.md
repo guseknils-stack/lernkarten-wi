@@ -2,6 +2,15 @@
 
 Neueste Änderungen stehen oben.
 
+## 2026-12-23 – Vokabeltest entfernt, Logistik ist jetzt nur noch Klausur
+- `app.js`: Der Kurztest vom 27.11.2026 ist weg: Pakete, Karteikarten mit Tippen, Quiz, Probetest, Schwerpunkte und Fehler-Test. Die Datei ist dadurch weniger als halb so lang.
+- `data/logistik.json`: Die 92 Begriffe sind entfernt, übrig ist die Liste der Vorlesungen. Wer die Begriffe wieder braucht, findet sie in Git im Commit `f21588d`.
+- `vorlesungen.js`: Neue Startseite für Logistik mit Tagen bis zur Klausur, „Wiederholen“ und „Weiter“ oben und allen Vorlesungen darunter (`weiterKasten`, `uebersicht`).
+- Bär: Statt „Pakete grün“ zeigt die Startseite geschaffte Lernziele. Brille gibt es für die Hälfte der Lernziele, Goldkette für alle. Was im Kurztest schon verdient war, bleibt (`KURZTEST_PAKETE`). Ist das Tagesziel geschafft, sagt der Bär das jetzt immer.
+- Lernfortschritt: Auf dem Gerät wird nichts gelöscht, Serie und Trainingstage bleiben.
+- `bilder.js`: Die alten Zeichnungen bleiben, sie passen zu späteren Vorlesungen (z. B. Lager). `style.css`: nicht mehr benutzte Stile entfernt. `sw.js`: Cache-Version auf v18. `README.md` und `CLAUDE.md` angepasst.
+- Warum: Der Vokabeltest ist vorbei, Nils bereitet sich jetzt auf die Logistik-Klausur vor.
+
 ## 2026-12-23 – Tagesziel: 15 Minuten lernen, egal in welchem Fach
 - `app.js`: Neuer Abschnitt „Lernzeit“. Die App misst die Lernzeit pro Tag über alle Fächer zusammen. Ab `TAGESZIEL_MINUTEN` = 15 zählt der Tag als Trainingstag. Das ersetzt die alte Regel „10 richtige Karten“.
 - Gezählt wird auf allen Lernseiten (auch auf neuen, ohne Zusatzcode). Nicht gezählt wird auf den Übersichten (`OHNE_LERNZEIT`), wenn die App im Hintergrund oder das Handy gesperrt ist und wenn `PAUSE_NACH_MINUTEN` = 5 lang nichts getippt oder gescrollt wurde. Die Grenze ist großzügig, damit Rechnen auf Papier zählt.

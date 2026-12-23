@@ -1,4 +1,4 @@
-// PaukBär – der Bereich "Klausur: Vorlesungen" im Fach Logistik.
+// PaukBär – das Fach Logistik (Vorbereitung auf die Klausur).
 // Aufbau: Vorlesung -> Lernziele -> je Lernziel erst Verstehen, dann Lernkarten, dann Aufgaben.
 // Dazu Wiederholen (was heute fällig ist), Gemischt üben und Nachschlagen.
 //
@@ -56,7 +56,7 @@ const eintrag = (x) => W.S.karten[`${FACH}:${x.id}`];
 const stufe = (x) => eintrag(x)?.stufe ?? 0;
 const gesehen = (x) => !!eintrag(x);
 const gelesen = (lz) => !!stand().gelesen[lz.id];
-// Karten sitzen wie beim Kurztest ab zweimal netto richtig. Aufgaben dauern länger, da reicht einmal gelöst.
+// Karten sitzen ab zweimal netto richtig. Aufgaben dauern länger, da reicht einmal gelöst.
 const karteSitzt = (k) => stufe(k) >= 2;
 const aufgabeGeloest = (a) => stufe(a) >= 1;
 
@@ -91,9 +91,14 @@ const punktliste = (zeilen) => `<ul>${zeilen.map((z) => `<li>${z}</li>`).join(""
 const lernzielTitel = (lz) => `${lz.nr} ${lz.titel}`;
 const mehrzahl = (n, eins, viele) => `${n} ${n === 1 ? eins : viele}`;
 
-// Kasten für die Fachseite (app.js): direkt weiterlernen oder alle Vorlesungen ansehen
-export async function vorlesungsKasten() {
-  const liste = await laden();
+// Für den Bären auf der Startseite: wie viele Lernziele komplett sitzen (grüne Ampel) und wie viele es gibt
+export async function lernzieleGeschafft() {
+  const alle = alleLernziele(await laden());
+  return { geschafft: alle.filter((lz) => ampel([lz]) === "gruen").length, gesamt: alle.length };
+}
+
+// Kasten oben auf der Logistik-Seite: Wiederholen, was fällig ist, oder beim nächsten Lernziel weitermachen
+function weiterKasten(liste) {
   const lz = naechstes(liste), alle = alleLernziele(liste), n = faelligeKarten(liste).length + misslungeneAufgaben(liste).length;
   return `<section class="feld">
       <h3>🎓 Klausur: Vorlesung ${liste[0].nr} bis ${liste.at(-1).nr}</h3>
@@ -101,29 +106,25 @@ export async function vorlesungsKasten() {
       <div class="balken"><span style="width:${prozent(alle)}%"></span></div>
       <div class="abstand"></div>
       ${n ? `<button class="knopf" data-los="vl/wiederholen">🔁 Wiederholen (${n})</button><div class="abstand"></div>` : ""}
-      ${lz ? `<button class="knopf ${n ? "zweit" : ""}" data-los="vl/lernziel/${lz.id}">${alle.some(angefangen) ? "Weiter" : "Los geht’s"}: ${W.esc(lernzielTitel(lz))}</button><div class="abstand"></div>` : ""}
-      <button class="knopf zweit" data-los="vl">Alle Vorlesungen</button>
+      ${lz ? `<button class="knopf ${n ? "zweit" : ""}" data-los="vl/lernziel/${lz.id}">${alle.some(angefangen) ? "Weiter" : "Los geht’s"}: ${W.esc(lernzielTitel(lz))}</button>` : ""}
+      <p class="leise">${n ? "Zuerst wiederholen, dann neuen Stoff." : "Heute ist nichts zu wiederholen."} Karten kommen nach 1, 4 und 10 Tagen von selbst wieder.</p>
     </section>`;
 }
 
-// ---------- Übersicht über alle Vorlesungen ----------
+// ---------- Startseite des Fachs: weiterlernen und alle Vorlesungen ----------
 async function uebersicht() {
-  const liste = await laden();
-  const karten = faelligeKarten(liste).length, aufgaben = misslungeneAufgaben(liste).length;
+  const liste = await laden(), fach = W.fachInfo(FACH);
+  const datum = new Date(fach.testdatum + "T12:00").toLocaleDateString("de-DE", { weekday: "long", day: "numeric", month: "long" });
   W.zeige(`
-    ${W.kopf("🎓 Vorlesungen", `fach/${FACH}`)}
-    <p class="leise" style="margin-top:-6px">Lerne jedes Lernziel in drei Schritten: verstehen, Karten, Aufgaben.</p>
+    ${W.kopf(fach.titel, "start")}
+    <p class="leise" style="margin-top:-6px">${fach.pruefung} am ${datum} · ${W.countdownText(fach.testdatum)}</p>
+    ${weiterKasten(liste)}
     ${liste.map((v) => `<button class="feld fach paket" data-los="vl/${v.nr}">
         <span class="ampel ${ampel(v.lernziele)}"></span>
         <span class="info"><span class="leise">VL ${v.nr}</span><br><span class="titel">${W.esc(v.titel)}</span>
           <div class="balken"><span style="width:${prozent(v.lernziele)}%"></span></div></span>
         <span class="leise">${prozent(v.lernziele)}%</span>
       </button>`).join("")}
-    <section class="feld">
-      <h3>🔁 Wiederholen</h3>
-      <p class="leise">${karten || aufgaben ? `${mehrzahl(karten, "Karte ist", "Karten sind")} heute fällig, ${mehrzahl(aufgaben, "Aufgabe hat", "Aufgaben haben")} noch nicht geklappt.` : "Heute ist nichts fällig. Karten kommen nach 1, 4 und 10 Tagen von selbst wieder."}</p>
-      <button class="knopf" data-los="vl/wiederholen" ${karten || aufgaben ? "" : "disabled"}>Wiederholen</button>
-    </section>
     <button class="knopf zweit" data-los="vl/gemischt">🎲 Gemischt üben (${GEMISCHT_AUFGABEN} Aufgaben)</button>
     <div class="abstand"></div>
     <button class="knopf zweit" data-los="vl/nachschlagen">📖 Nachschlagen</button>
@@ -138,7 +139,7 @@ async function vorlesung(nr) {
   if (!v) return uebersicht();
   const chip = (lz, teil, text, fertig) => `<button class="chip ${fertig ? "an" : ""}" data-los="vl/lernziel/${lz.id}/${teil}">${text}${fertig ? " ✓" : ""}</button>`;
   W.zeige(`
-    ${W.kopf(`VL ${v.nr}: ${v.titel}`, "vl")}
+    ${W.kopf(`VL ${v.nr}: ${v.titel}`, `fach/${FACH}`)}
     <p>${v.kern}</p>
     ${v.lernziele.map((lz) => {
       const k = lz.karten.filter(karteSitzt).length, a = lz.aufgaben.filter(aufgabeGeloest).length;
@@ -253,9 +254,9 @@ async function lernziel(id, teil) {
 
 // Schluss-Seite für Wiederholen und Gemischt üben
 const rundeFertig = () => W.zeige(`
-  ${W.kopf("Runde geschafft! 🎉", "vl")}
+  ${W.kopf("Runde geschafft! 🎉", `fach/${FACH}`)}
   <section class="feld"><p>Stark. Mit Abstand wiederholen bringt mehr als alles auf einmal.</p></section>
-  <button class="knopf" data-los="vl">Zu den Vorlesungen</button>
+  <button class="knopf" data-los="fach/${FACH}">Zu den Vorlesungen</button>
   <div class="abstand"></div>
   <button class="knopf zweit" data-los="start">Zum Bären</button>`);
 
@@ -265,7 +266,7 @@ async function wiederholen() {
   const schritte = [...W.mischen(faelligeKarten(liste)).slice(0, WIEDERHOLEN_KARTEN).map(alsKarte),
     ...W.mischen(misslungeneAufgaben(liste)).slice(0, WIEDERHOLEN_AUFGABEN).map(alsAufgabe)];
   if (!schritte.length) return uebersicht();
-  runde({ titel: "🔁 Wiederholen", zurueck: "vl", schritte, ende: rundeFertig });
+  runde({ titel: "🔁 Wiederholen", zurueck: `fach/${FACH}`, schritte, ende: rundeFertig });
 }
 
 // Gemischt üben: Aufgaben quer durch alles, was schon angefangen ist (am Anfang: alles aus der ersten Vorlesung)
@@ -273,7 +274,7 @@ async function gemischt() {
   const liste = await laden();
   const begonnen = alleLernziele(liste).filter(angefangen);
   const aufgaben = (begonnen.length ? begonnen : liste[0].lernziele).flatMap((lz) => lz.aufgaben);
-  runde({ titel: "🎲 Gemischt üben", zurueck: "vl", schritte: W.mischen(aufgaben).slice(0, GEMISCHT_AUFGABEN).map(alsAufgabe), ende: rundeFertig });
+  runde({ titel: "🎲 Gemischt üben", zurueck: `fach/${FACH}`, schritte: W.mischen(aufgaben).slice(0, GEMISCHT_AUFGABEN).map(alsAufgabe), ende: rundeFertig });
 }
 
 // ---------- Nachschlagen ----------
@@ -282,7 +283,7 @@ async function nachschlagen() {
   const liste = await laden();
   const ohneHtml = (t) => t.replace(/<[^>]+>/g, "");
   W.zeige(`
-    ${W.kopf("📖 Nachschlagen", "vl")}
+    ${W.kopf("📖 Nachschlagen", `fach/${FACH}`)}
     <input class="eingabe" id="suche" type="search" placeholder="Suchen, z. B. Incoterms" autocapitalize="off" spellcheck="false">
     <div class="abstand"></div>
     ${liste.map((v) => `<section class="feld suchgruppe"><h3>VL ${v.nr}: ${W.esc(v.titel)}</h3>

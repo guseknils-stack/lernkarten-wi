@@ -71,10 +71,8 @@ a { color: var(--akzent); }
 .abstand { height: 10px; }
 
 .karteikarte { min-height: 300px; display: flex; flex-direction: column; justify-content: center; text-align: center; }
-.karteikarte .gross { font-size: 56px; }
 .karteikarte .begriff { font-size: 28px; font-weight: 700; margin: 8px 0; }
 .antwort { text-align: left; border-top: 1px solid var(--linie); margin-top: 14px; padding-top: 14px; }
-.antwort .kurz { font-weight: 650; font-size: 19px; margin-bottom: 8px; }
 .quelle { font-size: 13px; color: var(--leise); margin-top: 10px; }
 .badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 99px; background: #fbe9c6; color: #7a5300; margin-top: 8px; }
 .fortschritt { font-size: 14px; color: var(--leise); text-align: center; margin-bottom: 8px; }
@@ -83,7 +81,6 @@ a { color: var(--akzent); }
 .option.richtig { border-color: var(--gruen); background: rgba(47,158,91,.12); }
 .option.falsch { border-color: var(--rot); background: rgba(214,69,69,.1); }
 .option.gewaehlt { border-color: var(--akzent); }
-.timer { font-variant-numeric: tabular-nums; font-weight: 700; }
 .ergebnis { text-align: center; font-size: 44px; font-weight: 800; }
 ul.fehler { padding-left: 18px; } ul.fehler li { margin-bottom: 10px; }
 .hinweis-ios { font-size: 14px; }
@@ -91,8 +88,6 @@ ul.fehler { padding-left: 18px; } ul.fehler li { margin-bottom: 10px; }
 /* Tipp-Modus bei den Karteikarten */
 .eingabe { width: 100%; padding: 14px; font: inherit; border-radius: 12px; border: 2px solid var(--linie); background: var(--karte); color: var(--text); }
 .eingabe:focus { outline: none; border-color: var(--akzent); }
-.urteil { font-weight: 700; font-size: 19px; margin: 6px 0; text-align: center; }
-.urteil.ok { color: var(--gruen); } .urteil.nok { color: var(--rot); }
 
 /* Trainingskalender */
 .kalender { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 10px; text-align: center; }
@@ -116,7 +111,6 @@ ul.fehler { padding-left: 18px; } ul.fehler li { margin-bottom: 10px; }
 .schwer summary { display: flex; align-items: center; gap: 10px; cursor: pointer; list-style: none; }
 .schwer summary::-webkit-details-marker { display: none; }
 .schwer summary .leise { margin-left: auto; white-space: nowrap; }
-.schwer .kurz { font-weight: 650; margin: 8px 0 4px; }
 
 /* Python-Bereich (python.js): Code-Blöcke, Code-Antworten, Vokabel-Filter */
 .code { background: #0f0e0c; border: 1px solid var(--linie); border-radius: 10px; padding: 10px 12px; margin: 8px 0;
@@ -134,7 +128,6 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 .py-art { font-weight: 650; color: var(--leise); }
 
 /* Vorlesungen (vorlesungen.js): Überschrift auf der Fachseite, Lernrunde, Lernkarten */
-.abschnitt { margin: 26px 0 12px; font-size: 18px; }
 .feld h3 { margin-bottom: 8px; }
 .fach.schlicht { background: none; padding: 0; }
 .fach.schlicht + .chips { margin-bottom: 0; }
