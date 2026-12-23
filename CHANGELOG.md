@@ -2,6 +2,15 @@
 
 Neueste Änderungen stehen oben.
 
+## 2026-12-23 – Tagesziel: 15 Minuten lernen, egal in welchem Fach
+- `app.js`: Neuer Abschnitt „Lernzeit“. Die App misst die Lernzeit pro Tag über alle Fächer zusammen. Ab `TAGESZIEL_MINUTEN` = 15 zählt der Tag als Trainingstag. Das ersetzt die alte Regel „10 richtige Karten“.
+- Gezählt wird auf allen Lernseiten (auch auf neuen, ohne Zusatzcode). Nicht gezählt wird auf den Übersichten (`OHNE_LERNZEIT`), wenn die App im Hintergrund oder das Handy gesperrt ist und wenn `PAUSE_NACH_MINUTEN` = 5 lang nichts getippt oder gescrollt wurde. Die Grenze ist großzügig, damit Rechnen auf Papier zählt.
+- Früherer Fortschritt bleibt: Tage bis zur Umstellung zählen weiter auch mit 10 richtigen Karten (`TAGESZIEL_ALT`, Datum steht in `umstellung`).
+- Die Lernzeit liegt in einem eigenen Speicherplatz (`paukbaer-lernzeit`), damit das ständige Speichern keinen Kartenfortschritt aus einem anderen offenen Fenster überschreibt.
+- Anzeige: oben rechts beim Lernen (z. B. „🎯 7/15 min“), auf der Startseite und im Trainingskalender in Minuten.
+- `python.js`: Texte auf Lernzeit umgestellt. `style.css`: Stil `.lernzeit`. `README.md` angepasst. `sw.js`: Cache-Version auf v16.
+- Warum: Nils möchte, dass 15 Minuten Lernen als Tagesziel zählen, egal mit welchem Thema.
+
 ## 2026-12-23 – Python-Grundlagen als neues Fach
 - Neue Datei `python.js`: eigener Python-Bereich mit 9 Modulen wie eine Vorlesung (Modulziele, Lernkarten, Üben mit Erklärung, Modultest, „Sie wissen jetzt …“). Das nächste Modul wird erst freigeschaltet, wenn der Modultest bestanden ist (8 von 10). Danach Abschlusstest mit 30 Fragen.
 - Zum Fitbleiben: „Tagesmix“ (10 Fragen, unsichere zuerst) und „Fehler-Training“. Jede richtige Python-Antwort zählt fürs tägliche Trainingsziel des Bären.

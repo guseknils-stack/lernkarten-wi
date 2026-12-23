@@ -36,6 +36,7 @@ a { color: var(--akzent); }
 
 .kopf { display: flex; align-items: center; gap: 10px; min-height: 48px; margin-bottom: 8px; }
 .kopf h1, .kopf h2 { flex: 1; }
+.kopf .lernzeit { font-size: 14px; font-weight: 600; color: var(--leise); white-space: nowrap; }
 .zurueck { border: 0; background: none; font-size: 26px; color: var(--akzent); padding: 4px 8px 4px 0; cursor: pointer; }
 
 .feld { background: var(--karte); border-radius: var(--radius); box-shadow: var(--schatten); padding: 16px; margin-bottom: 14px; }

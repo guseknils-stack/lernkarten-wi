@@ -7,14 +7,14 @@
 // Fehler finden, Fehlermeldung verstehen, welcher Code passt, und ein paar "Schreib den Code"-Karten.
 // Die Fragen stehen in data/python.json und werden mit werkzeuge/python_fragen.py erzeugt und geprüft.
 //
-// Jede beantwortete Frage wird über verbuchen() gespeichert. Richtige Antworten zählen deshalb
-// genauso fürs tägliche Trainingsziel des Bären wie Logistik-Karten.
+// Jede beantwortete Frage wird über verbuchen() gespeichert. Die Lernzeit im Python-Bereich
+// misst app.js, sie zählt genauso fürs tägliche Lernziel wie die anderen Fächer.
 
 // ---------- Einstellungen ----------
 const MODULTEST_FRAGEN = 10;     // so viele Fragen hat ein Modultest
 const BESTEHEN_AB = 0.8;         // 80 % richtig = bestanden (8 von 10)
 const ABSCHLUSS_FRAGEN = 30;     // Abschlusstest über alle Module
-const TAGESMIX_FRAGEN = 10;      // Tagesmix zum Fitbleiben (= genau das tägliche Trainingsziel)
+const TAGESMIX_FRAGEN = 10;      // Tagesmix zum Fitbleiben
 const FEHLERTRAINING_MAX = 15;   // höchstens so viele Fragen im Fehler-Training
 const NOCHMAL_ABSTAND = 3;       // falsche Frage kommt beim Üben nach so vielen anderen noch einmal
 
@@ -109,7 +109,7 @@ async function uebersicht() {
     <p class="leise" style="margin-top:-6px">${W.esc(d.untertitel)} · ${alle.length} Fragen in ${d.module.length} Modulen</p>
     <section class="feld">
       <h3>🏋️ Fit bleiben</h3>
-      <p class="leise">${TAGESMIX_FRAGEN} gemischte Fragen aus deinen freigeschalteten Modulen. Unsichere Fragen kommen bevorzugt. Jede richtige Antwort zählt fürs Trainingsziel des Bären.</p>
+      <p class="leise">${TAGESMIX_FRAGEN} gemischte Fragen aus deinen freigeschalteten Modulen. Unsichere Fragen kommen bevorzugt. Die Lernzeit zählt fürs Tagesziel des Bären.</p>
       <button class="knopf" data-los="py/mix">Tagesmix starten</button>
       <div class="abstand"></div>
       <button class="knopf zweit" data-los="py/fehler" ${anzahlUnsicher ? "" : "disabled"}>🎯 Fehler-Training${anzahlUnsicher ? ` (${anzahlUnsicher} unsicher)` : ""}</button>
@@ -242,7 +242,7 @@ function ueben(liste, titel, zurueck) {
   const ende = () => W.zeige(`
     ${W.kopf("Geschafft! 🎉", zurueck)}
     <section class="feld" style="text-align:center"><div class="ergebnis">${richtig}/${gesamt}</div>
-      <p>Antworten richtig. Tägliches Trainingsziel: ${Math.min(W.heuteRichtig(), W.TAGESZIEL)} von ${W.TAGESZIEL} ${W.heuteRichtig() >= W.TAGESZIEL ? "✅" : ""}</p></section>
+      <p>Antworten richtig. Tägliches Lernziel: ${W.tageszielText()}</p></section>
     <button class="knopf zweit" data-los="${zurueck}">Zurück</button>
     <div class="abstand"></div>
     <button class="knopf zweit" data-los="start">Zum Bären</button>

@@ -8,7 +8,9 @@ import { bildSVG } from "./bilder.js";
 import { pythonEinrichten, pythonSeite } from "./python.js";
 
 // ---------- Einstellungen ----------
-const TAGESZIEL = 10;        // so viele RICHTIG beantwortete Karten pro Tag ergeben einen Trainingstag
+const TAGESZIEL_MINUTEN = 15; // so viele Minuten Lernzeit pro Tag ergeben einen Trainingstag, egal in welchem Fach
+const PAUSE_NACH_MINUTEN = 5; // ohne Tippen oder Scrollen stoppt die Lernzeit nach so vielen Minuten (großzügig, wegen Rechnen auf Papier)
+const TAGESZIEL_ALT = 10;    // alte Regel bis zur Umstellung: so viele richtige Karten ergaben einen Trainingstag
 const FORTSCHRITT_MAX = 22;  // so viele Lerntage, bis der Bär voll entwickelt ist
 const FORTSCHRITT_MIN = -10; // tiefster Stand: Bär ist richtig krank
 const MINUS_POSITIV = 3;     // verpasster Tag, solange der Fortschritt über 0 ist
@@ -24,12 +26,13 @@ const QUIZ_GEWICHTE = { wissen: 3, eigenschaft: 3, bedeutung: 2, begriff: 2, bil
 const ANTWORTEN = 5;
 const FALSCHE = ANTWORTEN - 1;
 const SPEICHER = "paukbaer-v1";
+const SPEICHER_ZEIT = "paukbaer-lernzeit";
 
 // ---------- Speicher (nur auf diesem Gerät) ----------
 function laden() {
   try { return JSON.parse(localStorage.getItem(SPEICHER)) || {}; } catch { return {}; }
 }
-// tage = alle Antworten pro Tag, richtigTage = nur die richtigen (die zählen fürs Training)
+// tage = alle Antworten pro Tag, richtigTage = nur die richtigen (danach zählten Trainingstage bis zur Umstellung auf Lernzeit)
 let S = Object.assign({ karten: {}, tage: {}, richtigTage: {}, tests: [] }, laden());
 function speichern() {
   try { localStorage.setItem(SPEICHER, JSON.stringify(S)); } catch { /* z. B. privater Modus */ }
@@ -49,6 +52,57 @@ function plusTage(t, n) { const d = new Date(t + "T12:00"); d.setDate(d.getDate(
 // Grund: Manche Begriffe stehen in der Liste mit Langform (z. B. "GiBo / Gitterbox"),
 // dann würde die Lösung schon auf der Karte stehen.
 const vorne = (k) => k.frage || k.begriff;
+
+// ---------- Lernzeit ----------
+// Misst, wie lange heute gelernt wurde, über alle Fächer zusammen. Alle TAKT_SEKUNDEN wird geprüft,
+// ob gerade gelernt wird, und dann die Zeit gutgeschrieben.
+// Jede Seite zählt automatisch, auch neue Fächer. Nur die reinen Übersichten in OHNE_LERNZEIT zählen nicht.
+const TAKT_SEKUNDEN = 5;
+const OHNE_LERNZEIT = new Set(["start", "kalender", "fach", "paket"]);
+
+// Die Lernzeit hat einen eigenen Speicherplatz und wird vor jedem Schreiben frisch gelesen. Grund: Sie wird
+// ständig gespeichert. Läge sie in S, könnte ein altes, noch offenes Fenster neueren Lernfortschritt überschreiben.
+function zeitLaden() {
+  try { return JSON.parse(localStorage.getItem(SPEICHER_ZEIT)); } catch { return null; }
+}
+function zeitSpeichern() {
+  try { localStorage.setItem(SPEICHER_ZEIT, JSON.stringify(Z)); } catch { /* z. B. privater Modus */ }
+}
+// sekunden = Lernzeit pro Tag. umstellung = Tag, an dem dieses Gerät von "10 richtige Karten" auf Lernzeit
+// gewechselt hat (leer, wenn vorher noch nichts gelernt wurde). Bis dahin gilt für alte Tage die alte Regel.
+let Z = zeitLaden();
+if (!Z) {
+  Z = { umstellung: Object.keys(S.richtigTage).length ? heute() : "", sekunden: {} };
+  zeitSpeichern();
+}
+
+const lernMinuten = (d) => Math.floor((Z.sekunden[d] || 0) / 60);
+const heuteGeschafft = () => lernMinuten(heute()) >= TAGESZIEL_MINUTEN;
+// Kurzer Text zum Tagesziel, z. B. "7 von 15 Minuten"
+const tageszielText = () => `${Math.min(lernMinuten(heute()), TAGESZIEL_MINUTEN)} von ${TAGESZIEL_MINUTEN} Minuten${heuteGeschafft() ? " ✅" : ""}`;
+// Kleine Anzeige oben rechts beim Lernen, damit man sieht, wie weit das Tagesziel ist
+const zeitAnzeige = () => (heuteGeschafft() ? `✅ ${lernMinuten(heute())} min` : `🎯 ${lernMinuten(heute())}/${TAGESZIEL_MINUTEN} min`);
+
+// Wird gerade gelernt? Nur wenn eine Lernseite offen und sichtbar ist und es vor Kurzem eine Eingabe gab.
+let letzteEingabe = Date.now();
+function lerntGerade() {
+  const seite = location.hash.slice(1).split("/")[0] || "start";
+  return !OHNE_LERNZEIT.has(seite) && document.visibilityState === "visible"
+    && Date.now() - letzteEingabe < PAUSE_NACH_MINUTEN * 60000;
+}
+// Schreibt einen Takt Lernzeit gut und aktualisiert die Anzeige oben rechts
+function lernzeitTakt() {
+  if (!lerntGerade()) return;
+  Z = zeitLaden() || Z;
+  Z.sekunden[heute()] = (Z.sekunden[heute()] || 0) + TAKT_SEKUNDEN;
+  zeitSpeichern();
+  const el = document.getElementById("lernzeit");
+  if (el) el.textContent = zeitAnzeige();
+}
+setInterval(lernzeitTakt, TAKT_SEKUNDEN * 1000);
+// Tippen, Scrollen, Tastatur und Zurückkommen in die App gelten als Eingabe
+["pointerdown", "keydown", "scroll", "visibilitychange"].forEach((art) =>
+  document.addEventListener(art, () => { letzteEingabe = Date.now(); }, { capture: true, passive: true }));
 
 // ---------- Daten ----------
 let FAECHER = [];
@@ -94,9 +148,10 @@ function paketQuote(daten, p) {
 }
 
 // ---------- Der Bär ----------
-const heuteRichtig = () => S.richtigTage[heute()] || 0;
-// Ein Trainingstag ist ein Tag mit mindestens TAGESZIEL richtig beantworteten Karten
-const trainiert = (d) => (S.richtigTage[d] || 0) >= TAGESZIEL;
+// Ein Trainingstag ist ein Tag mit mindestens TAGESZIEL_MINUTEN Lernzeit. Tage bis zur Umstellung zählen
+// auch nach der alten Regel (10 richtige Karten), damit kein früherer Trainingstag verloren geht.
+const trainiert = (d) => lernMinuten(d) >= TAGESZIEL_MINUTEN
+  || (d <= Z.umstellung && (S.richtigTage[d] || 0) >= TAGESZIEL_ALT);
 
 // Geht alle Tage vom ersten Trainingstag bis heute durch und rechnet den Trainingsfortschritt aus.
 // Liefert pro Tag: Datum, ob trainiert/verpasst, die Änderung und den Stand danach (für Bär und Kalender).
@@ -104,7 +159,7 @@ const trainiert = (d) => (S.richtigTage[d] || 0) >= TAGESZIEL;
 // danach -1 pro Tag bis -10. Heute zählt erst als verpasst, wenn der Tag vorbei ist.
 function trainingsVerlauf() {
   const t = heute();
-  const erster = Object.keys(S.richtigTage).filter(trainiert).sort()[0];
+  const erster = [...Object.keys(S.richtigTage), ...Object.keys(Z.sekunden)].filter(trainiert).sort()[0];
   const verlauf = [];
   let stand = 0;
   if (!erster) return verlauf;
@@ -116,7 +171,7 @@ function trainingsVerlauf() {
       art = "verpasst";
       stand = stand > 0 ? Math.max(0, stand - MINUS_POSITIV) : Math.max(FORTSCHRITT_MIN, stand - MINUS_NEGATIV);
     }
-    verlauf.push({ datum: d, art, aenderung: stand - vorher, stand, richtig: S.richtigTage[d] || 0 });
+    verlauf.push({ datum: d, art, aenderung: stand - vorher, stand, minuten: lernMinuten(d), richtig: S.richtigTage[d] || 0 });
   }
   return verlauf;
 }
@@ -139,7 +194,7 @@ function baerZustand(daten) {
   const n = daten ? daten.pakete.length : 1;
   // Für die Zeichnung: Fortschritt 0–22 auf Muskelstufe 0–10 umrechnen
   const muskeln = Math.max(0, fortschritt) * 10 / FORTSCHRITT_MAX;
-  return { fortschritt, muskeln, stimmung, serie, pause, brille: gruen >= Math.ceil(n / 2), kette: gruen === n, gruen, n, heuteRichtig: heuteRichtig() };
+  return { fortschritt, muskeln, stimmung, serie, pause, brille: gruen >= Math.ceil(n / 2), kette: gruen === n, gruen, n, heuteTrainiert: trainiert(t) };
 }
 
 // Der Satz unter dem Bären, passend zu seinem Zustand
@@ -150,7 +205,7 @@ function baerText(z) {
   if (z.kette) return "Voll ausgestattet: Muskeln, Ray-Ban und Goldkette. 💪😎";
   if (z.brille) return "Halbzeit geschafft: Die goldene Ray-Ban sitzt! 😎";
   if (z.fortschritt >= FORTSCHRITT_MAX) return "Voll entwickelt! 22 Tage Training haben sich gelohnt. 🏆";
-  if (z.heuteRichtig >= TAGESZIEL) return "Heute trainiert! Der Trainingsfortschritt steigt.";
+  if (z.heuteTrainiert) return "Heute trainiert! Der Trainingsfortschritt steigt.";
   if (z.fortschritt === 0) return "Hi, ich bin dein PaukBär. Trainier mit mir!";
   return "Bereit fürs Training?";
 }
@@ -159,7 +214,7 @@ function baerText(z) {
 let aktiveUhr = null;
 function zeige(html) { clearInterval(aktiveUhr); $app.innerHTML = html; window.scrollTo(0, 0); }
 function kopf(titel, zurueck) {
-  return `<div class="kopf">${zurueck ? `<button class="zurueck" data-los="${zurueck}" aria-label="Zurück">‹</button>` : ""}<h2>${esc(titel)}</h2></div>`;
+  return `<div class="kopf">${zurueck ? `<button class="zurueck" data-los="${zurueck}" aria-label="Zurück">‹</button>` : ""}<h2>${esc(titel)}</h2><span class="lernzeit" id="lernzeit">${zeitAnzeige()}</span></div>`;
 }
 function countdownText(datum) {
   const n = tageZwischen(heute(), datum);
@@ -169,7 +224,7 @@ function countdownText(datum) {
 async function startseite() {
   const daten = await fachLaden("logistik");
   const z = baerZustand(daten);
-  const ziel = Math.min(100, Math.round((z.heuteRichtig / TAGESZIEL) * 100));
+  const ziel = Math.min(100, Math.round((lernMinuten(heute()) / TAGESZIEL_MINUTEN) * 100));
   zeige(`
     <div class="kopf"><h1>PaukBär</h1></div>
     <section class="feld baer-feld">
@@ -181,7 +236,7 @@ async function startseite() {
         <div><b>🟢 ${z.gruen}/${z.n}</b><span class="leise">Pakete grün</span></div>
       </div>
       <div class="tagesziel"><span style="width:${ziel}%"></span></div>
-      <div class="leise">Tägliches Trainingsziel: ${Math.min(z.heuteRichtig, TAGESZIEL)} von ${TAGESZIEL} Karten richtig${z.heuteRichtig >= TAGESZIEL ? " ✅" : ""}</div>
+      <div class="leise">Tägliches Lernziel: ${tageszielText()} (alle Fächer zusammen)</div>
       <div class="abstand"></div>
       <button class="knopf zweit" data-los="kalender">📅 Trainingskalender</button>
     </section>
@@ -281,7 +336,7 @@ function kalender() {
       const d = datumText(new Date(jahr, m, tag));
       const v = proTag[d];
       const art = v ? v.art : d > t ? "zukunft" : "";
-      const zeichen = art === "trainiert" ? "✓" : art === "verpasst" ? "✗" : (S.richtigTage[d] ? S.richtigTage[d] : "");
+      const zeichen = art === "trainiert" ? "✓" : art === "verpasst" ? "✗" : (lernMinuten(d) || "");
       zellen += `<div class="tag ${art} ${d === t ? "heute" : ""}"><span>${tag}</span><small>${zeichen}</small></div>`;
     }
     const name = erster.toLocaleDateString("de-DE", { month: "long", year: "numeric" });
@@ -298,7 +353,7 @@ function kalender() {
     m--; if (m < 0) { m = 11; j--; }
   }
   const zeile = (v) => `<li><b>${new Date(v.datum + "T12:00").toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "short" })}</b>:
-    ${v.art === "trainiert" ? "✓ trainiert" : v.art === "verpasst" ? "✗ verpasst" : "heute noch offen"} (${v.richtig} richtig)
+    ${v.art === "trainiert" ? "✓ trainiert" : v.art === "verpasst" ? "✗ verpasst" : "heute noch offen"} (${v.minuten ? `${v.minuten} min, ` : ""}${v.richtig} richtig)
     <span class="leise">· ${v.aenderung > 0 ? "+" : ""}${v.aenderung} → Stand ${v.stand}</span></li>`;
 
   zeige(`
@@ -311,11 +366,11 @@ function kalender() {
       </div>
       <div class="tagesziel"><span style="width:${Math.max(0, stand) * 100 / FORTSCHRITT_MAX}%"></span></div>
       <p style="margin:6px 0 0">${bestform}</p>
-      <p class="leise">Ein Trainingstag zählt ab ${TAGESZIEL} richtigen Karten. +1 pro Trainingstag, −${MINUS_POSITIV} pro verpasstem Tag (nicht unter 0), ab 0 dann −${MINUS_NEGATIV} pro Tag bis ${FORTSCHRITT_MIN}.</p>
+      <p class="leise">Ein Trainingstag zählt ab ${TAGESZIEL_MINUTEN} Minuten Lernzeit, egal in welchem Fach.${Z.umstellung ? ` Bis ${new Date(Z.umstellung + "T12:00").toLocaleDateString("de-DE")} zählten auch ${TAGESZIEL_ALT} richtige Karten.` : ""} +1 pro Trainingstag, −${MINUS_POSITIV} pro verpasstem Tag (nicht unter 0), ab 0 dann −${MINUS_NEGATIV} pro Tag bis ${FORTSCHRITT_MIN}.</p>
     </section>
     ${monate.join("")}
-    <p class="leise">✓ = trainiert · ✗ = verpasst · Zahl = so viele richtige Karten, Ziel noch nicht erreicht</p>
-    ${verlauf.length ? `<section class="feld"><h3>Verlauf</h3><ul class="fehler">${verlauf.slice(-14).reverse().map(zeile).join("")}</ul></section>` : `<p class="leise">Noch kein Trainingstag. Schaff heute ${TAGESZIEL} richtige Karten, dann geht es los!</p>`}
+    <p class="leise">✓ = trainiert · ✗ = verpasst · Zahl = Lernminuten, Ziel noch nicht erreicht</p>
+    ${verlauf.length ? `<section class="feld"><h3>Verlauf</h3><ul class="fehler">${verlauf.slice(-14).reverse().map(zeile).join("")}</ul></section>` : `<p class="leise">Noch kein Trainingstag. Lern heute ${TAGESZIEL_MINUTEN} Minuten, dann geht es los!</p>`}
   `);
 }
 
@@ -753,9 +808,8 @@ function probetest(id, art) {
 }
 
 // ---------- Python-Bereich anbinden ----------
-// python.js bekommt Zugriff auf Speicher und Anzeige, damit Python-Antworten genauso
-// fürs Trainingsziel des Bären zählen wie Logistik-Karten.
-pythonEinrichten({ S, esc, mischen, zeige, kopf, verbuchen, speichern, heuteRichtig, TAGESZIEL });
+// python.js bekommt Zugriff auf Speicher und Anzeige, damit nicht alles doppelt programmiert werden muss.
+pythonEinrichten({ S, esc, mischen, zeige, kopf, verbuchen, speichern, tageszielText });
 
 // ---------- Navigation ----------
 function route() {
