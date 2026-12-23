@@ -1,9 +1,11 @@
 // PaukBär – Hauptlogik der App.
 // Enthält: Speicher (Lernfortschritt auf dem Gerät), Bär-Zustand, alle Ansichten
 // (Startseite, Fach, Paket, Karteikarten, Quiz, Probetest) und die Navigation.
+// Der Python-Bereich steht in python.js und bekommt die Werkzeuge von hier (siehe pythonEinrichten unten).
 
 import { baerSVG } from "./bear.js";
 import { bildSVG } from "./bilder.js";
+import { pythonEinrichten, pythonSeite } from "./python.js";
 
 // ---------- Einstellungen ----------
 const TAGESZIEL = 10;        // so viele RICHTIG beantwortete Karten pro Tag ergeben einen Trainingstag
@@ -187,7 +189,7 @@ async function startseite() {
       <button class="feld fach ${f.bald ? "bald" : ""}" ${f.bald ? "disabled" : `data-los="fach/${f.id}"`}>
         <span class="symbol">${f.symbol}</span>
         <span class="info"><span class="titel">${esc(f.titel)}</span><br>
-          <span class="leise">${f.bald ? esc(f.hinweis) : `Test am ${new Date(f.testdatum + "T12:00").toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "long" })}`}</span></span>
+          <span class="leise">${f.bald || !f.testdatum ? esc(f.hinweis) : `Test am ${new Date(f.testdatum + "T12:00").toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "long" })}`}</span></span>
         ${f.testdatum ? `<span class="countdown">${countdownText(f.testdatum)}</span>` : ""}
       </button>`).join("")}
     ${iosHinweis()}
@@ -201,6 +203,8 @@ function iosHinweis() {
 }
 
 async function fachSeite(id) {
+  // Python ist anders aufgebaut (Module statt Pakete), deshalb eigene Seite aus python.js
+  if (id === "python") return pythonSeite();
   const d = await fachLaden(id);
   const alleGruen = d.pakete.every((p) => ampel(d, p) === "gruen");
   const letzte = S.tests.filter((t) => t.fach === id && t.art !== "fehler").slice(-1)[0];
@@ -748,10 +752,15 @@ function probetest(id, art) {
   });
 }
 
+// ---------- Python-Bereich anbinden ----------
+// python.js bekommt Zugriff auf Speicher und Anzeige, damit Python-Antworten genauso
+// fürs Trainingsziel des Bären zählen wie Logistik-Karten.
+pythonEinrichten({ S, esc, mischen, zeige, kopf, verbuchen, speichern, heuteRichtig, TAGESZIEL });
+
 // ---------- Navigation ----------
 function route() {
-  const [seite, a, b] = (location.hash.slice(1) || "start").split("/");
-  ({ start: startseite, fach: () => fachSeite(a), paket: () => paketSeite(a, b), karten: () => karteikarten(a, b),
+  const [seite, a, b, c] = (location.hash.slice(1) || "start").split("/");
+  ({ start: startseite, py: () => pythonSeite(a, b, c), fach: () => fachSeite(a), paket: () => paketSeite(a, b), karten: () => karteikarten(a, b),
      quiz: () => quiz(a, b), probetest: () => probetest(a, b), schwerpunkte: () => schwerpunkte(a), kalender }[seite] || startseite)();
 }
 $app.addEventListener("click", (e) => {

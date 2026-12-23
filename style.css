@@ -116,3 +116,18 @@ ul.fehler { padding-left: 18px; } ul.fehler li { margin-bottom: 10px; }
 .schwer summary::-webkit-details-marker { display: none; }
 .schwer summary .leise { margin-left: auto; white-space: nowrap; }
 .schwer .kurz { font-weight: 650; margin: 8px 0 4px; }
+
+/* Python-Bereich (python.js): Code-Blöcke, Code-Antworten, Vokabel-Filter */
+.code { background: #0f0e0c; border: 1px solid var(--linie); border-radius: 10px; padding: 10px 12px; margin: 8px 0;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 14px; line-height: 1.4;
+  white-space: pre-wrap; overflow-wrap: anywhere; text-align: left; }
+.code.ausgabe { color: var(--akzent); }
+.option.code-antwort { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: 15px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.py-frage { font-size: 18px; margin-top: 4px; }
+code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-size: .92em; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 14px; }
+.chip { border: 1px solid var(--linie); background: var(--karte); color: var(--text); border-radius: 99px; padding: 6px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+.chip.an { background: var(--akzent); color: #0f1f17; border-color: var(--akzent); }
+.vok-wort { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 700; font-size: 18px; color: var(--akzent); }
+.vokabel .code { margin-bottom: 0; }
+.py-art { font-weight: 650; color: var(--leise); }

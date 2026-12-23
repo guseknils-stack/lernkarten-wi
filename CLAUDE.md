@@ -18,8 +18,10 @@ Nils ist Programmier-Einsteiger. Der Code muss für ihn und für andere nachvoll
 ## Aufbau
 - `index.html`: Grundgerüst der Seite
 - `app.js`: gesamte Logik (Speicher, Bär-Zustand, Ansichten, Navigation)
+- `python.js`: Python-Bereich (Module, Üben, Tests, Tagesmix, Nachschlagen)
 - `bear.js`: zeichnet den Bären als SVG
 - `bilder.js`: gezeichnete Bilder zu den Begriffen (SVG)
 - `style.css`: Design
 - `sw.js`: Offline-Funktion (Service Worker)
 - `data/faecher.json`: Liste der Fächer; `data/<fach>.json`: Karten eines Fachs
+- `werkzeuge/python_fragen.py`: erzeugt `data/python.json` aus `werkzeuge/inhalte_*.py` und prüft jede Code-Frage durch Ausführen. Python-Fragen nie direkt in der JSON ändern, sondern in `inhalte_*.py` und das Skript neu laufen lassen.

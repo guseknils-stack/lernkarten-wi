@@ -1,0 +1,3555 @@
+{
+ "id": "python",
+ "titel": "Python-Grundlagen",
+ "untertitel": "Code lesen, Ausgabe vorhersagen, Fehler finden",
+ "symbol": "🐍",
+ "module": [
+  {
+   "nr": 1,
+   "titel": "Datentypen und Rechnen",
+   "symbol": "🔢",
+   "ziele": [
+    "Die vier Grundtypen int, float, str und bool erkennen",
+    "Werte umwandeln (int(), float(), str(), bool()) und wissen, wo Daten verloren gehen",
+    "Mit / // % ** rechnen und Vergleiche lesen",
+    "= (speichern) und == (vergleichen) sicher auseinanderhalten"
+   ],
+   "lernen": [
+    {
+     "titel": "Vier Grundtypen",
+     "text": "int = ganze Zahl, float = Kommazahl (mit Punkt!), str = Text in Anführungszeichen, bool = True oder False. Mit type() fragst du Python, welcher Typ etwas ist.",
+     "code": "type(7)      # int\ntype(7.0)    # float\ntype(\"7\")    # str\ntype(7 > 3)  # bool"
+    },
+    {
+     "titel": "Umwandeln",
+     "text": "int() schneidet ab, es rundet NICHT: int(3.99) ist 3. Text wird nur zur Zahl, wenn er wie eine Zahl aussieht: int(\"abc\") gibt ValueError.",
+     "code": "int(3.99)    # 3\nfloat(2)     # 2.0\nstr(5)       # '5'\nint(\"12\")    # 12"
+    },
+    {
+     "titel": "bool: was ist wahr?",
+     "text": "0, 0.0, leerer Text \"\" und leere Sammlungen sind False. Alles andere ist True, auch \"0\" und \"False\" als Text.",
+     "code": "bool(0)      # False\nbool(\"\")     # False\nbool(\"0\")    # True"
+    },
+    {
+     "titel": "Rechnen",
+     "text": "/ gibt IMMER float. // ist ganzzahlige Division (abrunden), % ist der Rest, ** ist hoch. Punkt vor Strich, Klammern zuerst.",
+     "code": "7 / 2   # 3.5\n7 // 2  # 3\n7 % 2   # 1\n2 ** 3  # 8"
+    },
+    {
+     "titel": "= oder ==",
+     "text": "Ein = speichert einen Wert in einer Variable. == vergleicht und liefert True oder False. Python rechnet erst rechts, dann speichert es links.",
+     "code": "x = 5        # speichern\nx == 5       # True\nx = x + 1    # erst 5 + 1, dann x = 6"
+    },
+    {
+     "titel": "Anfängerfalle: Text plus Zahl",
+     "text": "\"5\" + 3 geht nicht (TypeError). Python rät nicht, ob du rechnen oder Text verbinden willst. Erst umwandeln: int(\"5\") + 3 oder \"5\" + str(3).",
+     "code": "int(\"5\") + 3   # 8\n\"5\" + str(3)   # '53'"
+    }
+   ],
+   "fragen": [
+    {
+     "id": "m1-1",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(int(3.99))",
+     "erklaerung": "int() schneidet die Nachkommastellen einfach ab, es wird nicht gerundet. Deshalb geht hier Information verloren.",
+     "kurs": true,
+     "optionen": [
+      "3",
+      "4",
+      "3.99",
+      "3.0"
+     ]
+    },
+    {
+     "id": "m1-2",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(type(\"hello\" == \"world\"))",
+     "erklaerung": "Python rechnet in zwei Schritten: Erst wird verglichen (\"hello\" == \"world\" ist False), dann fragt type() nach dem Typ von False, und das ist bool.",
+     "kurs": true,
+     "optionen": [
+      "<class 'bool'>",
+      "<class 'str'>",
+      "False",
+      "<class 'int'>"
+     ]
+    },
+    {
+     "id": "m1-3",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(7 / 2, 7 // 2, 7 % 2)",
+     "erklaerung": "/ gibt immer eine Kommazahl (3.5), // schneidet ab (3) und % liefert den Rest (7 = 2·3 + 1).",
+     "optionen": [
+      "3.5 3 1",
+      "3 3 1",
+      "3.5 3.5 1",
+      "3.5 4 1"
+     ]
+    },
+    {
+     "id": "m1-4",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(6 / 3)",
+     "erklaerung": "Auch wenn es aufgeht: / liefert immer float, also 2.0.",
+     "optionen": [
+      "2.0",
+      "2",
+      "2.00",
+      "6/3"
+     ]
+    },
+    {
+     "id": "m1-5",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(2 + 3 * 4)",
+     "erklaerung": "Punkt vor Strich: erst 3 * 4 = 12, dann 2 + 12 = 14.",
+     "optionen": [
+      "14",
+      "20",
+      "24",
+      "14.0"
+     ]
+    },
+    {
+     "id": "m1-6",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print((2 + 3) * 4)",
+     "erklaerung": "Klammern zuerst: 2 + 3 = 5, dann 5 * 4 = 20.",
+     "optionen": [
+      "20",
+      "14",
+      "24",
+      "9"
+     ]
+    },
+    {
+     "id": "m1-7",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(2 ** 3)",
+     "erklaerung": "** heißt hoch: 2 · 2 · 2 = 8.",
+     "optionen": [
+      "8",
+      "6",
+      "5",
+      "9"
+     ]
+    },
+    {
+     "id": "m1-8",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(bool(0), bool(\"\"), bool(\"0\"))",
+     "erklaerung": "0 und leerer Text sind False. \"0\" ist aber ein Text mit einem Zeichen, also nicht leer und damit True.",
+     "optionen": [
+      "False False True",
+      "False False False",
+      "True False True",
+      "False True True"
+     ]
+    },
+    {
+     "id": "m1-9",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "x = 5\nx = x + 1\nprint(x)",
+     "erklaerung": "Python rechnet erst die rechte Seite (5 + 1 = 6) und speichert das Ergebnis dann wieder in x.",
+     "optionen": [
+      "6",
+      "5",
+      "x + 1",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m1-10",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"5\" + str(3))",
+     "erklaerung": "str(3) macht aus der Zahl den Text \"3\". Text + Text wird aneinandergehängt: \"53\".",
+     "optionen": [
+      "53",
+      "8",
+      "5 3",
+      "TypeError"
+     ]
+    },
+    {
+     "id": "m1-11",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(int(\"5\") + 3)",
+     "erklaerung": "int(\"5\") macht aus dem Text die Zahl 5. Dann wird gerechnet: 5 + 3 = 8.",
+     "optionen": [
+      "8",
+      "53",
+      "\"8\"",
+      "TypeError"
+     ]
+    },
+    {
+     "id": "m1-12",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(round(2.5), round(3.5))",
+     "erklaerung": "Anfängerfalle: round() rundet bei .5 zur GERADEN Zahl (Banker's Rounding). 2.5 wird 2, 3.5 wird 4.",
+     "optionen": [
+      "2 4",
+      "3 4",
+      "2 3",
+      "3 3"
+     ]
+    },
+    {
+     "id": "m1-13",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(float(7))",
+     "erklaerung": "float() macht eine Kommazahl daraus. Python schreibt das Komma als Punkt: 7.0.",
+     "optionen": [
+      "7.0",
+      "7",
+      "7,0",
+      "\"7.0\""
+     ]
+    },
+    {
+     "id": "m1-14",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(10 > 3 and 2 > 5)",
+     "erklaerung": "and ist nur True, wenn BEIDE Seiten True sind. 2 > 5 ist False, also ist alles False.",
+     "optionen": [
+      "False",
+      "True",
+      "10",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m1-15",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(not 3 == 3)",
+     "erklaerung": "Erst wird verglichen: 3 == 3 ist True. not dreht das um: False.",
+     "optionen": [
+      "False",
+      "True",
+      "3",
+      "None"
+     ]
+    },
+    {
+     "id": "m1-16",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "print(\"5\" + 3)",
+     "erklaerung": "Text plus Zahl geht nicht, das ist ein TypeError (falscher Typ). Python rät nicht, was du meinst.",
+     "optionen": [
+      "TypeError",
+      "Kein Fehler, Ausgabe 8",
+      "Kein Fehler, Ausgabe 53",
+      "ValueError"
+     ],
+     "meldung": "TypeError: can only concatenate str (not \"int\") to str"
+    },
+    {
+     "id": "m1-17",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "zahl = int(\"drei\")",
+     "erklaerung": "int() kann nur Text umwandeln, der wie eine Zahl aussieht. \"drei\" hat den richtigen Typ (str), aber einen unpassenden WERT, deshalb ValueError.",
+     "optionen": [
+      "ValueError",
+      "TypeError",
+      "NameError",
+      "Kein Fehler, zahl ist 3"
+     ],
+     "meldung": "ValueError: invalid literal for int() with base 10: 'drei'"
+    },
+    {
+     "id": "m1-18",
+     "typ": "wissen",
+     "frage": "Was ist der Unterschied zwischen = und == ?",
+     "code": null,
+     "erklaerung": "x = 5 legt 5 in x ab. x == 5 fragt: Ist x gleich 5? Antwort True oder False.",
+     "optionen": [
+      "= speichert einen Wert, == vergleicht zwei Werte",
+      "Es gibt keinen, beide vergleichen",
+      "= vergleicht, == speichert",
+      "== speichert doppelt so schnell"
+     ]
+    },
+    {
+     "id": "m1-19",
+     "typ": "wissen",
+     "frage": "Welcher Typ ist 3.0 ?",
+     "code": null,
+     "erklaerung": "Sobald ein Punkt in der Zahl steht, ist es ein float, auch wenn dahinter nur eine 0 kommt.",
+     "optionen": [
+      "float",
+      "int",
+      "str",
+      "bool"
+     ]
+    },
+    {
+     "id": "m1-20",
+     "typ": "finden",
+     "frage": "Finde den Fehler: Das Programm soll das Alter in einem Jahr ausgeben.",
+     "code": "alter = input(\"Alter: \")\nprint(alter + 1)",
+     "erklaerung": "input() gibt immer einen String zurück. \"24\" + 1 ist Text plus Zahl, das ergibt einen TypeError. Richtig: print(int(alter) + 1).",
+     "optionen": [
+      "input() liefert Text, man muss erst int(alter) rechnen",
+      "print schreibt man groß: Print",
+      "alter ist ein reserviertes Wort",
+      "+ 1 muss + \"1\" heißen"
+     ]
+    },
+    {
+     "id": "m1-21",
+     "typ": "meldung",
+     "frage": "Was bedeutet: TypeError: can only concatenate str (not \"int\") to str",
+     "code": null,
+     "erklaerung": "concatenate = aneinanderhängen. Python sagt: An einen str kann ich nur einen str hängen, du hast mir aber eine Zahl (int) gegeben. Lösung: str(zahl).",
+     "optionen": [
+      "Man kann an einen Text nur Text anhängen, keine Zahl",
+      "Die Zahl ist zu groß",
+      "Der Text ist leer",
+      "Eine Variable ist nicht definiert"
+     ]
+    },
+    {
+     "id": "m1-22",
+     "typ": "karte",
+     "frage": "Rechne aus, wie viele volle Kartons du für 23 Teile brauchst, wenn in einen Karton 5 passen, und wie viele Teile übrig bleiben. Gib beides aus.",
+     "code": "teile = 23\nprint(teile // 5, teile % 5)",
+     "erklaerung": "// liefert die vollen Kartons (4), % den Rest (3).",
+     "ausgabe": "4 3"
+    },
+    {
+     "id": "m1-23",
+     "typ": "karte",
+     "frage": "Wandle den Text \"19.99\" in eine Zahl um und gib den Preis für 3 Stück aus.",
+     "code": "preis = float(\"19.99\")\nprint(preis * 3)",
+     "erklaerung": "Mit int() ginge das nicht, weil ein Punkt im Text steht (ValueError). float() passt. Die Ausgabe ist 59.97 (Kommazahlen können minimal ungenau sein).",
+     "ausgabe": "59.97"
+    }
+   ],
+   "wissen_jetzt": [
+    "welche Grundtypen es gibt und wie du mit type() nachschaust",
+    "dass int() abschneidet und round() bei .5 zur geraden Zahl rundet",
+    "wie / // % und ** rechnen",
+    "dass = speichert und == vergleicht"
+   ]
+  },
+  {
+   "nr": 2,
+   "titel": "Strings (Text)",
+   "symbol": "🔤",
+   "ziele": [
+    "Mit Index und Slicing Teile aus einem Text holen",
+    "Die wichtigsten String-Methoden lesen und anwenden",
+    "Verstehen, warum Strings unveränderlich sind",
+    "Texte vergleichen (ASCII-Regel)"
+   ],
+   "lernen": [
+    {
+     "titel": "Index",
+     "text": "Jedes Zeichen hat eine Nummer, beginnend bei 0. Negative Zahlen zählen von hinten: -1 ist das letzte Zeichen.",
+     "code": "s = \"Python\"\ns[0]   # 'P'\ns[-1]  # 'n'"
+    },
+    {
+     "titel": "Slicing",
+     "text": "s[start:ende] schneidet ein Stück heraus. Der Start ist dabei, das Ende NICHT. Fehlt eine Zahl, geht es bis zum Anfang bzw. Ende. Eine dritte Zahl ist die Schrittweite.",
+     "code": "s = \"Mannheim\"\ns[1:4]   # 'ann'\ns[:3]    # 'Man'\ns[::2]   # 'Mnhi'"
+    },
+    {
+     "titel": "Methoden geben einen NEUEN Text",
+     "text": "Strings sind unveränderlich. s.upper() ändert s nicht, sondern liefert einen neuen Text. Wenn du das Ergebnis behalten willst: s = s.upper().",
+     "code": "s = \"hallo\"\ns.upper()      # 'HALLO', aber s bleibt 'hallo'\ns = s.upper()  # jetzt ist s 'HALLO'"
+    },
+    {
+     "titel": "Wichtige Methoden",
+     "text": "replace(alt, neu) ersetzt, split(x) teilt in eine Liste, strip() entfernt Leerzeichen am Rand, find(x) gibt die Position (oder -1), count(x) zählt.",
+     "code": "\"a,b,c\".split(\",\")   # ['a', 'b', 'c']\n\"  hi \".strip()       # 'hi'\n\"Haus\".find(\"z\")      # -1"
+    },
+    {
+     "titel": "Escape-Zeichen",
+     "text": "Ein Backslash leitet etwas Besonderes ein: \\n neue Zeile, \\t Tabulator, \\\\ ein echter Backslash.",
+     "code": "print(\"A\\nB\")   # A und B in zwei Zeilen"
+    },
+    {
+     "titel": "Texte vergleichen",
+     "text": "Python vergleicht Zeichen für Zeichen nach ihrer ASCII-Nummer. Das erste unterschiedliche Zeichen entscheidet. Großbuchstaben haben kleinere Nummern als Kleinbuchstaben (A = 65, a = 97).",
+     "code": "\"BA\" > \"AB\"   # True, weil B (66) > A (65)\n\"Z\" < \"a\"     # True, 90 < 97"
+    }
+   ],
+   "fragen": [
+    {
+     "id": "m2-1",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "s = \"Python\"\nprint(s[0], s[-1])",
+     "erklaerung": "Index 0 ist das erste Zeichen (P), -1 das letzte (n).",
+     "optionen": [
+      "P n",
+      "P o",
+      "y n",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m2-2",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"Mannheim\"[1:4])",
+     "erklaerung": "Start 1 (a) ist dabei, Ende 4 nicht. Also die Zeichen an Position 1, 2, 3: ann.",
+     "optionen": [
+      "ann",
+      "Mann",
+      "annh",
+      "anh"
+     ]
+    },
+    {
+     "id": "m2-3",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "s = \"Mannheim\"\nprint(s[:3], s[5:])",
+     "erklaerung": "[:3] = Position 0 bis 2 (Man). [5:] = ab Position 5 bis zum Ende (eim).",
+     "optionen": [
+      "Man eim",
+      "Mann heim",
+      "Man heim",
+      "Mann eim"
+     ]
+    },
+    {
+     "id": "m2-4",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"ABCDEF\"[::2])",
+     "erklaerung": "Schrittweite 2: jedes zweite Zeichen, beginnend bei Index 0. A, C, E.",
+     "optionen": [
+      "ACE",
+      "ABC",
+      "BDF",
+      "AC"
+     ]
+    },
+    {
+     "id": "m2-5",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"Hallo\"[::-1])",
+     "erklaerung": "Schrittweite -1 läuft rückwärts. So dreht man einen Text um: ollaH.",
+     "optionen": [
+      "ollaH",
+      "Hallo",
+      "oH",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m2-6",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "s = \"hallo\"\ns.upper()\nprint(s)",
+     "erklaerung": "Anfängerfalle: upper() liefert einen neuen Text, der hier nirgends gespeichert wird. s bleibt unverändert.",
+     "optionen": [
+      "hallo",
+      "HALLO",
+      "Hallo",
+      "None"
+     ]
+    },
+    {
+     "id": "m2-7",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "s = \"hallo\"\ns = s.upper()\nprint(s)",
+     "erklaerung": "Diesmal wird das Ergebnis wieder in s gespeichert. Deshalb ist s jetzt HALLO.",
+     "optionen": [
+      "HALLO",
+      "hallo",
+      "Hallo",
+      "None"
+     ]
+    },
+    {
+     "id": "m2-8",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"Banane\".replace(\"a\", \"o\"))",
+     "erklaerung": "replace ersetzt ALLE Vorkommen, nicht nur das erste.",
+     "optionen": [
+      "Bonone",
+      "Bonane",
+      "Banone",
+      "Banane"
+     ]
+    },
+    {
+     "id": "m2-9",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"a,b,c\".split(\",\"))",
+     "erklaerung": "split teilt den Text an jedem Komma und liefert eine LISTE von Texten.",
+     "optionen": [
+      "['a', 'b', 'c']",
+      "a b c",
+      "('a', 'b', 'c')",
+      "abc"
+     ]
+    },
+    {
+     "id": "m2-10",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(len(\"Hallo Welt\"))",
+     "erklaerung": "len zählt alle Zeichen, auch das Leerzeichen: 5 + 1 + 4 = 10.",
+     "optionen": [
+      "10",
+      "9",
+      "2",
+      "11"
+     ]
+    },
+    {
+     "id": "m2-11",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"Hallo\".find(\"l\"), \"Hallo\".find(\"z\"))",
+     "erklaerung": "find gibt die Position des ERSTEN Treffers (l an Position 2). Gibt es keinen Treffer, kommt -1.",
+     "optionen": [
+      "2 -1",
+      "3 0",
+      "2 None",
+      "l -1"
+     ]
+    },
+    {
+     "id": "m2-12",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"ha\" * 3)",
+     "erklaerung": "* wiederholt einen Text: hahaha.",
+     "optionen": [
+      "hahaha",
+      "ha3",
+      "ha ha ha",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m2-13",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"BA\" > \"AB\")",
+     "erklaerung": "Das erste Zeichen entscheidet: B (66) ist größer als A (65), also True. Der Rest wird gar nicht mehr angeschaut.",
+     "kurs": true,
+     "optionen": [
+      "True",
+      "False",
+      "Fehler",
+      "BA"
+     ]
+    },
+    {
+     "id": "m2-14",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"Zebra\" < \"apfel\")",
+     "erklaerung": "Großbuchstaben kommen vor Kleinbuchstaben: Z hat 90, a hat 97. 90 < 97, also True, obwohl Z im Alphabet hinten ist.",
+     "optionen": [
+      "True",
+      "False",
+      "Fehler",
+      "Zebra"
+     ]
+    },
+    {
+     "id": "m2-15",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(ord(\"A\"), chr(98))",
+     "erklaerung": "ord gibt die ASCII-Nummer eines Zeichens (A = 65), chr macht aus einer Nummer das Zeichen (98 = b).",
+     "optionen": [
+      "65 b",
+      "A b",
+      "65 a",
+      "97 b"
+     ]
+    },
+    {
+     "id": "m2-16",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"  Hi  \".strip() + \"!\")",
+     "erklaerung": "strip() entfernt Leerzeichen links und rechts, nicht in der Mitte.",
+     "optionen": [
+      "Hi!",
+      "  Hi  !",
+      "Hi  !",
+      "  Hi!"
+     ]
+    },
+    {
+     "id": "m2-17",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"-\".join([\"a\", \"b\", \"c\"]))",
+     "erklaerung": "join verbindet die Elemente einer Liste zu einem Text, mit dem Zeichen davor als Trenner.",
+     "optionen": [
+      "a-b-c",
+      "abc",
+      "['a-b-c']",
+      "a b c"
+     ]
+    },
+    {
+     "id": "m2-18",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"A\\nB\")",
+     "erklaerung": "\\n ist ein Zeilenumbruch. Python gibt A und B in zwei Zeilen aus.",
+     "optionen": [
+      "A\nB",
+      "A\\nB",
+      "A B",
+      "AnB"
+     ]
+    },
+    {
+     "id": "m2-19",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "s = \"Haus\"\ns[0] = \"M\"",
+     "erklaerung": "Strings sind unveränderlich. Man kann einzelne Zeichen nicht austauschen. Richtig wäre: s = \"M\" + s[1:].",
+     "optionen": [
+      "TypeError",
+      "Kein Fehler, s ist jetzt Maus",
+      "IndexError",
+      "ValueError"
+     ],
+     "meldung": "TypeError: 'str' object does not support item assignment"
+    },
+    {
+     "id": "m2-20",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "s = \"Haus\"\nprint(s[4])",
+     "erklaerung": "\"Haus\" hat 4 Zeichen mit den Positionen 0 bis 3. Position 4 gibt es nicht: IndexError.",
+     "optionen": [
+      "IndexError",
+      "TypeError",
+      "Kein Fehler, Ausgabe s",
+      "KeyError"
+     ],
+     "meldung": "IndexError: string index out of range"
+    },
+    {
+     "id": "m2-21",
+     "typ": "welcher",
+     "frage": "Welcher Code macht aus \"mannheim\" den Text \"Mannheim\"?",
+     "code": null,
+     "erklaerung": "Ersten Buchstaben groß machen und den Rest ab Position 1 anhängen. s[0] = \"M\" geht nicht (unveränderlich), und s.upper() macht ALLES groß.",
+     "optionen": [
+      "s = \"mannheim\"\ns = s[0].upper() + s[1:]",
+      "s = \"mannheim\"\ns[0] = \"M\"",
+      "s = \"mannheim\"\ns.upper(0)",
+      "s = \"mannheim\"\ns = s.upper()"
+     ]
+    },
+    {
+     "id": "m2-22",
+     "typ": "meldung",
+     "frage": "Was bedeutet: TypeError: 'str' object does not support item assignment",
+     "code": null,
+     "erklaerung": "item assignment = einem Element etwas zuweisen. Strings sind unveränderlich, deshalb geht s[0] = \"X\" nicht.",
+     "optionen": [
+      "Man kann einem einzelnen Zeichen in einem Text keinen neuen Wert geben",
+      "Der Text ist zu lang",
+      "Man hat vergessen, den Text in Anführungszeichen zu setzen",
+      "Die Variable gibt es nicht"
+     ]
+    },
+    {
+     "id": "m2-23",
+     "typ": "karte",
+     "frage": "Gib aus, wie oft der Buchstabe \"e\" in \"Wirtschaftsingenieurwesen\" vorkommt.",
+     "code": "print(\"Wirtschaftsingenieurwesen\".count(\"e\"))",
+     "erklaerung": "count zählt, wie oft ein Teiltext vorkommt.",
+     "ausgabe": "4"
+    },
+    {
+     "id": "m2-24",
+     "typ": "karte",
+     "frage": "Mach aus \"  python ist super  \" den Text \"PYTHON IST SUPER\" (ohne Leerzeichen am Rand).",
+     "code": "print(\"  python ist super  \".strip().upper())",
+     "erklaerung": "Methoden kann man hintereinander schreiben: erst strip, dann upper.",
+     "ausgabe": "PYTHON IST SUPER"
+    }
+   ],
+   "wissen_jetzt": [
+    "wie Index (ab 0, negativ von hinten) und Slicing (Ende nicht dabei) funktionieren",
+    "dass String-Methoden einen neuen Text liefern und das Original nicht ändern",
+    "wie split, join, replace, strip, find und count arbeiten",
+    "warum \"BA\" > \"AB\" True ist"
+   ]
+  },
+  {
+   "nr": 3,
+   "titel": "Listen und Tupel",
+   "symbol": "📋",
+   "ziele": [
+    "Listen anlegen, lesen und verändern",
+    "Methoden wie append, extend, sort von Funktionen wie sorted unterscheiden",
+    "Aliasing verstehen: wann zwei Namen dieselbe Liste meinen",
+    "Wissen, wann ein Tupel besser passt"
+   ],
+   "lernen": [
+    {
+     "titel": "Liste",
+     "text": "Eine Liste [ ] sammelt mehrere Werte in fester Reihenfolge. Sie ist veränderlich: Man kann Elemente ändern, anhängen und löschen. Index und Slicing wie bei Strings.",
+     "code": "L = [10, 20, 30]\nL[0] = 99     # [99, 20, 30]\nL.append(40)  # [99, 20, 30, 40]"
+    },
+    {
+     "titel": "append oder extend",
+     "text": "append hängt EIN Element an, auch wenn es selbst eine Liste ist. extend hängt jedes Element einzeln an.",
+     "code": "L = [1, 2]\nL.append([3, 4])  # [1, 2, [3, 4]]\nL = [1, 2]\nL.extend([3, 4])  # [1, 2, 3, 4]"
+    },
+    {
+     "titel": "Methoden geben None zurück",
+     "text": "Listen-Methoden wie append, sort, reverse ändern die Liste direkt und geben None zurück. Deshalb nie L = L.sort() schreiben, sonst ist die Liste weg.",
+     "code": "L.sort()           # richtig\nneu = sorted(L)    # sorted gibt eine neue Liste"
+    },
+    {
+     "titel": "sort() oder sorted()",
+     "text": "L.sort() sortiert das Original. sorted(L) lässt das Original in Ruhe und gibt eine neue sortierte Liste zurück. Wird die nicht gespeichert, ist sie weg.",
+     "code": "L = [3, 1, 2]\nsorted(L)   # [1, 2, 3], aber L bleibt [3, 1, 2]"
+    },
+    {
+     "titel": "Aliasing",
+     "text": "b = a macht KEINE Kopie. Beide Namen zeigen auf dieselbe Liste. Ändert man b, ändert sich auch a. Eine echte Kopie gibt es mit a.copy() oder a[:].",
+     "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)   # [1, 2, 3]"
+    },
+    {
+     "titel": "Tupel",
+     "text": "Ein Tupel ( ) ist wie eine Liste, aber unveränderlich. Gut für Dinge, die sich nicht ändern sollen, z. B. Koordinaten oder ein Datum.",
+     "code": "punkt = (3, 4)\npunkt[0]       # 3\npunkt[0] = 5   # TypeError"
+    }
+   ],
+   "fragen": [
+    {
+     "id": "m3-1",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "L = [1, 3, 2]\nsorted(L)\nprint(L)",
+     "erklaerung": "sorted(L) baut eine NEUE sortierte Liste, die hier nirgends gespeichert wird. L bleibt unverändert.",
+     "kurs": true,
+     "optionen": [
+      "[1, 3, 2]",
+      "[1, 2, 3]",
+      "[3, 2, 1]",
+      "None"
+     ]
+    },
+    {
+     "id": "m3-2",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "L = [4, 1, 3]\nL.sort()\nprint(L)",
+     "erklaerung": "sort() verändert die Liste selbst. Danach ist L sortiert.",
+     "optionen": [
+      "[1, 3, 4]",
+      "[4, 1, 3]",
+      "None",
+      "[4, 3, 1]"
+     ]
+    },
+    {
+     "id": "m3-3",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "L = [5, 2, 8]\nL = L.sort()\nprint(L)",
+     "erklaerung": "Anfängerfalle: sort() gibt None zurück, und genau das wird hier in L gespeichert. Die Liste ist weg.",
+     "optionen": [
+      "None",
+      "[2, 5, 8]",
+      "[5, 2, 8]",
+      "TypeError"
+     ]
+    },
+    {
+     "id": "m3-4",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "L = [4, 1, 3]\nprint(sorted(L, reverse=True))",
+     "erklaerung": "reverse=True sortiert absteigend, vom größten zum kleinsten.",
+     "optionen": [
+      "[4, 3, 1]",
+      "[1, 3, 4]",
+      "[3, 1, 4]",
+      "[4, 1, 3]"
+     ]
+    },
+    {
+     "id": "m3-5",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "L = [1, 2]\nL.append([3, 4])\nprint(L)",
+     "erklaerung": "append hängt genau EIN Element an. Hier ist das eine Liste, also steckt eine Liste in der Liste.",
+     "optionen": [
+      "[1, 2, [3, 4]]",
+      "[1, 2, 3, 4]",
+      "[1, 2, 3, 4, [3, 4]]",
+      "[[1, 2], [3, 4]]"
+     ]
+    },
+    {
+     "id": "m3-6",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "L = [1, 2]\nL.extend([3, 4])\nprint(L)",
+     "erklaerung": "extend hängt jedes Element einzeln an.",
+     "optionen": [
+      "[1, 2, 3, 4]",
+      "[1, 2, [3, 4]]",
+      "[[1, 2], 3, 4]",
+      "[4, 6]"
+     ]
+    },
+    {
+     "id": "m3-7",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "a = [1, 2]\nb = a\nb.append(3)\nprint(a)",
+     "erklaerung": "b = a ist keine Kopie. a und b sind zwei Namen für DIESELBE Liste.",
+     "optionen": [
+      "[1, 2, 3]",
+      "[1, 2]",
+      "[3]",
+      "[1, 2, 3, 3]"
+     ]
+    },
+    {
+     "id": "m3-8",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "a = [1, 2]\nb = a.copy()\nb.append(3)\nprint(a)",
+     "erklaerung": "copy() macht eine echte Kopie. Änderungen an b betreffen a nicht.",
+     "optionen": [
+      "[1, 2]",
+      "[1, 2, 3]",
+      "[3]",
+      "None"
+     ]
+    },
+    {
+     "id": "m3-9",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "L = [10, 20, 30, 40]\nprint(L[1:3])",
+     "erklaerung": "Slicing wie bei Strings: Start 1 dabei, Ende 3 nicht. Also Positionen 1 und 2.",
+     "optionen": [
+      "[20, 30]",
+      "[10, 20, 30]",
+      "[20, 30, 40]",
+      "[20]"
+     ]
+    },
+    {
+     "id": "m3-10",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "L = [10, 20, 30]\nprint(L[-1], len(L))",
+     "erklaerung": "-1 ist das letzte Element. len zählt 3 Elemente.",
+     "optionen": [
+      "30 3",
+      "10 3",
+      "30 2",
+      "-1 3"
+     ]
+    },
+    {
+     "id": "m3-11",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "L = [1, 2, 2, 3]\nL.remove(2)\nprint(L)",
+     "erklaerung": "remove entfernt den ersten passenden WERT, nicht alle und nicht die Position.",
+     "optionen": [
+      "[1, 2, 3]",
+      "[1, 3]",
+      "[1, 2, 3, 2]",
+      "[1, 2, 2]"
+     ]
+    },
+    {
+     "id": "m3-12",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "L = [10, 20, 30]\nx = L.pop()\nprint(x, L)",
+     "erklaerung": "pop() ohne Zahl nimmt das letzte Element heraus und gibt es zurück.",
+     "optionen": [
+      "30 [10, 20]",
+      "10 [20, 30]",
+      "None [10, 20]",
+      "30 [10, 20, 30]"
+     ]
+    },
+    {
+     "id": "m3-13",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "L = [10, 20, 30]\ndel L[0]\nprint(L)",
+     "erklaerung": "del L[0] löscht das Element an Position 0.",
+     "optionen": [
+      "[20, 30]",
+      "[10, 20]",
+      "[None, 20, 30]",
+      "[10, 20, 30]"
+     ]
+    },
+    {
+     "id": "m3-14",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(\"a b c\".split())",
+     "erklaerung": "split() ohne Angabe teilt an Leerzeichen und liefert eine Liste.",
+     "optionen": [
+      "['a', 'b', 'c']",
+      "a b c",
+      "['a b c']",
+      "('a', 'b', 'c')"
+     ]
+    },
+    {
+     "id": "m3-15",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "t = (1, 2, 3)\nprint(t[1:], len(t))",
+     "erklaerung": "Slicing bei einem Tupel liefert wieder ein Tupel.",
+     "optionen": [
+      "(2, 3) 3",
+      "[2, 3] 3",
+      "(1, 2) 3",
+      "(2, 3) 2"
+     ]
+    },
+    {
+     "id": "m3-16",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "x = [1, 2].append(3)\nprint(x)",
+     "erklaerung": "append verändert die Liste, gibt aber selbst None zurück. In x landet also None.",
+     "optionen": [
+      "None",
+      "[1, 2, 3]",
+      "3",
+      "[3]"
+     ]
+    },
+    {
+     "id": "m3-17",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "L = [[1, 2], [3, 4]]\nprint(L[1][0])",
+     "erklaerung": "L[1] ist die zweite innere Liste [3, 4]. Davon Position 0: 3.",
+     "optionen": [
+      "3",
+      "2",
+      "[3, 4]",
+      "1"
+     ]
+    },
+    {
+     "id": "m3-18",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "t = (1, 2, 3)\nt[0] = 9",
+     "erklaerung": "Tupel sind unveränderlich. Ein Element austauschen geht nicht.",
+     "optionen": [
+      "TypeError",
+      "Kein Fehler, t ist (9, 2, 3)",
+      "IndexError",
+      "ValueError"
+     ],
+     "meldung": "TypeError: 'tuple' object does not support item assignment"
+    },
+    {
+     "id": "m3-19",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "L = [1, 2, 3]\nL.remove(5)",
+     "erklaerung": "remove sucht den WERT 5. Gibt es ihn nicht, kommt ValueError (x not in list).",
+     "optionen": [
+      "ValueError",
+      "Kein Fehler, L bleibt gleich",
+      "IndexError",
+      "KeyError"
+     ],
+     "meldung": "ValueError: list.remove(x): x not in list"
+    },
+    {
+     "id": "m3-20",
+     "typ": "wissen",
+     "frage": "Was ist der Unterschied zwischen Liste und Tupel?",
+     "code": null,
+     "erklaerung": "Beide sind geordnet und haben einen Index. Der wichtige Unterschied: Listen sind veränderlich, Tupel nicht.",
+     "optionen": [
+      "Listen kann man ändern, Tupel nicht",
+      "Tupel können keine Zahlen enthalten",
+      "Listen haben keine Reihenfolge",
+      "Es gibt keinen Unterschied außer den Klammern"
+     ]
+    },
+    {
+     "id": "m3-21",
+     "typ": "wissen",
+     "frage": "Welche Struktur passt am besten für GPS-Koordinaten eines Lagers, die sich nie ändern?",
+     "code": null,
+     "erklaerung": "Fester Inhalt, der nicht aus Versehen geändert werden soll: Tupel.",
+     "optionen": [
+      "Tupel",
+      "Liste",
+      "String",
+      "bool"
+     ]
+    },
+    {
+     "id": "m3-22",
+     "typ": "finden",
+     "frage": "Finde den Fehler: Die Liste soll sortiert ausgegeben werden, aber es kommt None.",
+     "code": "noten = [3, 1, 2]\nnoten = noten.sort()\nprint(noten)",
+     "erklaerung": "Richtig: noten.sort() und dann print(noten). Oder: print(sorted(noten)).",
+     "optionen": [
+      "sort() gibt None zurück, das wird in noten gespeichert",
+      "print braucht eckige Klammern",
+      "Listen kann man nicht sortieren",
+      "Man muss sort(noten) schreiben"
+     ]
+    },
+    {
+     "id": "m3-23",
+     "typ": "karte",
+     "frage": "Lege eine Liste mit den Zahlen 5, 3, 8 an, hänge 1 an und gib die Liste sortiert aus.",
+     "code": "L = [5, 3, 8]\nL.append(1)\nL.sort()\nprint(L)",
+     "erklaerung": "append hängt an, sort sortiert die Liste selbst.",
+     "ausgabe": "[1, 3, 5, 8]"
+    },
+    {
+     "id": "m3-24",
+     "typ": "karte",
+     "frage": "Mach aus dem Text \"rot,grün,blau\" eine Liste und gib das zweite Element aus.",
+     "code": "farben = \"rot,grün,blau\".split(\",\")\nprint(farben[1])",
+     "erklaerung": "split(\",\") macht die Liste, Index 1 ist das zweite Element.",
+     "ausgabe": "grün"
+    }
+   ],
+   "wissen_jetzt": [
+    "wie du Listen veränderst (append, extend, remove, pop, del)",
+    "dass Listen-Methoden None zurückgeben und sorted() eine neue Liste liefert",
+    "dass b = a keine Kopie ist",
+    "wann ein Tupel besser passt als eine Liste"
+   ]
+  },
+  {
+   "nr": 4,
+   "titel": "Dictionaries und Sets",
+   "symbol": "🗂️",
+   "ziele": [
+    "Mit Schlüssel-Wert-Paaren arbeiten (lesen, ergänzen, löschen, prüfen)",
+    "keys(), values(), items() und get() einsetzen",
+    "Sets als Mengen ohne Duplikate verstehen",
+    "Schnittmenge, Vereinigung und Differenz lesen"
+   ],
+   "lernen": [
+    {
+     "titel": "Dictionary",
+     "text": "Ein Dictionary { } speichert Paare aus Schlüssel (Key) und Wert, wie ein Wörterbuch: Wort → Übersetzung. Man greift über den Schlüssel zu, nicht über eine Position.",
+     "code": "lager = {\"KLT\": 40, \"GiBo\": 12}\nlager[\"KLT\"]        # 40\nlager[\"Palette\"] = 5  # neues Paar"
+    },
+    {
+     "titel": "Keys sind eindeutig",
+     "text": "Jeder Schlüssel kommt nur einmal vor. Schreibt man einen vorhandenen Schlüssel noch einmal, wird der alte Wert überschrieben. Schlüssel müssen unveränderlich sein (Zahl, Text, Tupel), Listen gehen nicht.",
+     "code": "d = {\"a\": 1, \"a\": 2}\nprint(d)   # {'a': 2}"
+    },
+    {
+     "titel": "Lesen ohne Absturz",
+     "text": "d[\"x\"] gibt KeyError, wenn es x nicht gibt. d.get(\"x\", 0) gibt stattdessen 0 zurück. Mit \"x\" in d prüfst du, ob der Schlüssel existiert (in schaut nur auf die Keys!).",
+     "code": "d = {\"a\": 1}\nd.get(\"b\", 0)   # 0\n\"a\" in d        # True\n1 in d          # False"
+    },
+    {
+     "titel": "keys, values, items",
+     "text": "d.keys() alle Schlüssel, d.values() alle Werte, d.items() alle Paare als Tupel. Mit list(...) macht man eine echte Liste daraus.",
+     "code": "d = {\"a\": 1, \"b\": 2}\nlist(d.keys())    # ['a', 'b']\nlist(d.items())   # [('a', 1), ('b', 2)]"
+    },
+    {
+     "titel": "Set = Menge",
+     "text": "Ein Set { } enthält jeden Wert nur einmal und hat keine Reihenfolge (also keinen Index). Praktisch, um Duplikate loszuwerden. Achtung: {} ist ein leeres DICTIONARY, ein leeres Set ist set().",
+     "code": "set([1, 1, 2, 2])  # {1, 2}\nleer = set()"
+    },
+    {
+     "titel": "Mengen-Rechnen",
+     "text": "& Schnittmenge (in beiden), | Vereinigung (in mindestens einer), - Differenz (links, aber nicht rechts), issubset: ist alles links auch rechts enthalten?",
+     "code": "a = {1, 2, 3}\nb = {2, 3, 4}\na & b   # {2, 3}\na | b   # {1, 2, 3, 4}\na - b   # {1}"
+    }
+   ],
+   "fragen": [
+    {
+     "id": "m4-1",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "inventory = {}\nprint(type(inventory))",
+     "erklaerung": "Leere geschweifte Klammern sind ein leeres Dictionary. Ein leeres Set baut man mit set().",
+     "kurs": true,
+     "optionen": [
+      "<class 'dict'>",
+      "<class 'set'>",
+      "<class 'list'>",
+      "None"
+     ]
+    },
+    {
+     "id": "m4-2",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "d = {\"A\": 1, \"B\": 2, \"C\": 3}\nprint(list(d.keys()))",
+     "erklaerung": "keys() liefert die Schlüssel, list() macht eine echte Liste daraus.",
+     "kurs": true,
+     "optionen": [
+      "['A', 'B', 'C']",
+      "[1, 2, 3]",
+      "['A', 1, 'B', 2, 'C', 3]",
+      "dict_keys"
+     ]
+    },
+    {
+     "id": "m4-3",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "d = {\"A\": 1}\nd[\"B\"] = 2\nprint(d)",
+     "erklaerung": "Mit d[neuer_schlüssel] = wert legt man ein neues Paar an.",
+     "optionen": [
+      "{'A': 1, 'B': 2}",
+      "{'A': 1}",
+      "{'B': 2}",
+      "[('A', 1), ('B', 2)]"
+     ]
+    },
+    {
+     "id": "m4-4",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "d = {\"a\": 1, \"a\": 2}\nprint(d)",
+     "erklaerung": "Schlüssel sind eindeutig. Der zweite Eintrag überschreibt den ersten.",
+     "optionen": [
+      "{'a': 2}",
+      "{'a': 1, 'a': 2}",
+      "{'a': 1}",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m4-5",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "d = {\"a\": 1, \"b\": 2}\nprint(\"a\" in d, 1 in d)",
+     "erklaerung": "in prüft bei einem Dictionary nur die SCHLÜSSEL. \"a\" ist ein Key, 1 ist nur ein Wert.",
+     "optionen": [
+      "True False",
+      "True True",
+      "False True",
+      "True 1"
+     ]
+    },
+    {
+     "id": "m4-6",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "d = {\"a\": 1}\nprint(d.get(\"b\", 0))",
+     "erklaerung": "get liefert den Ersatzwert (hier 0), wenn es den Schlüssel nicht gibt. Kein Absturz.",
+     "optionen": [
+      "0",
+      "None",
+      "KeyError",
+      "b"
+     ]
+    },
+    {
+     "id": "m4-7",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "d = {\"a\": 1, \"b\": 2}\nprint(list(d.values()))",
+     "erklaerung": "values() liefert nur die Werte.",
+     "optionen": [
+      "[1, 2]",
+      "['a', 'b']",
+      "[('a', 1), ('b', 2)]",
+      "3"
+     ]
+    },
+    {
+     "id": "m4-8",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "d = {\"a\": 1, \"b\": 2}\ndel d[\"a\"]\nprint(d)",
+     "erklaerung": "del entfernt das ganze Paar mit diesem Schlüssel.",
+     "optionen": [
+      "{'b': 2}",
+      "{'a': 1}",
+      "{}",
+      "{'a': None, 'b': 2}"
+     ]
+    },
+    {
+     "id": "m4-9",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "d = {\"x\": [1, 2]}\nprint(d[\"x\"][1])",
+     "erklaerung": "d[\"x\"] ist die Liste [1, 2]. Davon Position 1: 2.",
+     "optionen": [
+      "2",
+      "1",
+      "[1, 2]",
+      "x"
+     ]
+    },
+    {
+     "id": "m4-10",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print({\"A\", \"A\"})",
+     "erklaerung": "Eine Menge enthält jeden Wert nur einmal. Das zweite \"A\" fällt weg.",
+     "kurs": true,
+     "optionen": [
+      "{'A'}",
+      "{'A', 'A'}",
+      "{'AA'}",
+      "['A']"
+     ]
+    },
+    {
+     "id": "m4-11",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(len({1, 1, 2, 2, 3}))",
+     "erklaerung": "Duplikate fallen weg, übrig bleiben 1, 2, 3.",
+     "optionen": [
+      "3",
+      "5",
+      "2",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m4-12",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print({\"a\", \"b\"} & {\"a\"})",
+     "erklaerung": "& ist die Schnittmenge: nur was in BEIDEN Mengen ist.",
+     "kurs": true,
+     "optionen": [
+      "{'a'}",
+      "{'a', 'b'}",
+      "{'b'}",
+      "set()"
+     ]
+    },
+    {
+     "id": "m4-13",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "a = {1, 2, 3}\nb = {2, 3, 4}\nprint(a - b, b - a)",
+     "erklaerung": "a - b: was in a ist, aber nicht in b. b - a umgekehrt. Die Reihenfolge ist wichtig!",
+     "optionen": [
+      "{1} {4}",
+      "{2, 3} {2, 3}",
+      "{1, 4} {1, 4}",
+      "{4} {1}"
+     ]
+    },
+    {
+     "id": "m4-14",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "a = {1, 2}\nb = {2, 3}\nprint(sorted(a | b))",
+     "erklaerung": "| ist die Vereinigung: alles, was in mindestens einer Menge ist, ohne Doppelte. sorted macht eine sortierte Liste zum Anzeigen.",
+     "optionen": [
+      "[1, 2, 3]",
+      "[2]",
+      "[1, 3]",
+      "[1, 2, 2, 3]"
+     ]
+    },
+    {
+     "id": "m4-15",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print({1, 2}.issubset({1, 2, 3}))",
+     "erklaerung": "Teilmenge heißt: alles aus der linken Menge ist auch in der rechten.",
+     "optionen": [
+      "True",
+      "False",
+      "{1, 2}",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m4-16",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "s = {1, 2}\ns.add(2)\ns.add(3)\nprint(len(s))",
+     "erklaerung": "2 ist schon drin und wird nicht doppelt gespeichert. Nur 3 kommt dazu: {1, 2, 3}.",
+     "optionen": [
+      "3",
+      "4",
+      "2",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m4-17",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "d = {\"A\": 1}\nprint(d[\"D\"])",
+     "erklaerung": "Den Schlüssel \"D\" gibt es nicht: KeyError. Mit d.get(\"D\") käme None ohne Fehler.",
+     "kurs": true,
+     "optionen": [
+      "KeyError",
+      "Kein Fehler, Ausgabe None",
+      "IndexError",
+      "NameError"
+     ],
+     "meldung": "KeyError: 'D'"
+    },
+    {
+     "id": "m4-18",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "s = {1, 2, 3}\nprint(s[0])",
+     "erklaerung": "Sets haben keine Reihenfolge und damit keinen Index. s[0] ist ein TypeError.",
+     "optionen": [
+      "TypeError",
+      "Kein Fehler, Ausgabe 1",
+      "IndexError",
+      "KeyError"
+     ],
+     "meldung": "TypeError: 'set' object is not subscriptable"
+    },
+    {
+     "id": "m4-19",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "d = {[1, 2]: \"Liste\"}",
+     "erklaerung": "Schlüssel müssen unveränderlich sein. Eine Liste ist veränderlich (unhashable), das gibt TypeError. Ein Tupel (1, 2) ginge.",
+     "optionen": [
+      "TypeError",
+      "Kein Fehler",
+      "KeyError",
+      "ValueError"
+     ],
+     "meldung": "TypeError: unhashable type: 'list'"
+    },
+    {
+     "id": "m4-20",
+     "typ": "wissen",
+     "frage": "Was ist der Unterschied zwischen einem Dictionary und einem Set?",
+     "code": null,
+     "erklaerung": "Beide nutzen geschweifte Klammern. Steht ein Doppelpunkt drin, ist es ein Dictionary.",
+     "optionen": [
+      "Ein Dictionary speichert Schlüssel-Wert-Paare, ein Set nur einzelne Werte ohne Doppelte",
+      "Ein Set hat eckige Klammern",
+      "Ein Dictionary kann keine Texte speichern",
+      "Es gibt keinen, beide haben { }"
+     ]
+    },
+    {
+     "id": "m4-21",
+     "typ": "meldung",
+     "frage": "Was bedeutet: KeyError: 'Preis'",
+     "code": null,
+     "erklaerung": "KeyError kommt immer beim Zugriff mit einem Schlüssel, den es nicht gibt. Tipp: mit print(d.keys()) nachschauen, welche Schlüssel es gibt (Groß- und Kleinschreibung!).",
+     "optionen": [
+      "Im Dictionary gibt es keinen Schlüssel 'Preis'",
+      "Die Variable Preis ist nicht definiert",
+      "Der Preis ist kein int",
+      "Die Liste ist zu kurz"
+     ]
+    },
+    {
+     "id": "m4-22",
+     "typ": "wissen",
+     "frage": "Welche Struktur passt für: Postleitzahl → Stadt?",
+     "code": null,
+     "erklaerung": "Zu jedem Schlüssel (PLZ) gehört ein Wert (Stadt): klassischer Fall für ein Dictionary.",
+     "optionen": [
+      "Dictionary",
+      "Set",
+      "Tupel",
+      "String"
+     ]
+    },
+    {
+     "id": "m4-23",
+     "typ": "karte",
+     "frage": "Lege ein Dictionary preise mit \"Apfel\": 0.5 und \"Brot\": 2.0 an, erhöhe den Brotpreis auf 2.5 und gib den Brotpreis aus.",
+     "code": "preise = {\"Apfel\": 0.5, \"Brot\": 2.0}\npreise[\"Brot\"] = 2.5\nprint(preise[\"Brot\"])",
+     "erklaerung": "Zuweisen an einen vorhandenen Schlüssel überschreibt den Wert.",
+     "ausgabe": "2.5"
+    },
+    {
+     "id": "m4-24",
+     "typ": "karte",
+     "frage": "Finde heraus, welche Kurse Anna und Ben BEIDE belegen: anna = {\"Python\", \"Logistik\", \"BWL\"}, ben = {\"Logistik\", \"Mathe\", \"BWL\"}. Gib das Ergebnis sortiert aus.",
+     "code": "anna = {\"Python\", \"Logistik\", \"BWL\"}\nben = {\"Logistik\", \"Mathe\", \"BWL\"}\nprint(sorted(anna & ben))",
+     "erklaerung": "& liefert die Schnittmenge.",
+     "ausgabe": "['BWL', 'Logistik']"
+    }
+   ],
+   "wissen_jetzt": [
+    "wie du in einem Dictionary liest, ergänzt, änderst und löschst",
+    "dass in nur die Schlüssel prüft und get() einen KeyError verhindert",
+    "dass Sets keine Duplikate und keinen Index haben",
+    "was & | und - bei Mengen bedeuten"
+   ]
+  },
+  {
+   "nr": 5,
+   "titel": "Bedingungen und Schleifen",
+   "symbol": "🔁",
+   "ziele": [
+    "if / elif / else lesen und vorhersagen, welcher Zweig läuft",
+    "for-Schleifen mit Listen, Texten und range() verstehen",
+    "while-Schleifen mit break und continue verfolgen",
+    "Die typischen Fehler finden: fehlender Doppelpunkt, falsche Einrückung"
+   ],
+   "lernen": [
+    {
+     "titel": "Doppelpunkt + Einrückung",
+     "text": "Python erkennt Blöcke nur an der Einrückung (4 Leerzeichen), nicht an { } wie C++. Steht am Zeilenende ein Doppelpunkt (if, for, while, def), MUSS die nächste Zeile eingerückt sein. Ohne Doppelpunkt: nicht einrücken.",
+     "code": "for zahl in range(3):\n    print(zahl)   # gehört zur Schleife\nprint(\"fertig\")   # läuft danach einmal"
+    },
+    {
+     "titel": "if / elif / else",
+     "text": "Python prüft von oben nach unten. Der ERSTE Zweig, der stimmt, läuft, alle anderen werden übersprungen. else läuft nur, wenn nichts davor gepasst hat.",
+     "code": "note = 2.3\nif note <= 1.5:\n    print(\"sehr gut\")\nelif note <= 2.5:\n    print(\"gut\")\nelse:\n    print(\"geht so\")"
+    },
+    {
+     "titel": "for + range",
+     "text": "range(start, stop, schritt) erzeugt Zahlen. stop ist NICHT dabei. range(3) ist 0, 1, 2. Die Schleifenvariable (hier i) ist ein frei erfundener Name.",
+     "code": "for i in range(1, 6, 2):\n    print(i)   # 1, 3, 5"
+    },
+    {
+     "titel": "for über eine Liste oder einen Text",
+     "text": "for geht durch alles, was aus mehreren Teilen besteht: bei einer Liste die Elemente, bei einem Text die einzelnen Zeichen. enumerate liefert zusätzlich die Nummer.",
+     "code": "for farbe in [\"rot\", \"blau\"]:\n    print(farbe)\nfor i, farbe in enumerate([\"rot\", \"blau\"]):\n    print(i, farbe)   # 0 rot, 1 blau"
+    },
+    {
+     "titel": "while",
+     "text": "while läuft, solange die Bedingung True ist. Im Block muss sich etwas ändern (z. B. i += 1), sonst läuft sie endlos.",
+     "code": "i = 0\nwhile i < 3:\n    print(i)\n    i += 1"
+    },
+    {
+     "titel": "break und continue",
+     "text": "break beendet die Schleife sofort. continue überspringt nur den Rest DIESES Durchlaufs und macht mit dem nächsten weiter.",
+     "code": "for x in [1, 2, 3, 4]:\n    if x == 2:\n        continue\n    if x == 4:\n        break\n    print(x)   # 1, 3"
+    }
+   ],
+   "fragen": [
+    {
+     "id": "m5-1",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "for i in range(3):\n    print(i)",
+     "erklaerung": "range(3) beginnt bei 0 und hört VOR 3 auf: 0, 1, 2.",
+     "optionen": [
+      "0\n1\n2",
+      "1\n2\n3",
+      "0\n1\n2\n3",
+      "3"
+     ]
+    },
+    {
+     "id": "m5-2",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "for i in range(1, 6, 2):\n    print(i)",
+     "erklaerung": "Start 1, Schrittweite 2, 6 ist nicht dabei: 1, 3, 5.",
+     "optionen": [
+      "1\n3\n5",
+      "1\n2\n3\n4\n5",
+      "1\n3\n5\n6",
+      "2\n4"
+     ]
+    },
+    {
+     "id": "m5-3",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "for num in range(-5, 6):\n    if num == 0:\n        print(num)",
+     "erklaerung": "range(-5, 6) läuft von -5 bis 5. Nur bei 0 wird etwas ausgegeben.",
+     "optionen": [
+      "0",
+      "-5",
+      "6",
+      "(keine Ausgabe)"
+     ]
+    },
+    {
+     "id": "m5-4",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "squares = [\"red\", \"yellow\", \"green\"]\nfor square in squares:\n    print(square)",
+     "erklaerung": "for nimmt ein Element nach dem anderen aus der Liste und legt es in die Variable square.",
+     "kurs": true,
+     "optionen": [
+      "red\nyellow\ngreen",
+      "['red', 'yellow', 'green']",
+      "square\nsquare\nsquare",
+      "r\ne\nd"
+     ]
+    },
+    {
+     "id": "m5-5",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "square = \"blue\"\nfor x in square:\n    print(x)",
+     "erklaerung": "Bei einem Text geht for durch die einzelnen ZEICHEN: b, l, u, e. (Genau das passiert, wenn man aus Versehen square statt squares schreibt.)",
+     "kurs": true,
+     "optionen": [
+      "b\nl\nu\ne",
+      "blue",
+      "['blue']",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m5-6",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "x = 7\nif x > 5:\n    print(\"A\")\nelif x > 3:\n    print(\"B\")\nelse:\n    print(\"C\")",
+     "erklaerung": "Der erste passende Zweig gewinnt. x > 5 stimmt schon, elif wird gar nicht mehr geprüft.",
+     "optionen": [
+      "A",
+      "A\nB",
+      "B",
+      "C"
+     ]
+    },
+    {
+     "id": "m5-7",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "x = 4\nif x > 5:\n    print(\"A\")\nif x > 3:\n    print(\"B\")\nprint(\"C\")",
+     "erklaerung": "Hier sind es zwei getrennte if (kein elif). Das zweite stimmt (B). print(\"C\") ist nicht eingerückt und läuft immer.",
+     "optionen": [
+      "B\nC",
+      "B",
+      "A\nC",
+      "C"
+     ]
+    },
+    {
+     "id": "m5-8",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "i = 0\nwhile i < 3:\n    i += 1\nprint(i)",
+     "erklaerung": "Die Schleife erhöht i, bis i < 3 nicht mehr stimmt, also bis i = 3.",
+     "optionen": [
+      "3",
+      "2",
+      "0",
+      "Endlosschleife"
+     ]
+    },
+    {
+     "id": "m5-9",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "for x in [1, 2, 3, 4, 5]:\n    if x == 3:\n        break\n    print(x)",
+     "erklaerung": "break beendet die Schleife bei 3 sofort. Die 3 wird nicht mehr ausgegeben.",
+     "optionen": [
+      "1\n2",
+      "1\n2\n3",
+      "1\n2\n4\n5",
+      "3"
+     ]
+    },
+    {
+     "id": "m5-10",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "for x in [1, 2, 3, 4]:\n    if x == 2:\n        continue\n    print(x)",
+     "erklaerung": "continue überspringt nur die 2. Danach geht es normal weiter: 1, 3, 4.",
+     "optionen": [
+      "1\n3\n4",
+      "1",
+      "1\n2\n3\n4",
+      "2"
+     ]
+    },
+    {
+     "id": "m5-11",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "summe = 0\nfor z in [4, 5, 6]:\n    summe += z\nprint(summe)",
+     "erklaerung": "Die Schleife addiert nacheinander: 0 + 4 + 5 + 6 = 15.",
+     "optionen": [
+      "15",
+      "6",
+      "456",
+      "4"
+     ]
+    },
+    {
+     "id": "m5-12",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "ratings = [10, 9.5, 8, 5, 10]\ni = 0\nwhile i < len(ratings) and ratings[i] >= 6:\n    print(ratings[i])\n    i += 1",
+     "erklaerung": "Die Schleife läuft, solange die Bewertung mindestens 6 ist. Bei der 5 hört sie auf, die letzte 10 kommt nicht mehr.",
+     "kurs": true,
+     "optionen": [
+      "10\n9.5\n8",
+      "10\n9.5\n8\n5\n10",
+      "10\n9.5\n8\n10",
+      "5"
+     ]
+    },
+    {
+     "id": "m5-13",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "for i, s in enumerate([10.0, 8.5]):\n    print(\"Album\", i, \"Rating\", s)",
+     "erklaerung": "enumerate zählt ab 0 und liefert pro Runde Nummer UND Wert. 10.0 ist ein float und wird mit .0 ausgegeben.",
+     "kurs": true,
+     "optionen": [
+      "Album 0 Rating 10.0\nAlbum 1 Rating 8.5",
+      "Album 1 Rating 10.0\nAlbum 2 Rating 8.5",
+      "Album 0 Rating 10\nAlbum 1 Rating 8.5",
+      "Album i Rating s"
+     ]
+    },
+    {
+     "id": "m5-14",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "wort = \"Lager\"\nanzahl = 0\nfor b in wort:\n    if b in \"aeiou\":\n        anzahl += 1\nprint(anzahl)",
+     "erklaerung": "Die Schleife geht durch jeden Buchstaben und zählt die Vokale: a und e, also 2.",
+     "optionen": [
+      "2",
+      "5",
+      "1",
+      "0"
+     ]
+    },
+    {
+     "id": "m5-15",
+     "typ": "finden",
+     "frage": "Finde den Fehler.",
+     "code": "for num in range(-5, 6)\n    print(num)",
+     "erklaerung": "SyntaxError: expected ':'. Hinter for, while, if, elif, else und def steht immer ein Doppelpunkt.",
+     "kurs": true,
+     "optionen": [
+      "Am Ende der for-Zeile fehlt der Doppelpunkt",
+      "range darf keine negativen Zahlen haben",
+      "num ist ein reservierter Name",
+      "print muss vor for stehen"
+     ]
+    },
+    {
+     "id": "m5-16",
+     "typ": "finden",
+     "frage": "Finde den Fehler.",
+     "code": "for num in range(-5, 6):\nprint(num)",
+     "erklaerung": "IndentationError: expected an indented block. Nach dem Doppelpunkt muss die nächste Zeile eingerückt sein (4 Leerzeichen).",
+     "kurs": true,
+     "optionen": [
+      "print(num) ist nicht eingerückt und gehört deshalb nicht zur Schleife",
+      "Der Doppelpunkt ist zu viel",
+      "range braucht drei Zahlen",
+      "num muss vorher definiert werden"
+     ]
+    },
+    {
+     "id": "m5-17",
+     "typ": "finden",
+     "frage": "Finde den Fehler.",
+     "code": "squares = [\"red\", \"blue\"]\n    print(squares)",
+     "erklaerung": "IndentationError: unexpected indent. Einrücken darf man nur nach einer Zeile mit Doppelpunkt. Gemeint war: for square in squares: und darunter eingerückt print(square).",
+     "kurs": true,
+     "optionen": [
+      "Die zweite Zeile ist eingerückt, obwohl darüber kein for/if mit Doppelpunkt steht",
+      "Listen dürfen keine Texte enthalten",
+      "print braucht zwei Klammern",
+      "squares muss großgeschrieben werden"
+     ]
+    },
+    {
+     "id": "m5-18",
+     "typ": "wissen",
+     "frage": "Was passiert bei diesem Code?",
+     "code": "i = 0\nwhile i < 3:\n    print(i)",
+     "erklaerung": "Im Block fehlt i += 1. Die Bedingung i < 3 bleibt für immer True: Endlosschleife. Im Jupyter-Notebook stoppt man das mit dem Stopp-Knopf.",
+     "optionen": [
+      "Er läuft endlos, weil i nie größer wird",
+      "Er gibt 0, 1, 2 aus",
+      "SyntaxError",
+      "Er gibt nichts aus"
+     ]
+    },
+    {
+     "id": "m5-19",
+     "typ": "meldung",
+     "frage": "Was bedeutet: SyntaxError: expected ':'",
+     "code": null,
+     "erklaerung": "expected = erwartet. Der Pfeil ^ zeigt genau auf die Stelle, wo der Doppelpunkt fehlt.",
+     "optionen": [
+      "Python erwartet an dieser Stelle einen Doppelpunkt",
+      "Die Zahl ist zu groß",
+      "Eine Variable fehlt",
+      "Der Text ist zu lang"
+     ]
+    },
+    {
+     "id": "m5-20",
+     "typ": "wissen",
+     "frage": "Wann nimmt man while statt for?",
+     "code": null,
+     "erklaerung": "Durch eine Liste gehen: for. Wiederholen, bis etwas passiert (z. B. bis der Nutzer richtig rät): while.",
+     "optionen": [
+      "Wenn man vorher nicht weiß, wie oft die Schleife laufen soll",
+      "Wenn man durch eine Liste gehen will",
+      "Immer, while ist schneller",
+      "Nur bei Texten"
+     ]
+    },
+    {
+     "id": "m5-21",
+     "typ": "karte",
+     "frage": "Gib mit einer for-Schleife die Zahlen 10, 20, 30, 40, 50 aus (jede in einer Zeile).",
+     "code": "for z in range(10, 60, 10):\n    print(z)",
+     "erklaerung": "range(10, 60, 10): Start 10, Schrittweite 10, 60 ist nicht mehr dabei.",
+     "ausgabe": "10\n20\n30\n40\n50"
+    },
+    {
+     "id": "m5-22",
+     "typ": "karte",
+     "frage": "Gib alle Bewertungen aus der Liste [10, 9.5, 10, 8, 7.5, 5, 10] aus, aber hör auf, sobald eine Bewertung unter 6 ist.",
+     "code": "for r in [10, 9.5, 10, 8, 7.5, 5, 10]:\n    if r < 6:\n        break\n    print(r)",
+     "erklaerung": "for + break ist hier einfacher als while, weil man keinen Index braucht.",
+     "ausgabe": "10\n9.5\n10\n8\n7.5"
+    }
+   ],
+   "wissen_jetzt": [
+    "dass nach einem Doppelpunkt eingerückt werden muss",
+    "dass bei if/elif/else nur der erste passende Zweig läuft",
+    "wie range(start, stop, schritt) zählt und dass stop nicht dabei ist",
+    "was break und continue machen und wie eine Endlosschleife entsteht"
+   ]
+  },
+  {
+   "nr": 6,
+   "titel": "Funktionen und Fehlerbehandlung",
+   "symbol": "🧩",
+   "ziele": [
+    "Eigene Funktionen mit def lesen und den Rückgabewert vorhersagen",
+    "Den Unterschied zwischen print und return verstehen",
+    "Lokale und globale Variablen (Scope) auseinanderhalten",
+    "Fehler mit try / except / else / finally abfangen"
+   ],
+   "lernen": [
+    {
+     "titel": "def = Rezept aufschreiben",
+     "text": "def legt eine Funktion an, ausgeführt wird dabei noch nichts. Erst der Aufruf name(...) führt sie aus. Parameter sind Platzhalter für das, was man hineingibt.",
+     "code": "def doppelt(x):\n    return x * 2\n\nprint(doppelt(4))   # 8"
+    },
+    {
+     "titel": "print oder return",
+     "text": "return gibt ein Ergebnis zurück, mit dem man weiterrechnen kann, und beendet die Funktion. print zeigt nur etwas an. Ohne return gibt eine Funktion None zurück.",
+     "code": "def f(x):\n    print(x * 2)   # zeigt an\nergebnis = f(3)    # zeigt 6\nprint(ergebnis)    # None"
+    },
+    {
+     "titel": "Standardwerte",
+     "text": "Parameter können einen Standardwert haben. Gibt man nichts mit, wird er benutzt.",
+     "code": "def gruss(name=\"Nils\"):\n    return \"Hi \" + name\ngruss()       # 'Hi Nils'\ngruss(\"Ben\")  # 'Hi Ben'"
+    },
+    {
+     "titel": "Scope: drinnen und draußen",
+     "text": "Eine Zuweisung IN einer Funktion erzeugt eine neue, lokale Variable. Die gleichnamige Variable draußen (global) bleibt unverändert. Ein Ergebnis bekommt man nur über return heraus.",
+     "code": "x = 100\ndef update():\n    x = 50      # lokales x\n    return x\nupdate()\nprint(x)        # 100"
+    },
+    {
+     "titel": "try / except",
+     "text": "try probiert Code. Passiert ein Fehler, springt Python sofort zu except, der Rest von try wird übersprungen. Ohne Fehler wird except ignoriert. Am besten den Fehlertyp angeben: except ValueError:",
+     "code": "try:\n    zahl = int(\"abc\")\nexcept ValueError:\n    print(\"Keine Zahl!\")"
+    },
+    {
+     "titel": "else und finally",
+     "text": "else läuft nur, wenn im try KEIN Fehler passiert ist. finally läuft immer, egal was passiert (z. B. zum Aufräumen).",
+     "code": "try:\n    x = 10 / 2\nexcept ZeroDivisionError:\n    print(\"A\")\nelse:\n    print(\"B\")\nfinally:\n    print(\"C\")   # Ausgabe: B, C"
+    }
+   ],
+   "fragen": [
+    {
+     "id": "m6-1",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "x = 100\ndef update():\n    x = 50\n    return x\n\nupdate()\nprint(x)",
+     "erklaerung": "x = 50 in der Funktion ist ein neues, lokales x. Das globale x bleibt 100. Die zurückgegebene 50 wird nirgends gespeichert.",
+     "kurs": true,
+     "optionen": [
+      "100",
+      "50",
+      "None",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m6-2",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "x = 100\ndef update():\n    x = 50\n    return x\n\nx = update()\nprint(x)",
+     "erklaerung": "Diesmal wird das Ergebnis von update() in x gespeichert. Deshalb ist x jetzt 50.",
+     "optionen": [
+      "50",
+      "100",
+      "None",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m6-3",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "def f(x):\n    x * 2\n\nprint(f(3))",
+     "erklaerung": "Es fehlt return. Die Funktion rechnet zwar, gibt aber nichts zurück, also None.",
+     "optionen": [
+      "None",
+      "6",
+      "3",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m6-4",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "def f(x):\n    print(x * 2)\n\nergebnis = f(3)\nprint(ergebnis)",
+     "erklaerung": "f(3) gibt 6 AUS (print), gibt aber nichts ZURÜCK. ergebnis ist deshalb None.",
+     "optionen": [
+      "6\nNone",
+      "6\n6",
+      "None",
+      "6"
+     ]
+    },
+    {
+     "id": "m6-5",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "def f(x):\n    return x + 1\n    print(\"Hallo\")\n\nprint(f(1))",
+     "erklaerung": "return beendet die Funktion sofort. print(\"Hallo\") wird nie erreicht.",
+     "optionen": [
+      "2",
+      "Hallo\n2",
+      "1",
+      "None"
+     ]
+    },
+    {
+     "id": "m6-6",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "def gruss(name=\"Nils\"):\n    return \"Hi \" + name\n\nprint(gruss(), gruss(\"Ben\"))",
+     "erklaerung": "Ohne Argument wird der Standardwert \"Nils\" benutzt, mit Argument der übergebene Wert.",
+     "optionen": [
+      "Hi Nils Hi Ben",
+      "Hi Ben Hi Ben",
+      "Hi name Hi Ben",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m6-7",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "def flaeche(a, b=2):\n    return a * b\n\nprint(flaeche(3), flaeche(3, 4))",
+     "erklaerung": "flaeche(3): b ist 2, also 6. flaeche(3, 4): b ist 4, also 12.",
+     "optionen": [
+      "6 12",
+      "6 6",
+      "12 12",
+      "5 7"
+     ]
+    },
+    {
+     "id": "m6-8",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "def printStuff(Stuff):\n    for i, s in enumerate(Stuff):\n        print(\"Album\", i, \"Rating is \", s)\n\nprintStuff([10.0, 8.5])",
+     "erklaerung": "Beim Aufruf wird Stuff zu [10.0, 8.5]. enumerate zählt ab 0. Zwei Leerzeichen nach \"is\", weil der Text schon eins enthält und print noch eins einfügt.",
+     "kurs": true,
+     "optionen": [
+      "Album 0 Rating is  10.0\nAlbum 1 Rating is  8.5",
+      "Album 1 Rating is 10.0\nAlbum 2 Rating is 8.5",
+      "Album 0 Rating is 10\nAlbum 1 Rating is 8.5",
+      "(keine Ausgabe)"
+     ]
+    },
+    {
+     "id": "m6-9",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "try:\n    print(1 / 0)\nexcept ZeroDivisionError:\n    print(\"A\")\nelse:\n    print(\"B\")\nfinally:\n    print(\"C\")",
+     "erklaerung": "1 / 0 wirft einen Fehler: except läuft (A), else nicht (nur ohne Fehler), finally immer (C).",
+     "optionen": [
+      "A\nC",
+      "A\nB\nC",
+      "B\nC",
+      "ZeroDivisionError"
+     ]
+    },
+    {
+     "id": "m6-10",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "a = 1\ntry:\n    b = 0\n    a = a / b\n    print(\"Erfolg a=\", a)\nexcept:\n    print(\"Es gab einen Fehler\")",
+     "erklaerung": "a / b mit b = 0 wirft einen Fehler. Python springt sofort zu except, das print im try wird übersprungen. Die rote Fehlermeldung siehst du nicht, weil except sie abfängt.",
+     "kurs": true,
+     "optionen": [
+      "Es gab einen Fehler",
+      "ZeroDivisionError",
+      "Erfolg a= 1/0",
+      "Erfolg a= NaN"
+     ]
+    },
+    {
+     "id": "m6-11",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "a = 1\ntry:\n    a = a / 0\nexcept ZeroDivisionError:\n    pass\nprint(a)",
+     "erklaerung": "Fangfrage: Die Zuweisung a = a / 0 wurde nie fertig, deshalb ist a immer noch 1.",
+     "optionen": [
+      "1",
+      "0",
+      "Fehler",
+      "None"
+     ]
+    },
+    {
+     "id": "m6-12",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "try:\n    zahl = int(\"abc\")\nexcept ValueError:\n    print(\"Keine Zahl!\")",
+     "erklaerung": "int(\"abc\") wirft ValueError, except fängt genau diesen Fehler ab.",
+     "optionen": [
+      "Keine Zahl!",
+      "abc",
+      "ValueError",
+      "0"
+     ]
+    },
+    {
+     "id": "m6-13",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "try:\n    print(\"ok\")\nexcept:\n    print(\"Fehler\")",
+     "erklaerung": "Im try passiert kein Fehler, also wird except gar nicht ausgeführt.",
+     "optionen": [
+      "ok",
+      "Fehler",
+      "ok\nFehler",
+      "(keine Ausgabe)"
+     ]
+    },
+    {
+     "id": "m6-14",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "def summe(zahlen):\n    ergebnis = 0\n    for z in zahlen:\n        ergebnis += z\n    return ergebnis\n\nprint(summe([1, 2, 3]))",
+     "erklaerung": "Die Schleife addiert alle Zahlen, return gibt die Summe zurück: 6.",
+     "optionen": [
+      "6",
+      "123",
+      "3",
+      "None"
+     ]
+    },
+    {
+     "id": "m6-15",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "def gruss():\n    print(\"Hi \" + name)\n\ngruss()",
+     "erklaerung": "name gibt es nirgends, weder als Parameter noch draußen: NameError. Lösung: def gruss(name): und gruss(\"Nils\").",
+     "optionen": [
+      "NameError",
+      "Kein Fehler, Ausgabe Hi",
+      "TypeError",
+      "SyntaxError"
+     ],
+     "meldung": "NameError: name 'name' is not defined"
+    },
+    {
+     "id": "m6-16",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "def f(a, b):\n    return a + b\n\nf(1)",
+     "erklaerung": "f braucht zwei Werte, bekommt aber nur einen. Das ist ein TypeError (missing 1 required positional argument).",
+     "optionen": [
+      "TypeError",
+      "Kein Fehler, Ergebnis 1",
+      "NameError",
+      "ValueError"
+     ],
+     "meldung": "TypeError: f() missing 1 required positional argument: 'b'"
+    },
+    {
+     "id": "m6-17",
+     "typ": "wissen",
+     "frage": "Wozu dient try ... except?",
+     "code": null,
+     "erklaerung": "\"Nur ausführen, wenn eine Bedingung erfüllt ist\" beschreibt if. try probiert einfach und reagiert erst NACHHER, wenn ein Fehler kommt.",
+     "kurs": true,
+     "optionen": [
+      "Ausnahmen (Fehler) abfangen und behandeln, damit das Programm nicht abstürzt",
+      "Den Codeblock nur ausführen, wenn eine Bedingung erfüllt ist",
+      "Eine Schleife wiederholen",
+      "Eine Funktion definieren"
+     ]
+    },
+    {
+     "id": "m6-18",
+     "typ": "wissen",
+     "frage": "Warum ist ein nacktes except: (ohne Fehlertyp) oft schlecht?",
+     "code": null,
+     "erklaerung": "Besser except ValueError: oder except ZeroDivisionError:. Dann sieht man andere Fehler (z. B. Tippfehler im Namen) weiterhin.",
+     "optionen": [
+      "Es fängt jeden Fehler ab, auch echte Programmierfehler, die man sehen müsste",
+      "Es ist langsamer",
+      "Es ist ein SyntaxError",
+      "Es funktioniert nur bei Zahlen"
+     ]
+    },
+    {
+     "id": "m6-19",
+     "typ": "meldung",
+     "frage": "Was bedeutet: NameError: name 'ergebnis' is not defined",
+     "code": null,
+     "erklaerung": "Häufige Gründe: Tippfehler, die Zelle mit der Zuweisung wurde nicht ausgeführt, oder die Variable existiert nur lokal in einer Funktion.",
+     "optionen": [
+      "Python kennt keine Variable mit dem Namen ergebnis",
+      "ergebnis ist None",
+      "ergebnis hat den falschen Typ",
+      "Die Funktion ist zu lang"
+     ]
+    },
+    {
+     "id": "m6-20",
+     "typ": "meldung",
+     "frage": "Was bedeutet: TypeError: f() missing 1 required positional argument: 'b'",
+     "code": null,
+     "erklaerung": "missing = fehlt, required = benötigt. f wurde mit zu wenigen Werten aufgerufen.",
+     "optionen": [
+      "Beim Aufruf von f fehlt ein Wert für den Parameter b",
+      "b ist ein falscher Typ",
+      "f gibt es nicht",
+      "b ist zu groß"
+     ]
+    },
+    {
+     "id": "m6-21",
+     "typ": "karte",
+     "frage": "Schreib eine Funktion netto(brutto), die den Nettopreis bei 19 % MwSt. zurückgibt (brutto / 1.19), gerundet auf 2 Stellen. Gib netto(119) aus.",
+     "code": "def netto(brutto):\n    return round(brutto / 1.19, 2)\n\nprint(netto(119))",
+     "erklaerung": "return gibt das Ergebnis zurück, round(x, 2) rundet auf 2 Nachkommastellen.",
+     "ausgabe": "100.0"
+    },
+    {
+     "id": "m6-22",
+     "typ": "karte",
+     "frage": "Frag eine Zahl als Text ab (hier fest \"zwölf\") und wandle sie mit int() um. Bei einem Fehler soll \"Bitte Ziffern eingeben\" erscheinen.",
+     "code": "eingabe = \"zwölf\"\ntry:\n    zahl = int(eingabe)\nexcept ValueError:\n    print(\"Bitte Ziffern eingeben\")",
+     "erklaerung": "int(\"zwölf\") wirft ValueError, except fängt ihn ab.",
+     "ausgabe": "Bitte Ziffern eingeben"
+    }
+   ],
+   "wissen_jetzt": [
+    "dass def nur das Rezept anlegt und erst der Aufruf es ausführt",
+    "dass return ein Ergebnis zurückgibt und print nur anzeigt (ohne return: None)",
+    "dass eine Zuweisung in einer Funktion das x draußen nicht ändert",
+    "wie try / except / else / finally ablaufen"
+   ]
+  },
+  {
+   "nr": 7,
+   "titel": "Klassen und Objekte",
+   "symbol": "🏗️",
+   "ziele": [
+    "Klasse (Bauplan) und Objekt (Exemplar) unterscheiden",
+    "__init__ und self lesen und Startwerte vorhersagen",
+    "Methoden aufrufen und Attribute ändern",
+    "Klassenattribut und Instanzattribut auseinanderhalten"
+   ],
+   "lernen": [
+    {
+     "titel": "Bauplan und Exemplar",
+     "text": "Eine Klasse ist ein Bauplan (wie eine Ausstechform), ein Objekt ist ein Exemplar davon (ein Plätzchen). Aus einer Klasse kann man beliebig viele Objekte bauen, jedes mit eigenen Werten.",
+     "code": "class Konto:\n    pass\n\nk1 = Konto()\nk2 = Konto()   # zwei verschiedene Konten"
+    },
+    {
+     "titel": "__init__ und self",
+     "text": "__init__ läuft automatisch, wenn ein Objekt gebaut wird, und setzt die Startwerte. self ist das Objekt selbst. self.stand = 0 heißt: DIESES Objekt bekommt ein Attribut stand mit dem Wert 0.",
+     "code": "class Konto:\n    def __init__(self, inhaber, stand=0):\n        self.inhaber = inhaber\n        self.stand = stand\n\nk = Konto(\"Nils\")\nk.stand   # 0"
+    },
+    {
+     "titel": "Methoden",
+     "text": "Eine Methode ist eine Funktion in der Klasse. Sie bekommt self als ersten Parameter und kann damit die Attribute des Objekts ändern. Aufruf mit Punkt: objekt.methode(...). self gibt man beim Aufruf NICHT mit an.",
+     "code": "class Konto:\n    def __init__(self):\n        self.stand = 0\n    def einzahlen(self, betrag):\n        self.stand += betrag\n\nk = Konto()\nk.einzahlen(50)   # k.stand ist 50"
+    },
+    {
+     "titel": "Standardwerte sind nur Startwerte",
+     "text": "Standardwerte in __init__ gelten nur beim Erzeugen. Weist man später objekt.attribut = ... zu, gilt der neue Wert.",
+     "code": "c = Circle()        # radius 3\nc.radius = 10       # jetzt 10"
+    },
+    {
+     "titel": "Klassen- oder Instanzattribut",
+     "text": "Steht ein Attribut direkt in der Klasse (ohne self), gilt es für ALLE Objekte (Klassenattribut). Was mit self. in __init__ gesetzt wird, hat jedes Objekt für sich (Instanzattribut). Findet ein Objekt ein Attribut nicht bei sich, schaut es in der Klasse nach.",
+     "code": "class Vehicle:\n    color = \"white\"          # für alle\n    def __init__(self, speed):\n        self.speed = speed   # pro Objekt"
+    },
+    {
+     "titel": "Praxis: Textanalyse",
+     "text": "Im Kurs-Lab wird alles kombiniert: Text klein machen, Satzzeichen entfernen, mit split() in Wörter teilen, in einem Dictionary zählen, wie oft jedes Wort vorkommt, und das Ganze in eine Klasse packen.",
+     "code": "text = \"Das Lager. Das Regal.\"\nwoerter = text.lower().replace(\".\", \"\").split()\nzaehler = {}\nfor w in woerter:\n    zaehler[w] = zaehler.get(w, 0) + 1\n# {'das': 2, 'lager': 1, 'regal': 1}"
+    }
+   ],
+   "fragen": [
+    {
+     "id": "m7-1",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "class Circle:\n    def __init__(self, radius=3, color=\"blue\"):\n        self.radius = radius\n        self.color = color\n\n    def add_radius(self, r):\n        self.radius = self.radius + r\n        return self.radius\n\nc = Circle()\nc.radius = 10\nprint(c.radius, c.color)",
+     "erklaerung": "Circle() ohne Argumente setzt die Standardwerte (3, blue). Danach wird radius auf 10 überschrieben, color bleibt blue.",
+     "kurs": true,
+     "optionen": [
+      "10 blue",
+      "3 blue",
+      "10 red",
+      "3 red"
+     ]
+    },
+    {
+     "id": "m7-2",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "class Circle:\n    def __init__(self, radius=3, color=\"blue\"):\n        self.radius = radius\n        self.color = color\n\n    def add_radius(self, r):\n        self.radius = self.radius + r\n        return self.radius\n\nc = Circle(color=\"red\")\nprint(c.radius, c.color)",
+     "erklaerung": "Nur color wird übergeben, radius bleibt beim Standardwert 3.",
+     "optionen": [
+      "3 red",
+      "red 3",
+      "3 blue",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m7-3",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "class Circle:\n    def __init__(self, radius=3, color=\"blue\"):\n        self.radius = radius\n        self.color = color\n\n    def add_radius(self, r):\n        self.radius = self.radius + r\n        return self.radius\n\nc = Circle(5, \"red\")\nprint(c.add_radius(2), c.color)",
+     "erklaerung": "add_radius erhöht self.radius von 5 auf 7 und gibt den neuen Wert zurück.",
+     "optionen": [
+      "7 red",
+      "5 red",
+      "2 red",
+      "7 blue"
+     ]
+    },
+    {
+     "id": "m7-4",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "class Circle:\n    def __init__(self, radius=3, color=\"blue\"):\n        self.radius = radius\n        self.color = color\n\n    def add_radius(self, r):\n        self.radius = self.radius + r\n        return self.radius\n\nc1 = Circle()\nc2 = Circle()\nc1.radius = 10\nprint(c2.radius)",
+     "erklaerung": "Jedes Objekt hat eigene Attribute. c1 zu ändern, ändert c2 nicht.",
+     "optionen": [
+      "3",
+      "10",
+      "13",
+      "None"
+     ]
+    },
+    {
+     "id": "m7-5",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "class Vehicle:\n    color = \"white\"\n\n    def __init__(self, max_speed, mileage):\n        self.max_speed = max_speed\n        self.mileage = mileage\n\nV1 = Vehicle(150, 25)\nprint(V1.color)",
+     "erklaerung": "color steht direkt in der Klasse (Klassenattribut) und gilt für alle Fahrzeuge. 150 und 25 landen in max_speed und mileage.",
+     "kurs": true,
+     "optionen": [
+      "white",
+      "150",
+      "25",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m7-6",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "class Vehicle:\n    color = \"white\"\n\n    def __init__(self, max_speed, mileage):\n        self.max_speed = max_speed\n        self.mileage = mileage\n\nV1 = Vehicle(150, 25)\nV2 = Vehicle(200, 10)\nV1.color = \"red\"\nprint(V1.color, V2.color)",
+     "erklaerung": "V1 bekommt einen eigenen Wert red. V2 hat keinen eigenen und nimmt den Klassenwert white.",
+     "optionen": [
+      "red white",
+      "red red",
+      "white white",
+      "white red"
+     ]
+    },
+    {
+     "id": "m7-7",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "class Vehicle:\n    color = \"white\"\n\n    def __init__(self, max_speed, mileage):\n        self.max_speed = max_speed\n        self.mileage = mileage\n\nV1 = Vehicle(150, 25)\nV2 = Vehicle(200, 10)\nV1.color = \"red\"\nVehicle.color = \"black\"\nprint(V1.color, V2.color)",
+     "erklaerung": "V1 hat seinen eigenen Wert red und behält ihn. V2 schaut in der Klasse nach, und dort steht jetzt black.",
+     "optionen": [
+      "red black",
+      "black black",
+      "red red",
+      "white black"
+     ]
+    },
+    {
+     "id": "m7-8",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "class Konto:\n    waehrung = \"EUR\"\n    def __init__(self, inhaber, stand=0):\n        self.inhaber = inhaber\n        self.stand = stand\n    def einzahlen(self, betrag):\n        self.stand = self.stand + betrag\n        return self.stand\n\nk = Konto(\"Nils\")\nk.einzahlen(50)\nk.einzahlen(20)\nprint(k.stand, Konto.waehrung)",
+     "erklaerung": "Startstand 0, dann +50 und +20. Jede Methode ändert self.stand am selben Objekt.",
+     "optionen": [
+      "70 EUR",
+      "20 EUR",
+      "50 EUR",
+      "0 EUR"
+     ]
+    },
+    {
+     "id": "m7-9",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "text = \"das lager das regal\"\nzaehler = {}\nfor w in text.split():\n    zaehler[w] = zaehler.get(w, 0) + 1\nprint(zaehler[\"das\"])",
+     "erklaerung": "Für jedes Wort wird der Zähler um 1 erhöht. get(w, 0) liefert 0, wenn das Wort neu ist. \"das\" kommt zweimal vor.",
+     "optionen": [
+      "2",
+      "1",
+      "0",
+      "KeyError"
+     ]
+    },
+    {
+     "id": "m7-10",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print(type(\"Hallo\").__name__, type([1]).__name__)",
+     "erklaerung": "Alles in Python ist ein Objekt mit einem Typ (einer Klasse). Ein Text ist ein str-Objekt, eine Liste ein list-Objekt.",
+     "optionen": [
+      "str list",
+      "Hallo list",
+      "string array",
+      "text list"
+     ]
+    },
+    {
+     "id": "m7-11",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "class Vehicle:\n    color = \"white\"\n\n    def __init__(self, max_speed, mileage):\n        self.max_speed = max_speed\n        self.mileage = mileage\n\nV = Vehicle(150)",
+     "erklaerung": "__init__ braucht max_speed UND mileage. Ohne Standardwert fehlt ein Argument: TypeError.",
+     "optionen": [
+      "TypeError",
+      "Kein Fehler, mileage ist 0",
+      "NameError",
+      "AttributeError"
+     ],
+     "meldung": "TypeError: Vehicle.__init__() missing 1 required positional argument: 'mileage'"
+    },
+    {
+     "id": "m7-12",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "class Circle:\n    def __init__(self, radius=3, color=\"blue\"):\n        self.radius = radius\n        self.color = color\n\n    def add_radius(self, r):\n        self.radius = self.radius + r\n        return self.radius\n\nc = Circle()\nprint(c.durchmesser)",
+     "erklaerung": "Ein Attribut durchmesser wurde nie gesetzt: AttributeError (das Objekt hat dieses Attribut nicht).",
+     "optionen": [
+      "AttributeError",
+      "Kein Fehler, Ausgabe 6",
+      "NameError",
+      "KeyError"
+     ],
+     "meldung": "AttributeError: 'Circle' object has no attribute 'durchmesser'"
+    },
+    {
+     "id": "m7-13",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "class Hund:\n    def bellen():\n        print(\"Wuff\")\n\nHund().bellen()",
+     "erklaerung": "In der Methode fehlt self. Python gibt das Objekt beim Aufruf automatisch mit, bellen() nimmt aber keinen Parameter an: TypeError (takes 0 positional arguments but 1 was given).",
+     "optionen": [
+      "TypeError",
+      "Kein Fehler, Ausgabe Wuff",
+      "NameError",
+      "AttributeError"
+     ],
+     "meldung": "TypeError: Hund.bellen() takes 0 positional arguments but 1 was given"
+    },
+    {
+     "id": "m7-14",
+     "typ": "wissen",
+     "frage": "Was ist self?",
+     "code": null,
+     "erklaerung": "self steht immer als erster Parameter in Methoden. Über self.attribut greift die Methode auf die Werte genau dieses Objekts zu.",
+     "optionen": [
+      "Das Objekt selbst, für das die Methode gerade aufgerufen wird",
+      "Ein reserviertes Wort für die Klasse",
+      "Eine globale Variable",
+      "Der Name der Datei"
+     ]
+    },
+    {
+     "id": "m7-15",
+     "typ": "wissen",
+     "frage": "Wann läuft __init__?",
+     "code": null,
+     "erklaerung": "init = initialisieren = einrichten. Der Konstruktor setzt die Startwerte jedes neuen Objekts.",
+     "optionen": [
+      "Automatisch, wenn ein neues Objekt erzeugt wird, z. B. Circle()",
+      "Nur, wenn man c.__init__() aufruft",
+      "Beim Speichern der Datei",
+      "Am Ende des Programms"
+     ]
+    },
+    {
+     "id": "m7-16",
+     "typ": "finden",
+     "frage": "Finde den Fehler: c.stand bleibt 0.",
+     "code": "class Konto:\n    def __init__(self):\n        self.stand = 0\n    def einzahlen(self, betrag):\n        stand = self.stand + betrag\n\nk = Konto()\nk.einzahlen(50)\nprint(k.stand)   # 0",
+     "erklaerung": "Ohne self. wird stand nur in der Methode angelegt und ist danach weg. Richtig: self.stand = self.stand + betrag.",
+     "optionen": [
+      "In einzahlen fehlt self.: stand = ... ist nur eine lokale Variable",
+      "einzahlen muss großgeschrieben werden",
+      "Man kann keine Methoden aufrufen",
+      "betrag muss ein String sein"
+     ]
+    },
+    {
+     "id": "m7-17",
+     "typ": "meldung",
+     "frage": "Was bedeutet: AttributeError: 'Circle' object has no attribute 'farbe'",
+     "code": null,
+     "erklaerung": "Oft ein Tippfehler oder falsche Sprache: In der Klasse heißt es color, nicht farbe.",
+     "optionen": [
+      "Das Objekt hat kein Attribut mit dem Namen farbe",
+      "Die Klasse Circle gibt es nicht",
+      "farbe ist ein falscher Typ",
+      "Die Methode fehlt ein return"
+     ]
+    },
+    {
+     "id": "m7-18",
+     "typ": "karte",
+     "frage": "Schreib eine Klasse Artikel mit name und preis. Erzeuge Artikel(\"KLT\", 4.5) und gib den Namen aus.",
+     "code": "class Artikel:\n    def __init__(self, name, preis):\n        self.name = name\n        self.preis = preis\n\na = Artikel(\"KLT\", 4.5)\nprint(a.name)",
+     "erklaerung": "__init__ speichert die übergebenen Werte mit self. im Objekt.",
+     "ausgabe": "KLT"
+    },
+    {
+     "id": "m7-19",
+     "typ": "karte",
+     "frage": "Ergänze eine Klasse Zaehler mit Startwert 0 und einer Methode plus(), die um 1 erhöht. Ruf plus() dreimal auf und gib den Stand aus.",
+     "code": "class Zaehler:\n    def __init__(self):\n        self.stand = 0\n    def plus(self):\n        self.stand += 1\n\nz = Zaehler()\nz.plus()\nz.plus()\nz.plus()\nprint(z.stand)",
+     "erklaerung": "Jeder Aufruf ändert self.stand am selben Objekt.",
+     "ausgabe": "3"
+    }
+   ],
+   "wissen_jetzt": [
+    "dass eine Klasse der Bauplan und ein Objekt das Exemplar ist",
+    "was __init__ und self machen",
+    "dass Standardwerte nur Startwerte sind",
+    "wie sich Klassen- und Instanzattribute unterscheiden"
+   ]
+  },
+  {
+   "nr": 8,
+   "titel": "Dateien, Pandas und NumPy",
+   "symbol": "📊",
+   "ziele": [
+    "Dateien mit open() lesen, schreiben und ergänzen",
+    "Den Unterschied zwischen den Modi r, w und a kennen",
+    "Mit Pandas Tabellen laden, Spalten wählen und filtern",
+    "Mit NumPy elementweise rechnen und den Unterschied zur Liste verstehen"
+   ],
+   "lernen": [
+    {
+     "titel": "open() und die Modi",
+     "text": "open(datei, modus): \"r\" lesen (Standard), \"w\" schreiben (LÖSCHT den alten Inhalt!), \"a\" anhängen. Mit with open(...) as f: wird die Datei am Ende des Blocks automatisch geschlossen.",
+     "code": "with open(\"notizen.txt\", \"a\") as f:\n    f.write(\"neue Zeile\\n\")"
+    },
+    {
+     "titel": "Lesen und schreiben",
+     "text": "f.read() liest alles als einen Text, f.readline() eine Zeile, f.readlines() eine Liste aller Zeilen. f.write(text) schreibt und macht KEINEN automatischen Zeilenumbruch, \\n muss man selbst setzen.",
+     "code": "with open(\"notizen.txt\") as f:\n    erste = f.readline()   # 'Zeile 1\\n'"
+    },
+    {
+     "titel": "Pandas DataFrame",
+     "text": "Ein DataFrame ist eine Tabelle. Man baut ihn meist aus einem Dictionary: Schlüssel = Spaltenname, Liste = Werte der Spalte. Laden mit pd.read_csv(), speichern mit df.to_csv().",
+     "code": "import pandas as pd\ndf = pd.DataFrame({\"name\": [\"Anna\", \"Ben\"], \"alter\": [23, 31]})\ndf.to_csv(\"neu.csv\", index=False)"
+    },
+    {
+     "titel": "Spalten, Zeilen, Filter",
+     "text": "df[\"alter\"] ist eine Spalte (Series). Mehrere Spalten brauchen doppelte Klammern: df[[\"name\", \"alter\"]]. iloc greift per Position zu, loc per Bezeichnung. Filtern: df[df[\"alter\"] > 25], mehrere Bedingungen mit & und Klammern.",
+     "code": "df.iloc[0, 1]               # Zeile 0, Spalte 1\ndf[(df[\"alter\"] > 20) & (df[\"stadt\"] == \"Mannheim\")]"
+    },
+    {
+     "titel": "NumPy-Array",
+     "text": "Ein Array ist wie eine Liste, aber alle Elemente haben denselben Typ, und gerechnet wird elementweise. Bei Listen hängt + an und * wiederholt.",
+     "code": "import numpy as np\nnp.array([1, 2]) + np.array([3, 4])   # [4 6]\n[1, 2] + [3, 4]                       # [1, 2, 3, 4]"
+    },
+    {
+     "titel": "2D-Arrays",
+     "text": "Ein 2D-Array ist eine Matrix. shape gibt (Zeilen, Spalten). Zugriff mit A[zeile, spalte]. np.dot rechnet das Skalar- bzw. Matrixprodukt.",
+     "code": "A = np.array([[1, 2], [3, 4]])\nA.shape    # (2, 2)\nA[1, 0]    # 3"
+    }
+   ],
+   "fragen": [
+    {
+     "id": "m8-1",
+     "typ": "wissen",
+     "frage": "Welche Modi gibt es bei open()?",
+     "code": null,
+     "erklaerung": "Ein Modus sagt, WIE die Datei geöffnet wird. close() und readline() sind Methoden, die man danach benutzt, und \"speichern\" gibt es als Modus nicht.",
+     "kurs": true,
+     "optionen": [
+      "anhängen, lesen, schreiben (\"a\", \"r\", \"w\")",
+      "schließen, speichern, readline",
+      "öffnen, kopieren, löschen",
+      "read, readline, close"
+     ]
+    },
+    {
+     "id": "m8-2",
+     "typ": "wissen",
+     "frage": "Mit welcher Methode schreibt man Daten in eine Datei?",
+     "code": null,
+     "erklaerung": "open() öffnet nur (Tür auf), read() liest heraus, close() schließt (Tür zu). Geschrieben wird mit write().",
+     "kurs": true,
+     "optionen": [
+      "file1.write()",
+      "open()",
+      "read()",
+      "close()"
+     ]
+    },
+    {
+     "id": "m8-3",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "with open(\"a.txt\", \"w\") as f:\n    f.write(\"Hallo\")\nwith open(\"a.txt\", \"w\") as f:\n    f.write(\"Neu\")\nprint(open(\"a.txt\").read())",
+     "erklaerung": "Modus \"w\" löscht beim Öffnen den alten Inhalt. Übrig bleibt nur Neu.",
+     "optionen": [
+      "Neu",
+      "HalloNeu",
+      "Hallo",
+      "Hallo\nNeu"
+     ]
+    },
+    {
+     "id": "m8-4",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "with open(\"a.txt\", \"w\") as f:\n    f.write(\"Neu\\n\")\nwith open(\"a.txt\", \"a\") as f:\n    f.write(\"Dazu\\n\")\nprint(open(\"a.txt\").read())",
+     "erklaerung": "Modus \"a\" hängt hinten an. Beide Zeilen stehen in der Datei.",
+     "optionen": [
+      "Neu\nDazu",
+      "Dazu",
+      "Neu",
+      "NeuDazu"
+     ]
+    },
+    {
+     "id": "m8-5",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "with open(\"a.txt\", \"w\") as f:\n    f.write(\"A\")\n    f.write(\"B\")\nprint(open(\"a.txt\").read())",
+     "erklaerung": "write() macht keinen Zeilenumbruch. Beide Texte stehen direkt hintereinander: AB.",
+     "optionen": [
+      "AB",
+      "A\nB",
+      "B",
+      "A B"
+     ]
+    },
+    {
+     "id": "m8-6",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "with open(\"notizen.txt\") as f:\n    print(f.readline())",
+     "erklaerung": "readline() liest nur die erste Zeile. (Die Datei notizen.txt enthält drei Zeilen.)",
+     "optionen": [
+      "Zeile 1",
+      "Zeile 1\nZeile 2\nZeile 3",
+      "['Zeile 1']",
+      "notizen.txt"
+     ]
+    },
+    {
+     "id": "m8-7",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "with open(\"notizen.txt\") as f:\n    print(len(f.readlines()))",
+     "erklaerung": "readlines() liefert eine Liste mit allen Zeilen. Die Datei hat 3 Zeilen.",
+     "optionen": [
+      "3",
+      "1",
+      "21",
+      "Zeile 3"
+     ]
+    },
+    {
+     "id": "m8-8",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import pandas as pd\ndf = pd.DataFrame({\"name\": [\"Anna\", \"Ben\"], \"alter\": [23, 31]})\nprint(list(df.columns))",
+     "erklaerung": "Aus einem Dictionary werden die Schlüssel zu Spaltennamen.",
+     "kurs": true,
+     "optionen": [
+      "['name', 'alter']",
+      "['Anna', 'Ben']",
+      "[23, 31]",
+      "['name', 'alter', 'index']"
+     ]
+    },
+    {
+     "id": "m8-9",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import pandas as pd\ndf = pd.DataFrame({\"name\": [\"Anna\", \"Ben\"], \"alter\": [23, 31]})\nprint(df.shape)",
+     "erklaerung": "shape gibt (Zeilen, Spalten): 2 Personen, 2 Spalten.",
+     "optionen": [
+      "(2, 2)",
+      "(2, 3)",
+      "2",
+      "(4,)"
+     ]
+    },
+    {
+     "id": "m8-10",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import pandas as pd\ndf = pd.DataFrame({\"name\": [\"Anna\", \"Ben\"], \"alter\": [23, 31]})\nprint(df[\"alter\"].mean())",
+     "erklaerung": "mean() ist der Durchschnitt der Spalte: (23 + 31) / 2 = 27.0.",
+     "optionen": [
+      "27.0",
+      "54",
+      "23",
+      "31.0"
+     ]
+    },
+    {
+     "id": "m8-11",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import pandas as pd\ndf = pd.read_csv(\"data.csv\")\nprint(len(df[df[\"stadt\"] == \"Mannheim\"]))",
+     "erklaerung": "Die Datei hat 3 Personen, 2 davon aus Mannheim. Der Filter behält nur diese Zeilen.",
+     "optionen": [
+      "2",
+      "3",
+      "1",
+      "Mannheim"
+     ]
+    },
+    {
+     "id": "m8-12",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import pandas as pd\ndf = pd.read_csv(\"data.csv\")\nprint(df.iloc[1, 0])",
+     "erklaerung": "iloc[1, 0]: Zeile 1 (die zweite, Ben), Spalte 0 (name).",
+     "optionen": [
+      "Ben",
+      "Anna",
+      "31",
+      "name"
+     ]
+    },
+    {
+     "id": "m8-13",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import pandas as pd\ndf = pd.read_csv(\"data.csv\")\nprint(df.loc[0, \"alter\"])",
+     "erklaerung": "loc nimmt Bezeichnungen: Zeile mit Index 0 (Anna), Spalte \"alter\": 23.",
+     "optionen": [
+      "23",
+      "Anna",
+      "0",
+      "alter"
+     ]
+    },
+    {
+     "id": "m8-14",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import numpy as np\nprint(np.array([1, 2, 3]) * 2)",
+     "erklaerung": "Bei einem Array wird elementweise gerechnet. NumPy schreibt Arrays ohne Kommas: [2 4 6].",
+     "optionen": [
+      "[2 4 6]",
+      "[1, 2, 3, 1, 2, 3]",
+      "[2, 4, 6]",
+      "12"
+     ]
+    },
+    {
+     "id": "m8-15",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "print([1, 2, 3] * 2)",
+     "erklaerung": "Bei einer normalen Liste heißt * wiederholen, nicht rechnen.",
+     "optionen": [
+      "[1, 2, 3, 1, 2, 3]",
+      "[2 4 6]",
+      "[2, 4, 6]",
+      "12"
+     ]
+    },
+    {
+     "id": "m8-16",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import numpy as np\na = np.array([1, 2])\nb = np.array([3, 4])\nprint(a + b, np.dot(a, b))",
+     "erklaerung": "a + b elementweise: [4 6]. np.dot ist das Skalarprodukt: 1·3 + 2·4 = 11.",
+     "optionen": [
+      "[4 6] 11",
+      "[1 2 3 4] 10",
+      "[4 6] [3 8]",
+      "[4, 6] 11"
+     ]
+    },
+    {
+     "id": "m8-17",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import numpy as np\nA = np.array([[1, 2], [3, 4]])\nprint(A.shape, A[1, 0])",
+     "erklaerung": "shape (2, 2): 2 Zeilen, 2 Spalten. A[1, 0]: Zeile 1, Spalte 0, also 3.",
+     "optionen": [
+      "(2, 2) 3",
+      "(2, 2) 2",
+      "4 3",
+      "(2, 2) 4"
+     ]
+    },
+    {
+     "id": "m8-18",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "open(\"gibtsnicht.txt\", \"r\")",
+     "erklaerung": "Beim Lesen muss die Datei existieren: FileNotFoundError. (Mit \"w\" oder \"a\" würde sie neu angelegt.)",
+     "optionen": [
+      "FileNotFoundError",
+      "Kein Fehler, die Datei wird angelegt",
+      "KeyError",
+      "NameError"
+     ],
+     "meldung": "FileNotFoundError: [Errno 2] No such file or directory: 'gibtsnicht.txt'"
+    },
+    {
+     "id": "m8-19",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "import pandas as pd\ndf = pd.DataFrame({\"name\": [\"Anna\"], \"alter\": [23]})\nprint(df[\"name\", \"alter\"])",
+     "erklaerung": "Mehrere Spalten brauchen doppelte Klammern: df[[\"name\", \"alter\"]]. Mit einfachen sucht Pandas EINE Spalte namens (\"name\", \"alter\"): KeyError.",
+     "optionen": [
+      "KeyError",
+      "Kein Fehler, beide Spalten",
+      "TypeError",
+      "IndexError"
+     ],
+     "meldung": "KeyError: ('name', 'alter')"
+    },
+    {
+     "id": "m8-20",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "import numpy as np\nprint(np.array([1, 2]) + np.array([1, 2, 3]))",
+     "erklaerung": "Elementweise rechnen geht nur bei gleicher Länge (bzw. passender Form): ValueError.",
+     "optionen": [
+      "ValueError",
+      "Kein Fehler, Ausgabe [2 4 3]",
+      "TypeError",
+      "IndexError"
+     ],
+     "meldung": "ValueError: operands could not be broadcast together with shapes (2,) (3,) "
+    },
+    {
+     "id": "m8-21",
+     "typ": "wissen",
+     "frage": "Wie lädt man eine CSV-Datei mit Pandas?",
+     "code": null,
+     "erklaerung": "Merksatz: read_ = reinholen (Datei → Tabelle), to_ = rausspeichern (df.to_csv). load_csv, import_csv und from_csv gibt es nicht.",
+     "kurs": true,
+     "optionen": [
+      "pandas.read_csv('data.csv')",
+      "pandas.load_csv('data.csv')",
+      "pandas.import_csv('data.csv')",
+      "pandas.from_csv('data.csv')"
+     ]
+    },
+    {
+     "id": "m8-22",
+     "typ": "wissen",
+     "frage": "Woraus erstellt man typischerweise einen DataFrame?",
+     "code": null,
+     "erklaerung": "pd.DataFrame({\"name\": [...], \"alter\": [...]}): jeder Schlüssel wird eine Spalte.",
+     "kurs": true,
+     "optionen": [
+      "Aus einem Dictionary (Schlüssel = Spalten, Listen = Werte)",
+      "Aus einem Set",
+      "Aus einem einzelnen String",
+      "Aus einem bool"
+     ]
+    },
+    {
+     "id": "m8-23",
+     "typ": "finden",
+     "frage": "Finde den Fehler beim Filtern.",
+     "code": "import pandas as pd\ndf = pd.read_csv(\"data.csv\")\ndf[df[\"alter\"] > 20 and df[\"stadt\"] == \"Mannheim\"]",
+     "erklaerung": "Bei Pandas-Spalten geht and nicht (ValueError: truth value is ambiguous). Richtig: df[(df[\"alter\"] > 20) & (df[\"stadt\"] == \"Mannheim\")].",
+     "optionen": [
+      "and muss & heißen, und jede Bedingung braucht Klammern",
+      "df darf nicht in eckigen Klammern stehen",
+      "> geht bei Pandas nicht",
+      "Mannheim muss kleingeschrieben werden"
+     ]
+    },
+    {
+     "id": "m8-24",
+     "typ": "karte",
+     "frage": "Lade data.csv mit Pandas und gib das Durchschnittsalter aus.",
+     "code": "import pandas as pd\ndf = pd.read_csv(\"data.csv\")\nprint(df[\"alter\"].mean())",
+     "erklaerung": "Spalte wählen, dann mean(). (23 + 31 + 27) / 3 = 27.0.",
+     "ausgabe": "27.0"
+    },
+    {
+     "id": "m8-25",
+     "typ": "karte",
+     "frage": "Hänge an notizen.txt die Zeile \"Zeile 4\" an, OHNE den alten Inhalt zu löschen, und gib dann die Anzahl der Zeilen aus.",
+     "code": "with open(\"notizen.txt\", \"a\") as f:\n    f.write(\"Zeile 4\\n\")\nwith open(\"notizen.txt\") as f:\n    print(len(f.readlines()))",
+     "erklaerung": "Modus \"a\" hängt an. Mit \"w\" wären die drei alten Zeilen weg.",
+     "ausgabe": "4"
+    }
+   ],
+   "wissen_jetzt": [
+    "dass \"w\" überschreibt, \"a\" anhängt und \"r\" liest",
+    "dass write() keinen Zeilenumbruch macht",
+    "wie man mit Pandas lädt (read_csv), Spalten wählt und mit & filtert",
+    "dass NumPy elementweise rechnet, eine Liste aber anhängt oder wiederholt"
+   ]
+  },
+  {
+   "nr": 9,
+   "titel": "APIs und Dateiformate",
+   "symbol": "🌐",
+   "ziele": [
+    "Verstehen, was eine API und eine REST-Anfrage ist",
+    "GET, POST, PUT, DELETE und Statuscodes zuordnen",
+    "Eine Antwort mit requests und .json() lesen",
+    "Wissen, welches Werkzeug zu CSV, JSON, Excel und XML passt"
+   ],
+   "lernen": [
+    {
+     "titel": "API",
+     "text": "Eine API ist eine Schnittstelle, über die zwei Programme miteinander reden. Bei einer REST-API läuft das übers Internet: Der Client schickt eine Anfrage (Request), der Server schickt eine Antwort (Response), meistens im JSON-Format.",
+     "code": null
+    },
+    {
+     "titel": "HTTP-Methoden",
+     "text": "GET holt Daten, POST legt etwas Neues an, PUT ändert etwas Vorhandenes, DELETE löscht.",
+     "code": null
+    },
+    {
+     "titel": "requests",
+     "text": "Mit dem Paket requests schickt Python Anfragen. status_code sagt, ob es geklappt hat (200 = OK, 404 = nicht gefunden). .json() macht aus der Antwort ein Dictionary oder eine Liste.",
+     "code": "import requests\nr = requests.get(\"https://api.beispiel.de/daten\", params={\"seite\": 1})\nr.status_code   # 200\ndaten = r.json()"
+    },
+    {
+     "titel": "JSON",
+     "text": "JSON sieht aus wie ein Python-Dictionary. Das Modul json wandelt um: json.loads(text) macht aus Text ein Dictionary, json.dumps(d) aus einem Dictionary Text.",
+     "code": "import json\nd = json.loads('{\"stadt\": \"Mannheim\"}')\nd[\"stadt\"]   # 'Mannheim'"
+    },
+    {
+     "titel": "Dateiformate",
+     "text": "Die Endung verrät das Werkzeug: .csv → pd.read_csv, .xlsx → pd.read_excel, .json → json.load oder pd.read_json, .xml → xml.etree.ElementTree oder pd.read_xml.",
+     "code": null
+    },
+    {
+     "titel": "Web Scraping (Kurs: optional)",
+     "text": "HTML-Seiten bestehen aus Tags wie <p>, <a>, <table>. Mit BeautifulSoup sucht man Elemente: find() das erste, find_all() alle. Tabellen gehen oft einfacher mit pd.read_html(url).",
+     "code": "from bs4 import BeautifulSoup\nsoup = BeautifulSoup(html, \"html.parser\")\nsoup.find_all(\"td\")"
+    }
+   ],
+   "fragen": [
+    {
+     "id": "m9-1",
+     "typ": "wissen",
+     "frage": "Welche HTTP-Methode holt Daten von einem Server?",
+     "code": null,
+     "erklaerung": "GET = holen. POST legt neu an, PUT ändert, DELETE löscht.",
+     "optionen": [
+      "GET",
+      "POST",
+      "DELETE",
+      "PUT"
+     ]
+    },
+    {
+     "id": "m9-2",
+     "typ": "wissen",
+     "frage": "Welche HTTP-Methode legt einen neuen Eintrag an?",
+     "code": null,
+     "erklaerung": "POST schickt neue Daten an den Server.",
+     "optionen": [
+      "POST",
+      "GET",
+      "DELETE",
+      "HEAD"
+     ]
+    },
+    {
+     "id": "m9-3",
+     "typ": "wissen",
+     "frage": "Was bedeutet r.status_code == 404?",
+     "code": null,
+     "erklaerung": "404 = Not Found. 200 heißt OK, 500 ist ein Fehler auf dem Server.",
+     "optionen": [
+      "Die Adresse wurde nicht gefunden",
+      "Alles hat geklappt",
+      "Der Server ist zu schnell",
+      "Die Antwort ist JSON"
+     ]
+    },
+    {
+     "id": "m9-4",
+     "typ": "wissen",
+     "frage": "Was macht r.json() bei einer Antwort von requests?",
+     "code": null,
+     "erklaerung": "Danach kann man wie gewohnt mit daten[\"schlüssel\"] zugreifen oder pd.DataFrame(daten) bauen.",
+     "optionen": [
+      "Es wandelt die JSON-Antwort in ein Dictionary bzw. eine Liste um",
+      "Es speichert die Antwort als Datei",
+      "Es schickt eine neue Anfrage",
+      "Es zeigt den Statuscode"
+     ]
+    },
+    {
+     "id": "m9-5",
+     "typ": "finden",
+     "frage": "Finde den Fehler: daten ist kein Dictionary.",
+     "code": "import requests\ndaten = requests.get(url).json",
+     "erklaerung": "Methoden muss man mit () aufrufen. Richtig: daten = requests.get(url).json()",
+     "optionen": [
+      "Bei .json fehlen die Klammern, daten ist dann die Methode selbst",
+      "requests muss großgeschrieben werden",
+      "get muss post heißen",
+      "url darf keine Variable sein"
+     ]
+    },
+    {
+     "id": "m9-6",
+     "typ": "wissen",
+     "frage": "Was ergibt requests.get(url, params={\"seite\": 2}) als Adresse?",
+     "code": null,
+     "erklaerung": "params hängt Query-Parameter mit ? an die Adresse.",
+     "optionen": [
+      "url?seite=2",
+      "url/seite/2",
+      "url#seite=2",
+      "url&seite"
+     ]
+    },
+    {
+     "id": "m9-7",
+     "typ": "wissen",
+     "frage": "Was ist eine API?",
+     "code": null,
+     "erklaerung": "Auch Pandas ist in diesem Sinne eine API: Man ruft Funktionen auf, Pandas erledigt die Arbeit.",
+     "optionen": [
+      "Eine Schnittstelle, über die zwei Programme miteinander kommunizieren",
+      "Eine Programmiersprache",
+      "Ein Dateiformat für Tabellen",
+      "Ein Python-Fehlertyp"
+     ]
+    },
+    {
+     "id": "m9-8",
+     "typ": "wissen",
+     "frage": "Mit welcher Funktion liest man eine Excel-Datei in Pandas?",
+     "code": null,
+     "erklaerung": "Gleiches Muster wie bei CSV: read_ + Format.",
+     "optionen": [
+      "pd.read_excel()",
+      "pd.read_csv()",
+      "pd.load_excel()",
+      "pd.open_excel()"
+     ]
+    },
+    {
+     "id": "m9-9",
+     "typ": "wissen",
+     "frage": "Welches Python-Modul hilft bei XML-Dateien?",
+     "code": null,
+     "erklaerung": "Für XML gibt es ElementTree (oder pd.read_xml).",
+     "optionen": [
+      "xml.etree.ElementTree",
+      "json",
+      "requests",
+      "numpy"
+     ]
+    },
+    {
+     "id": "m9-10",
+     "typ": "wissen",
+     "frage": "Was liefert soup.find_all(\"a\") bei BeautifulSoup?",
+     "code": null,
+     "erklaerung": "find() liefert das erste passende Element, find_all() alle.",
+     "optionen": [
+      "Alle <a>-Elemente (Links) der Seite",
+      "Nur den ersten Link",
+      "Den Text der Seite",
+      "Die Anzahl der Links"
+     ]
+    },
+    {
+     "id": "m9-11",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import json\nd = json.loads('{\"stadt\": \"Mannheim\", \"plz\": 68163}')\nprint(d[\"plz\"], type(d).__name__)",
+     "erklaerung": "json.loads macht aus dem JSON-Text ein Dictionary. Die Zahl bleibt eine Zahl.",
+     "optionen": [
+      "68163 dict",
+      "68163 str",
+      "\"68163\" dict",
+      "plz dict"
+     ]
+    },
+    {
+     "id": "m9-12",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import json\nprint(json.dumps({\"a\": 1}))",
+     "erklaerung": "json.dumps macht aus einem Dictionary JSON-Text. JSON nutzt doppelte Anführungszeichen.",
+     "optionen": [
+      "{\"a\": 1}",
+      "{'a': 1}",
+      "a: 1",
+      "Fehler"
+     ]
+    },
+    {
+     "id": "m9-13",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import json\ndaten = json.loads('[{\"name\": \"Anna\"}, {\"name\": \"Ben\"}]')\nprint(daten[1][\"name\"])",
+     "erklaerung": "Das JSON ist eine Liste von Dictionaries. daten[1] ist das zweite, davon der Wert zu \"name\".",
+     "optionen": [
+      "Ben",
+      "Anna",
+      "1",
+      "name"
+     ]
+    },
+    {
+     "id": "m9-14",
+     "typ": "ausgabe",
+     "frage": "Was gibt der Code aus?",
+     "code": "import pandas as pd\nantwort = [{\"land\": \"DE\", \"bip\": 4.1}, {\"land\": \"FR\", \"bip\": 3.0}]\ndf = pd.DataFrame(antwort)\nprint(df.shape)",
+     "erklaerung": "Eine Liste von Dictionaries wird zu einer Tabelle: jedes Dictionary eine Zeile, jeder Schlüssel eine Spalte. 2 Zeilen, 2 Spalten.",
+     "optionen": [
+      "(2, 2)",
+      "(2, 3)",
+      "(1, 2)",
+      "2"
+     ]
+    },
+    {
+     "id": "m9-15",
+     "typ": "fehlertyp",
+     "frage": "Was passiert, wenn man den Code ausführt?",
+     "code": "import json\njson.loads(\"{'a': 1}\")",
+     "erklaerung": "JSON verlangt doppelte Anführungszeichen. Mit einfachen ist es kein gültiges JSON: JSONDecodeError.",
+     "optionen": [
+      "JSONDecodeError",
+      "Kein Fehler, Ergebnis {'a': 1}",
+      "KeyError",
+      "TypeError"
+     ],
+     "meldung": "JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    },
+    {
+     "id": "m9-16",
+     "typ": "karte",
+     "frage": "Wandle den JSON-Text '{\"artikel\": \"KLT\", \"menge\": 40}' in ein Dictionary um und gib die Menge aus.",
+     "code": "import json\nd = json.loads('{\"artikel\": \"KLT\", \"menge\": 40}')\nprint(d[\"menge\"])",
+     "erklaerung": "json.loads liefert ein Dictionary, dann normal mit dem Schlüssel zugreifen.",
+     "ausgabe": "40"
+    }
+   ],
+   "wissen_jetzt": [
+    "was eine API ist und wie Request und Response zusammenhängen",
+    "wofür GET, POST, PUT und DELETE stehen und was 200 und 404 heißen",
+    "dass .json() eine Antwort in ein Dictionary verwandelt",
+    "welches Werkzeug zu CSV, Excel, JSON und XML passt"
+   ]
+  }
+ ],
+ "vokabeln": [
+  {
+   "gruppe": "Grundfunktionen",
+   "wort": "print()",
+   "bedeutung": "zeigt etwas an",
+   "englisch": "print = drucken",
+   "beispiel": "print(\"Hi\", 7) → Hi 7"
+  },
+  {
+   "gruppe": "Grundfunktionen",
+   "wort": "len()",
+   "bedeutung": "Anzahl der Elemente / Zeichen",
+   "englisch": "length = Länge",
+   "beispiel": "len(\"Haus\") → 4"
+  },
+  {
+   "gruppe": "Grundfunktionen",
+   "wort": "type()",
+   "bedeutung": "sagt, welcher Typ ein Wert ist",
+   "englisch": "type = Art",
+   "beispiel": "type(2.0) → <class 'float'>"
+  },
+  {
+   "gruppe": "Grundfunktionen",
+   "wort": "int()",
+   "bedeutung": "macht eine ganze Zahl daraus (schneidet ab)",
+   "englisch": "integer = ganze Zahl",
+   "beispiel": "int(\"3\") → 3, int(2.9) → 2"
+  },
+  {
+   "gruppe": "Grundfunktionen",
+   "wort": "float()",
+   "bedeutung": "macht eine Kommazahl daraus",
+   "englisch": "floating point = Gleitkomma",
+   "beispiel": "float(\"2\") → 2.0"
+  },
+  {
+   "gruppe": "Grundfunktionen",
+   "wort": "str()",
+   "bedeutung": "macht Text daraus",
+   "englisch": "string = Zeichenkette",
+   "beispiel": "str(7) → '7'"
+  },
+  {
+   "gruppe": "Grundfunktionen",
+   "wort": "bool()",
+   "bedeutung": "macht True/False daraus (leer/0 → False)",
+   "englisch": "nach George Boole",
+   "beispiel": "bool(\"\") → False"
+  },
+  {
+   "gruppe": "Grundfunktionen",
+   "wort": "round()",
+   "bedeutung": "rundet (bei .5 zur geraden Zahl)",
+   "englisch": "round = runden",
+   "beispiel": "round(3.14159, 2) → 3.14"
+  },
+  {
+   "gruppe": "Grundfunktionen",
+   "wort": "input()",
+   "bedeutung": "fragt den Nutzer, liefert immer Text",
+   "englisch": "input = Eingabe",
+   "beispiel": "input(\"Alter? \") → '24'"
+  },
+  {
+   "gruppe": "Grundfunktionen",
+   "wort": "range()",
+   "bedeutung": "erzeugt Zahlen, Ende nicht dabei",
+   "englisch": "range = Bereich",
+   "beispiel": "list(range(1, 4)) → [1, 2, 3]"
+  },
+  {
+   "gruppe": "Grundfunktionen",
+   "wort": "enumerate()",
+   "bedeutung": "liefert beim Durchlaufen Nummer UND Wert als Paar",
+   "englisch": "enumerate = durchnummerieren",
+   "beispiel": "for i, s in enumerate(['a','b']): → 0 a, 1 b"
+  },
+  {
+   "gruppe": "Sammlungen",
+   "wort": "list()",
+   "bedeutung": "macht eine Liste daraus",
+   "englisch": "list = Liste",
+   "beispiel": "list(\"ab\") → ['a', 'b']"
+  },
+  {
+   "gruppe": "Sammlungen",
+   "wort": "tuple()",
+   "bedeutung": "macht ein Tupel daraus",
+   "englisch": "tuple = Tupel (von 'multiple')",
+   "beispiel": "tuple([1, 2]) → (1, 2)"
+  },
+  {
+   "gruppe": "Sammlungen",
+   "wort": "set()",
+   "bedeutung": "macht eine Menge daraus, Duplikate weg",
+   "englisch": "set = Menge",
+   "beispiel": "set([1, 1, 2]) → {1, 2}"
+  },
+  {
+   "gruppe": "Sammlungen",
+   "wort": "dict()",
+   "bedeutung": "macht ein Dictionary daraus",
+   "englisch": "dictionary = Wörterbuch",
+   "beispiel": "dict([(\"a\", 1)]) → {'a': 1}"
+  },
+  {
+   "gruppe": "Sammlungen",
+   "wort": "sorted()",
+   "bedeutung": "neue sortierte Liste, Original bleibt",
+   "englisch": "sorted = sortiert",
+   "beispiel": "sorted([3, 1]) → [1, 3]"
+  },
+  {
+   "gruppe": "Sammlungen",
+   "wort": "sum()",
+   "bedeutung": "Summe aller Zahlen",
+   "englisch": "sum = Summe",
+   "beispiel": "sum([1, 2, 3]) → 6"
+  },
+  {
+   "gruppe": "Sammlungen",
+   "wort": "min() / max()",
+   "bedeutung": "kleinster / größter Wert",
+   "englisch": "minimum / maximum",
+   "beispiel": "max([4, 9, 2]) → 9"
+  },
+  {
+   "gruppe": "Sammlungen",
+   "wort": "ord() / chr()",
+   "bedeutung": "Zeichen → Nummer / Nummer → Zeichen",
+   "englisch": "ordinal = Ordnungszahl, character = Zeichen",
+   "beispiel": "ord(\"A\") → 65, chr(97) → 'a'"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "if / elif / else",
+   "bedeutung": "wenn / sonst wenn / sonst",
+   "englisch": "if = wenn, else = sonst",
+   "beispiel": "if x > 3: print(\"groß\")"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "and / or / not",
+   "bedeutung": "und / oder / nicht",
+   "englisch": "and, or, not",
+   "beispiel": "True and False → False"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "for … in …:",
+   "bedeutung": "wiederhole für jedes Element",
+   "englisch": "for = für",
+   "beispiel": "for d in [1, 2]: print(d)"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "while …:",
+   "bedeutung": "wiederhole, solange die Bedingung True ist",
+   "englisch": "while = solange",
+   "beispiel": "while count < 10: count += 1"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "break",
+   "bedeutung": "bricht die Schleife sofort ab",
+   "englisch": "break = abbrechen",
+   "beispiel": "if count == 8: break"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "continue",
+   "bedeutung": "überspringt den Rest dieses Durchlaufs",
+   "englisch": "continue = weitermachen",
+   "beispiel": "if count == 3: continue"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "+=",
+   "bedeutung": "erhöht und speichert in einem Schritt",
+   "englisch": "plus gleich",
+   "beispiel": "x = 5; x += 2 → x ist 7"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "def",
+   "bedeutung": "legt eine eigene Funktion an (Rezept aufschreiben, noch nicht ausführen)",
+   "englisch": "define = festlegen",
+   "beispiel": "def hallo(name): print('Hi', name)"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "return",
+   "bedeutung": "gibt ein Ergebnis aus der Funktion zurück und beendet sie",
+   "englisch": "return = zurückgeben",
+   "beispiel": "def f(x): return x * 2"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "try / except",
+   "bedeutung": "probieren / bei Fehler stattdessen das hier",
+   "englisch": "try = versuchen, exception = Ausnahme",
+   "beispiel": "try: int('abc') except ValueError: …"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "else / finally (bei try)",
+   "bedeutung": "else: nur ohne Fehler, finally: läuft immer",
+   "englisch": "finally = schließlich",
+   "beispiel": "finally: print('fertig')"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "class",
+   "bedeutung": "legt einen Bauplan für Objekte an",
+   "englisch": "class = Klasse",
+   "beispiel": "class Konto: …"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "self",
+   "bedeutung": "das Objekt selbst, erster Parameter jeder Methode",
+   "englisch": "self = selbst",
+   "beispiel": "self.stand = 0"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "__init__",
+   "bedeutung": "Konstruktor: setzt die Startwerte eines neuen Objekts",
+   "englisch": "initialize = einrichten",
+   "beispiel": "def __init__(self, farbe): …"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "in",
+   "bedeutung": "ist … enthalten? (bei Dict: Keys)",
+   "englisch": "in = in",
+   "beispiel": "\"a\" in \"Haus\" → True"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "import",
+   "bedeutung": "holt ein Modul (Werkzeugkasten)",
+   "englisch": "import = einführen",
+   "beispiel": "import math"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "from … import",
+   "bedeutung": "holt einzelne Werkzeuge aus einem Modul",
+   "englisch": "from = aus",
+   "beispiel": "from math import sqrt"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "as",
+   "bedeutung": "gibt einen Kurznamen",
+   "englisch": "as = als",
+   "beispiel": "import pandas as pd"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "del",
+   "bedeutung": "löscht ein Element oder eine Variable",
+   "englisch": "delete = löschen",
+   "beispiel": "del L[0]"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "True / False",
+   "bedeutung": "wahr / falsch, immer groß",
+   "englisch": "true = wahr",
+   "beispiel": "5 > 3 → True"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "None",
+   "bedeutung": "„nichts“, kein Wert",
+   "englisch": "none = keins",
+   "beispiel": "[3, 1].sort() → None"
+  },
+  {
+   "gruppe": "Schlüsselwörter",
+   "wort": "==  /  =",
+   "bedeutung": "vergleicht / speichert",
+   "englisch": "equal = gleich",
+   "beispiel": "a == 5 → True/False, a = 5 speichert"
+  },
+  {
+   "gruppe": "String-Methoden",
+   "wort": ".upper() / .lower()",
+   "bedeutung": "groß / klein (neuer String)",
+   "englisch": "upper case / lower case",
+   "beispiel": "\"Hi\".upper() → 'HI'"
+  },
+  {
+   "gruppe": "String-Methoden",
+   "wort": ".replace(a, b)",
+   "bedeutung": "ersetzt alle a durch b",
+   "englisch": "replace = ersetzen",
+   "beispiel": "\"Hallo\".replace(\"l\", \"L\") → 'HaLLo'"
+  },
+  {
+   "gruppe": "String-Methoden",
+   "wort": ".split(x)",
+   "bedeutung": "teilt bei x, liefert Liste",
+   "englisch": "split = aufteilen",
+   "beispiel": "\"a,b\".split(\",\") → ['a', 'b']"
+  },
+  {
+   "gruppe": "String-Methoden",
+   "wort": ".strip()",
+   "bedeutung": "Leerraum am Rand weg",
+   "englisch": "strip = abstreifen",
+   "beispiel": "\"  x \".strip() → 'x'"
+  },
+  {
+   "gruppe": "String-Methoden",
+   "wort": ".find(x)",
+   "bedeutung": "Position von x, sonst -1",
+   "englisch": "find = finden",
+   "beispiel": "\"Hallo\".find(\"l\") → 2"
+  },
+  {
+   "gruppe": "String-Methoden",
+   "wort": ".count(x)",
+   "bedeutung": "wie oft kommt x vor",
+   "englisch": "count = zählen",
+   "beispiel": "\"Haus\".count(\"a\") → 1"
+  },
+  {
+   "gruppe": "String-Methoden",
+   "wort": ".startswith(x)",
+   "bedeutung": "fängt es mit x an?",
+   "englisch": "starts with = beginnt mit",
+   "beispiel": "\"Hi\".startswith(\"H\") → True"
+  },
+  {
+   "gruppe": "String-Methoden",
+   "wort": "x.join(liste)",
+   "bedeutung": "verbindet Liste zu Text, x dazwischen",
+   "englisch": "join = verbinden",
+   "beispiel": "\"-\".join([\"a\", \"b\"]) → 'a-b'"
+  },
+  {
+   "gruppe": "Listen-Methoden",
+   "wort": ".append(x)",
+   "bedeutung": "hängt EIN Element an",
+   "englisch": "append = anhängen",
+   "beispiel": "[1].append(2) → Liste [1, 2], gibt None"
+  },
+  {
+   "gruppe": "Listen-Methoden",
+   "wort": ".extend(liste)",
+   "bedeutung": "hängt jedes Element einzeln an",
+   "englisch": "extend = erweitern",
+   "beispiel": "[1].extend([2, 3]) → [1, 2, 3]"
+  },
+  {
+   "gruppe": "Listen-Methoden",
+   "wort": ".insert(i, x)",
+   "bedeutung": "fügt x an Position i ein",
+   "englisch": "insert = einfügen",
+   "beispiel": "[1, 3].insert(1, 2) → [1, 2, 3]"
+  },
+  {
+   "gruppe": "Listen-Methoden",
+   "wort": ".pop(i)",
+   "bedeutung": "entfernt an Position i und gibt es zurück",
+   "englisch": "pop = herausploppen",
+   "beispiel": "[10, 20].pop() → 20"
+  },
+  {
+   "gruppe": "Listen-Methoden",
+   "wort": ".remove(x)",
+   "bedeutung": "entfernt den ersten WERT x",
+   "englisch": "remove = entfernen",
+   "beispiel": "[1, 2, 2].remove(2) → [1, 2]"
+  },
+  {
+   "gruppe": "Listen-Methoden",
+   "wort": ".sort()",
+   "bedeutung": "sortiert die Liste selbst, gibt None",
+   "englisch": "sort = sortieren",
+   "beispiel": "L.sort() (nicht L = L.sort()!)"
+  },
+  {
+   "gruppe": "Listen-Methoden",
+   "wort": ".reverse()",
+   "bedeutung": "dreht die Reihenfolge um",
+   "englisch": "reverse = umkehren",
+   "beispiel": "[1, 2].reverse() → [2, 1]"
+  },
+  {
+   "gruppe": "Listen-Methoden",
+   "wort": ".copy()",
+   "bedeutung": "echte (flache) Kopie",
+   "englisch": "copy = kopieren",
+   "beispiel": "b = a.copy()"
+  },
+  {
+   "gruppe": "Listen-Methoden",
+   "wort": ".index(x)",
+   "bedeutung": "Position des ersten x",
+   "englisch": "index = Verzeichnis",
+   "beispiel": "[5, 7].index(7) → 1"
+  },
+  {
+   "gruppe": "Dict & Set",
+   "wort": ".keys() / .values()",
+   "bedeutung": "alle Keys / alle Werte",
+   "englisch": "key = Schlüssel, value = Wert",
+   "beispiel": "list(d.keys())"
+  },
+  {
+   "gruppe": "Dict & Set",
+   "wort": ".items()",
+   "bedeutung": "alle Paare als Tupel",
+   "englisch": "item = Eintrag",
+   "beispiel": "list({\"a\": 1}.items()) → [('a', 1)]"
+  },
+  {
+   "gruppe": "Dict & Set",
+   "wort": ".get(k, ersatz)",
+   "bedeutung": "Wert zu k, ohne KeyError",
+   "englisch": "get = holen",
+   "beispiel": "{}.get(\"x\", 0) → 0"
+  },
+  {
+   "gruppe": "Dict & Set",
+   "wort": ".add(x)",
+   "bedeutung": "fügt x zur Menge hinzu",
+   "englisch": "add = hinzufügen",
+   "beispiel": "{1}.add(2) → {1, 2}"
+  },
+  {
+   "gruppe": "Dict & Set",
+   "wort": ".discard(x)",
+   "bedeutung": "entfernt x ohne Fehler",
+   "englisch": "discard = verwerfen",
+   "beispiel": "{1}.discard(5) → {1}"
+  },
+  {
+   "gruppe": "Dict & Set",
+   "wort": ".union() / |",
+   "bedeutung": "Vereinigung",
+   "englisch": "union = Vereinigung",
+   "beispiel": "{1} | {2} → {1, 2}"
+  },
+  {
+   "gruppe": "Dict & Set",
+   "wort": ".intersection() / &",
+   "bedeutung": "Schnittmenge",
+   "englisch": "intersection = Kreuzung",
+   "beispiel": "{1, 2} & {2} → {2}"
+  },
+  {
+   "gruppe": "Dict & Set",
+   "wort": ".difference() / -",
+   "bedeutung": "Differenz: links ohne rechts",
+   "englisch": "difference = Unterschied",
+   "beispiel": "{1, 2} - {2} → {1}"
+  },
+  {
+   "gruppe": "Dict & Set",
+   "wort": ".issubset()",
+   "bedeutung": "ist Teilmenge von …?",
+   "englisch": "subset = Teilmenge",
+   "beispiel": "{1}.issubset({1, 2}) → True"
+  },
+  {
+   "gruppe": "Dateien & Daten",
+   "wort": "open(datei, modus)",
+   "bedeutung": "öffnet eine Datei: \"r\" lesen, \"w\" schreiben (löscht!), \"a\" anhängen",
+   "englisch": "open = öffnen",
+   "beispiel": "with open(\"a.txt\", \"r\") as f:"
+  },
+  {
+   "gruppe": "Dateien & Daten",
+   "wort": "f.read() / f.readline()",
+   "bedeutung": "alles lesen / eine Zeile lesen",
+   "englisch": "read = lesen",
+   "beispiel": "f.readline() → 'Zeile 1\\n'"
+  },
+  {
+   "gruppe": "Dateien & Daten",
+   "wort": "f.write(text)",
+   "bedeutung": "schreibt Text in die Datei (ohne automatischen Zeilenumbruch)",
+   "englisch": "write = schreiben",
+   "beispiel": "f.write(\"Hallo\\n\")"
+  },
+  {
+   "gruppe": "Dateien & Daten",
+   "wort": "pd.DataFrame()",
+   "bedeutung": "baut eine Tabelle, meist aus einem Dictionary",
+   "englisch": "data frame = Datenrahmen",
+   "beispiel": "pd.DataFrame({\"a\": [1, 2]})"
+  },
+  {
+   "gruppe": "Dateien & Daten",
+   "wort": "pd.read_csv()",
+   "bedeutung": "lädt eine CSV-Datei als DataFrame",
+   "englisch": "read = lesen, CSV = comma-separated values",
+   "beispiel": "df = pd.read_csv('data.csv')"
+  },
+  {
+   "gruppe": "Dateien & Daten",
+   "wort": "df.to_csv()",
+   "bedeutung": "speichert einen DataFrame als CSV-Datei",
+   "englisch": "to = nach, in",
+   "beispiel": "df.to_csv('neu.csv', index=False)"
+  },
+  {
+   "gruppe": "Dateien & Daten",
+   "wort": "df.head()",
+   "bedeutung": "zeigt die ersten 5 Zeilen",
+   "englisch": "head = Kopf",
+   "beispiel": "df.head(2) → erste 2 Zeilen"
+  },
+  {
+   "gruppe": "Dateien & Daten",
+   "wort": "df.loc / df.iloc",
+   "bedeutung": "Zugriff per Name / per Position",
+   "englisch": "location / integer location",
+   "beispiel": "df.iloc[0, 1]"
+  },
+  {
+   "gruppe": "Dateien & Daten",
+   "wort": "np.array()",
+   "bedeutung": "Zahlenreihe, mit der man elementweise rechnet",
+   "englisch": "array = Anordnung",
+   "beispiel": "np.array([1, 2]) * 2 → [2 4]"
+  },
+  {
+   "gruppe": "Dateien & Daten",
+   "wort": "requests.get(url)",
+   "bedeutung": "holt Daten von einer Web-Adresse (API)",
+   "englisch": "request = Anfrage, get = holen",
+   "beispiel": "r = requests.get(url); r.json()"
+  }
+ ]
+}
