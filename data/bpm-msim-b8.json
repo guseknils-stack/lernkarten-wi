@@ -192,6 +192,11 @@
      ],
      "loesung": "<p>Die fünf Hebel: Investition, Desinvestition, Instandhaltung, Rationalisierung, Überstunden.</p>",
      "quelle": "TOPSIM-Handbuch, S. 19"
+    },
+    {
+     "typ": "kopf",
+     "name": "kapazitaet",
+     "quelle": "Eigenes Beispiel, Weg wie TOPSIM-Handbuch, S. 18–22"
     }
    ]
   },
@@ -271,6 +276,11 @@
      ],
      "loesung": "<p>Belastung treibt die Fehlzeiten hoch, Können und gute Stimmung senken sie.</p>",
      "quelle": "TOPSIM-Handbuch, S. 26–28"
+    },
+    {
+     "typ": "kopf",
+     "name": "personal",
+     "quelle": "Eigenes Beispiel, Weg wie TOPSIM-Handbuch, S. 23–28"
     }
    ]
   },
@@ -348,6 +358,11 @@
      ],
      "loesung": "<p>Nur die normalen Kunden zahlen zum Teil später. Auch das Rating wirkt erst eine Periode später.</p>",
      "quelle": "TOPSIM-Handbuch, S. 28, 30"
+    },
+    {
+     "typ": "kopf",
+     "name": "zahlungsziel",
+     "quelle": "Eigenes Beispiel, Weg wie TOPSIM-Handbuch, S. 28–31; TOPSIM-Einführung, Folie 20–21"
     }
    ]
   },
@@ -443,6 +458,11 @@
      ],
      "loesung": "<p>Betriebsergebnis durch Umsatz, Periodenüberschuss durch altes Eigenkapital, Kurs mal Aktien, Dividende plus Kurssteigerung.</p>",
      "quelle": "TOPSIM-Handbuch, S. 31–32"
+    },
+    {
+     "typ": "kopf",
+     "name": "unternehmenswert",
+     "quelle": "Eigenes Beispiel, Weg wie TOPSIM-Handbuch, S. 31–32; MSIM-Teilprüfung 2023, Aufgabe 3 und 8"
     }
    ]
   }

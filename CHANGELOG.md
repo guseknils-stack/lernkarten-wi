@@ -2,6 +2,12 @@
 
 Neueste Änderungen stehen oben.
 
+## 2026-12-23 – BPM / MSIM: kleine Kopfrechnungen
+- Neue Datei `kopfrechnen.js`: 20 kleine Kopfrechnungen mit immer neuen, runden Zahlen, z. B. Break-even, FIFO, Leverage. Neuer Aufgabentyp `kopf`, in `data/bpm-msim-bN.json` jeweils hinten angehängt. Der Lernfortschritt bleibt.
+- `vorlesungen.js`: `fertigeAufgabe` würfelt die Kopfrechnungen. `sw.js`: neue Datei offline, Cache-Version auf v20.
+- `CLAUDE.md`: Regel für alle Klausurfächer ergänzt.
+- Warum: Nils möchte in PaukBär kleine Rechnungen behalten, aber nichts, wofür man Taschenrechner oder Blatt braucht.
+
 ## 2026-12-23 – BPM / MSIM: der Auswendig-Teil für die Klausur am 21.01.2027
 - Neues Fach „BPM / MSIM“ mit 9 Blöcken, 40 Lernzielen, 138 Lernkarten und 55 kurzen Merkaufgaben (`data/bpm-msim.json`, `data/bpm-msim-b1.json` bis `b9.json`). Es enthält nur Begriffe, Formeln und Schemata, die man auswendig können muss. Die Reihenfolge ist chronologisch wie in den Unterlagen, so wollte Nils es: BPM Kapitel 1 bis 6, dann MSIM Teil A, B und C.
 - Texte, Zahlen und Bilder sind selbst erstellt und mit den Folien abgeglichen (gleiche Wortfolgen ab 5 Wörtern). Kapitel 1 und drei MSIM-Module liegen nur als Bild vor und konnten nicht automatisch verglichen werden.

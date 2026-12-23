@@ -64,6 +64,11 @@
      ],
      "loesung": "<p>Minus für den Verlust, Plus und halbieren für den Durchschnitt, zum Schluss durch die Stunden.</p>",
      "quelle": "Eigenes Beispiel, Weg wie MSIM Maschinenstundensatz, Folie 4–18"
+    },
+    {
+     "typ": "kopf",
+     "name": "maschine",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Maschinenstundensatz, Folie 2–21"
     }
    ]
   },
@@ -135,6 +140,11 @@
       ]
      ],
      "quelle": "Eigenes Beispiel, Weg wie MSIM Teilkosten, Folie 2–5"
+    },
+    {
+     "typ": "kopf",
+     "name": "engpass",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Teilkosten, Folie 2–22"
     }
    ]
   },
@@ -212,6 +222,11 @@
      ],
      "loesung": "<p>Zukunft: Endwert. Heute: Barwert. Gleiche Raten: Annuität.</p>",
      "quelle": "Eigenes Beispiel, Weg wie MSIM Investitionsrechnung, Folie 26"
+    },
+    {
+     "typ": "kopf",
+     "name": "ewigerente",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Investitionsrechnung, Folie 24–68"
     }
    ]
   },

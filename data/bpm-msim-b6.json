@@ -393,6 +393,11 @@
      ],
      "loesung": "<p>FIFO: Altes zuerst. LIFO: Neues zuerst. Bei steigenden Preisen ist alt gleich billig, deshalb sind bei FIFO die Kosten klein und der Gewinn groß.</p>",
      "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 402–404"
+    },
+    {
+     "typ": "kopf",
+     "name": "fifo",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 395–404; TOPSIM-Handbuch, S. 17"
     }
    ]
   },
@@ -477,6 +482,11 @@
      ],
      "loesung": "<p>Gleiche Beträge: linear. Immer mal 0,8: geometrisch. Immer minus 1.500 €: arithmetisch. Nach Nutzung: Leistung.</p>",
      "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 410–414"
+    },
+    {
+     "typ": "kopf",
+     "name": "abschreibung",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 405–414"
     }
    ]
   },
@@ -587,6 +597,11 @@
      ],
      "loesung": "<p>Rohstofflager: Materialgemeinkosten. Spezialform: Sondereinzelkosten der Fertigung. Provision: Sondereinzelkosten des Vertriebs.</p>",
      "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 449–450"
+    },
+    {
+     "typ": "kopf",
+     "name": "zuschlag",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 445–455"
     }
    ]
   },
@@ -647,6 +662,11 @@
      ],
      "loesung": "<p>GKV: einfach aus der Buchhaltung, aber ohne Blick auf Produkte. UKV: mehr Vorarbeit, dafür aussagekräftiger.</p>",
      "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 457–465"
+    },
+    {
+     "typ": "kopf",
+     "name": "bestand",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 456–465"
     }
    ]
   },
@@ -737,6 +757,11 @@
       ]
      ],
      "quelle": "Eigene Musterlösung nach BPM Kap. 6, Folie 472–479"
+    },
+    {
+     "typ": "kopf",
+     "name": "breakeven",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 466–488"
     }
    ]
   }

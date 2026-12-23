@@ -517,6 +517,11 @@
      ],
      "loesung": "<p>Solche Sätze eignen sich gut für Richtig-Falsch-Aufgaben. Achte auf „absolut“ und „relativ“.</p>",
      "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 215–227"
+    },
+    {
+     "typ": "kopf",
+     "name": "elastizitaet",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 214–227"
     }
    ]
   },
@@ -607,6 +612,11 @@
      ],
      "loesung": "<p>Zähl die Anbieter: einer, wenige, viele.</p>",
      "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 228"
+    },
+    {
+     "typ": "kopf",
+     "name": "cournot",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 228–234"
     }
    ]
   },

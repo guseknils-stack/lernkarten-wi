@@ -128,6 +128,11 @@
       ]
      ],
      "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 1, Folie 39–41"
+    },
+    {
+     "typ": "kopf",
+     "name": "liquiditaet",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 1, Folie 38–45"
     }
    ]
   },
@@ -188,6 +193,11 @@
      ],
      "loesung": "<p>Bei jedem Schritt kommt etwas wieder dazu: Steuern, Zinsen, Abschreibungen.</p>",
      "quelle": "BPM Kap. 1, Folie 44"
+    },
+    {
+     "typ": "kopf",
+     "name": "ebit",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 1, Folie 42–46"
     }
    ]
   }

@@ -232,6 +232,11 @@
       ]
      ],
      "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 313–320"
+    },
+    {
+     "typ": "kopf",
+     "name": "amortisation",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 310–327; MSIM Investitionsrechnung, Folie 7–23"
     }
    ]
   },
@@ -334,6 +339,11 @@
      ],
      "loesung": "<p>Alles, was das Konto bewegt. Zinsen sind die Ausnahme: Sie stecken im Kalkulationszins.</p>",
      "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 334, 343"
+    },
+    {
+     "typ": "kopf",
+     "name": "abzinsen",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 329–344"
     }
    ]
   }
