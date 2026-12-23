@@ -2,6 +2,13 @@
 
 Neueste Änderungen stehen oben.
 
+## 2026-12-23 – Logistik: keine Aufgaben mehr für Taschenrechner und Papier
+- `data/logistik-vl01.json` bis `vl05.json`: 14 Aufgaben sind raus, weil man dafür Taschenrechner oder Papier braucht: Kostenanteil, Transportleistung, Preis je Incoterm, Verbindungen, Sankey, D-I-Diagramm mit Zahlen und alle Touren. Dafür gibt es 14 kurze neue: Kopfrechnen, Schritte sortieren, Verfahren erkennen. Eine offene Frage in VL 4 braucht keine Skizze mehr.
+- An der Stelle einer gelöschten Aufgabe steht `{ "typ": "entfernt" }`. Dadurch behalten alle anderen Aufgaben ihre Nummer und der Lernfortschritt passt weiter (`vorlesungen.js`).
+- `touren.js` ist gelöscht, dazu die Aufgabentypen `tour`, `netz` und `zufall` in `aufgaben.js` und ihr Stil in `style.css`. Wer sie wieder braucht, findet sie in Git im Commit `080ea96`.
+- `sw.js`: Cache-Version auf v20. `README.md` und `CLAUDE.md`: Die Regel steht jetzt für alle Klausurfächer drin.
+- Warum: Nils will in PaukBär auswendig lernen. Große Rechnungen übt er getrennt, kleine im Kopf bleiben drin.
+
 ## 2026-12-23 – BPM / MSIM: der Auswendig-Teil für die Klausur am 21.01.2027
 - Neues Fach „BPM / MSIM“ mit 9 Blöcken, 40 Lernzielen, 138 Lernkarten und 55 kurzen Merkaufgaben (`data/bpm-msim.json`, `data/bpm-msim-b1.json` bis `b9.json`). Es enthält nur Begriffe, Formeln und Schemata, die man auswendig können muss. Die Reihenfolge ist chronologisch wie in den Unterlagen, so wollte Nils es: BPM Kapitel 1 bis 6, dann MSIM Teil A, B und C.
 - Texte, Zahlen und Bilder sind selbst erstellt und mit den Folien abgeglichen (gleiche Wortfolgen ab 5 Wörtern). Kapitel 1 und drei MSIM-Module liegen nur als Bild vor und konnten nicht automatisch verglichen werden.

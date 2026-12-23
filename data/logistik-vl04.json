@@ -164,11 +164,7 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "verbindungen",
-     "quelle": "Eigene Aufgabe mit Zufallszahlen, Rechenweg nach VL 4, Folie 22, 23"
-    },
+    { "typ": "entfernt" },
     {
      "typ": "ordnen",
      "frage": "<p>Welche Topologie ist beschrieben?</p>",
@@ -187,6 +183,16 @@
       ["Das findet man in echten Firmen am meisten.", 4]
      ],
      "quelle": "VL 4, Folie 22–24"
+    },
+    {
+     "typ": "rechnen",
+     "frage": "<p>Kopfrechnen: Ein Netz hat <b>5 Lager</b>. Wie viele Verbindungen gibt es?</p>",
+     "felder": [
+      {"name": "Direktnetz", "ergebnis": 10},
+      {"name": "Hub-and-Spoke", "ergebnis": 5}
+     ],
+     "loesung": "<ol><li>Direktnetz: 5 · 4 / 2 = <b>10</b></li><li>Hub-and-Spoke: <b>5</b>, jedes Lager hat genau eine Verbindung zum Hub</li></ol><p>Je mehr Lager, desto größer wird der Abstand. Deshalb lohnt sich ein Hub vor allem bei großen Netzen.°</p>",
+     "quelle": "Eigene Aufgabe, Zahlen selbst gewählt. Zu VL 4, Folie 22, 23"
     }
    ]
   },
@@ -321,7 +327,7 @@
     {
      "typ": "offen",
      "punkte": 6,
-     "frage": "<p>Eine Sportartikelkette bekommt Ware von 60 Lieferanten über ein Zentrallager. Das Zentrallager und alle 40 Filialen führen das volle Sortiment, auch Artikel, die kaum jemand kauft. Die Bestände sind zu hoch. Skizzieren Sie auf Papier drei Alternativen und nennen Sie je die Idee und die Wirkung: <b>selektive Bevorratung, Regionallager statt Zentrallager, selektive Belieferung</b>.</p>",
+     "frage": "<p>Eine Sportartikelkette bekommt Ware von 60 Lieferanten über ein Zentrallager. Das Zentrallager und alle 40 Filialen führen das volle Sortiment, auch Artikel, die kaum jemand kauft. Die Bestände sind zu hoch. Nennen Sie zu diesen drei Alternativen je die Idee und die Wirkung: <b>selektive Bevorratung, Regionallager statt Zentrallager, selektive Belieferung</b>.</p>",
      "musterloesung": "<ul><li><b>Selektive Bevorratung:</b> Die Filialen haben nur noch Schnelldreher. Langsamdreher liegen allein im Zentrallager und gehen bei Bestellung von dort direkt zum Kunden. Wirkung: weniger Bestand bei gleich vielen Lagern, dafür eventuell mehr Transport.</li><li><b>Regionallager statt Zentrallager:</b> Einige große Filialen versorgen die kleineren in ihrer Nähe. Die Lieferanten fahren diese Regionallager direkt an, das Zentrallager entfällt. Wirkung: eine Lagerstufe weniger, also weniger Bestand. Dafür mehr Transport, weil jeder Lieferant mehrere Ziele hat.</li><li><b>Selektive Belieferung:</b> Langsamdreher bleiben beim Lieferanten und kommen bei Bestellung direkt von dort. Wirkung: deutlich weniger Bestand. Der Transport steigt nur wenig, weil diese Artikel selten bestellt werden.</li></ul>",
      "raster": [
       ["Selektive Bevorratung: Idee", 1],

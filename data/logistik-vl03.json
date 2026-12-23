@@ -224,11 +224,7 @@
      "loesung": "<p>EXW → FCA → FOB → CIF → DAP → DDP. Die Reihenfolge der Gruppen ist E, F, C, D.</p>",
      "quelle": "VL 3, Folie 27–31"
     },
-    {
-     "typ": "zufall",
-     "name": "incoterm",
-     "quelle": "Eigene Aufgabe mit Zufallszahlen, Rechenweg nach VL 3, Folie 27–31"
-    },
+    { "typ": "entfernt" },
     {
      "typ": "auswahl",
      "frage": "<p>Du sitzt in Toronto und vergleichst zwei Angebote. <b>A: 78.000 € FCA. B: 80.200 € DAP Toronto.</b> Transport, Versicherung und Entladung ab dem FCA-Punkt würden dich 2.400 € kosten. Was ist günstiger?</p>",
@@ -238,6 +234,21 @@
       ["Beide gleich", "Rechne beide bis zum gleichen Punkt: A 80.400 €, B 80.200 €."]
      ],
      "quelle": "Eigene Aufgabe, Rechenweg nach VL 3, Folie 27–31"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Der Verkäufer baut seinen Preis Stufe für Stufe auf. Bei welcher Klausel kommt der Posten <b>zum ersten Mal</b> dazu?</p>",
+     "gruppen": ["FCA", "FOB", "CIF", "DAP", "DDP"],
+     "eintraege": [
+      ["Seefracht", 2],
+      ["Zoll im Zielland", 4],
+      ["Exportanmeldung", 0],
+      ["Transport im Zielland bis zum Kunden", 3],
+      ["Beladen des Schiffs", 1],
+      ["Versicherung für den Seeweg", 2]
+     ],
+     "loesung": "<p>Jede Stufe ist die vorige plus das, was der Verkäufer zusätzlich übernimmt: FCA + Weg zum Hafen und Beladen = FOB. FOB + Seefracht und Versicherung = CIF. CIF + Entladen und Transport im Zielland = DAP. DAP + Zoll und Einfuhrsteuer = DDP.</p>",
+     "quelle": "Eigene Aufgabe zu VL 3, Folie 27–31"
     }
    ]
   },

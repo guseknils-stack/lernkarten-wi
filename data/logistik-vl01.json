@@ -301,24 +301,7 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "rechnen",
-     "frage": "<p>Ein Unternehmen der Prozessindustrie macht <b>200 Mio. €</b> Umsatz. Der Anteil der Logistikkosten liegt bei <b>8,7 %</b>. Es senkt diese Kosten um <b>5 %</b>.</p>",
-     "felder": [
-      {
-       "name": "Logistikkosten vorher",
-       "einheit": "Mio. €",
-       "ergebnis": 17.4
-      },
-      {
-       "name": "Ersparnis pro Jahr",
-       "einheit": "Mio. €",
-       "ergebnis": 0.87
-      }
-     ],
-     "loesung": "<ol><li>200 Mio. € · 0,087 = <b>17,4 Mio. €</b></li><li>17,4 Mio. € · 0,05 = <b>0,87 Mio. €</b></li></ol><p>Der typische Fehler: 5 % vom Umsatz abziehen statt 5 % von den Logistikkosten.</p>",
-     "quelle": "Anteil aus VL 1, Folie 39; Aufgabe selbst erstellt"
-    },
+    { "typ": "entfernt" },
     {
      "typ": "offen",
      "punkte": 3,
@@ -330,6 +313,16 @@
       ["Drittes, klar unterscheidbares Argument mit Begründung", 1]
      ],
      "quelle": "Nach VL 1, Folie 18–20, 30, 38"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Kopfrechnen: Ein Händler macht <b>50 Mio. €</b> Umsatz. Seine Logistik kostet <b>4 %</b> davon. Er senkt die Logistikkosten um <b>ein Zehntel</b>. Wie viel spart er?</p>",
+     "optionen": [
+      ["200.000 €", "4 % von 50 Mio. € sind 2 Mio. €. Ein Zehntel davon sind 200.000 €."],
+      ["5 Mio. €", "Das wäre ein Zehntel vom Umsatz. Gesenkt werden aber nur die Logistikkosten."],
+      ["2 Mio. €", "So viel kostet die ganze Logistik. Gespart wird nur ein Zehntel davon."]
+     ],
+     "quelle": "Eigene Aufgabe, Zahlen selbst gewählt. Zu VL 1, Folie 39"
     }
    ]
   }

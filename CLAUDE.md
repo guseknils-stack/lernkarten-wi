@@ -20,8 +20,7 @@ Nils ist Programmier-Einsteiger. Der Code muss für ihn und für andere nachvoll
 - `app.js`: Grundlogik (Speicher, Lernzeit, Bär-Zustand, Startseite, Trainingskalender, Navigation)
 - `python.js`: Python-Bereich (Module, Üben, Tests, Tagesmix, Nachschlagen)
 - `vorlesungen.js`: alle Klausurfächer, zurzeit Logistik und BPM / MSIM (Startseite des Fachs, Lernziele, Lernrunde, Wiederholen, Nachschlagen)
-- `aufgaben.js`: Aufgabentypen der Vorlesungen (zuordnen, rechnen, offene Frage, Tour …)
-- `touren.js`: Rechenaufgaben mit Zufallszahlen und Tourenverfahren (Logistik)
+- `aufgaben.js`: Aufgabentypen der Vorlesungen (zuordnen, Kopfrechnen, offene Frage …)
 - `bear.js`: zeichnet den Bären als SVG
 - `bilder.js`: gezeichnete Bilder zu den Begriffen (SVG)
 - `style.css`: Design
@@ -30,6 +29,6 @@ Nils ist Programmier-Einsteiger. Der Code muss für ihn und für andere nachvoll
 - `werkzeuge/python_fragen.py`: erzeugt `data/python.json` aus `werkzeuge/inhalte_*.py` und prüft jede Code-Frage durch Ausführen. Python-Fragen nie direkt in der JSON ändern, sondern in `inhalte_*.py` und das Skript neu laufen lassen.
 
 ## Klausurfächer (Logistik, BPM / MSIM)
-- BPM / MSIM enthält nur Stoff zum Auswendiglernen, keine Rechenaufgaben. Die macht Nils getrennt.
+- Regel von Nils (23.12.2026) für alle Klausurfächer: In die App kommt nichts, wofür man Taschenrechner oder Papier braucht. Formeln erklären und kleine Rechnungen im Kopf sind erwünscht. Große Rechnungen und Touren übt er getrennt.
 - Die Seite ist öffentlich. In `data/logistik-vlNN.json` und `data/bpm-msim-bN.json` kommen nur selbst formulierte Texte, eigene Zahlen und eigene Bilder, keine Foliengrafiken und kein wörtlicher Folientext.
-- Neue Karten und Aufgaben immer hinten an die Liste anhängen, nie dazwischen und nichts umsortieren. Der gespeicherte Lernfortschritt hängt an der Position. Aus demselben Grund das `kuerzel` in `data/faecher.json` nie ändern.
+- Neue Karten und Aufgaben immer hinten an die Liste anhängen, nie dazwischen und nichts umsortieren. Der gespeicherte Lernfortschritt hängt an der Position. Gelöschte Aufgaben durch `{ "typ": "entfernt" }` ersetzen. Aus demselben Grund das `kuerzel` in `data/faecher.json` nie ändern.
