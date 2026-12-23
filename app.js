@@ -2,10 +2,12 @@
 // Enthält: Speicher (Lernfortschritt auf dem Gerät), Bär-Zustand, alle Ansichten
 // (Startseite, Fach, Paket, Karteikarten, Quiz, Probetest) und die Navigation.
 // Der Python-Bereich steht in python.js und bekommt die Werkzeuge von hier (siehe pythonEinrichten unten).
+// Genauso der Bereich mit den Logistik-Vorlesungen für die Klausur: vorlesungen.js.
 
 import { baerSVG } from "./bear.js";
 import { bildSVG } from "./bilder.js";
 import { pythonEinrichten, pythonSeite } from "./python.js";
+import { vorlesungenEinrichten, vorlesungSeite, vorlesungsKasten } from "./vorlesungen.js";
 
 // ---------- Einstellungen ----------
 const TAGESZIEL = 10;        // so viele RICHTIG beantwortete Karten pro Tag ergeben einen Trainingstag
@@ -189,7 +191,7 @@ async function startseite() {
       <button class="feld fach ${f.bald ? "bald" : ""}" ${f.bald ? "disabled" : `data-los="fach/${f.id}"`}>
         <span class="symbol">${f.symbol}</span>
         <span class="info"><span class="titel">${esc(f.titel)}</span><br>
-          <span class="leise">${f.bald || !f.testdatum ? esc(f.hinweis) : `Test am ${new Date(f.testdatum + "T12:00").toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "long" })}`}</span></span>
+          <span class="leise">${f.bald || !f.testdatum ? esc(f.hinweis) : `${f.pruefung || "Test"} am ${new Date(f.testdatum + "T12:00").toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "long" })}`}</span></span>
         ${f.testdatum ? `<span class="countdown">${countdownText(f.testdatum)}</span>` : ""}
       </button>`).join("")}
     ${iosHinweis()}
@@ -209,8 +211,12 @@ async function fachSeite(id) {
   const alleGruen = d.pakete.every((p) => ampel(d, p) === "gruen");
   const letzte = S.tests.filter((t) => t.fach === id && t.art !== "fehler").slice(-1)[0];
   const anzahlFehler = d.karten.filter((k) => fehlerZahl(id, k.nr) > 0).length;
+  // Fächer mit Vorlesungen zeigen sie oben, darunter bleiben die Pakete des Kurztests wie bisher
+  const vorlesungen = d.vorlesungen ? await vorlesungsKasten() : "";
   zeige(`
-    ${kopf(d.titel, "start")}
+    ${kopf(FAECHER.find((f) => f.id === id).titel, "start")}
+    ${vorlesungen}
+    ${vorlesungen ? `<h3 class="abschnitt">${esc(d.titel)}</h3>` : ""}
     <p class="leise" style="margin-top:-6px">${esc(d.testinfo)} · ${countdownText(d.testdatum)}</p>
     ${d.pakete.map((p) => {
       const a = ampel(d, p), q = Math.round(paketQuote(d, p) * 100);
@@ -757,10 +763,14 @@ function probetest(id, art) {
 // fürs Trainingsziel des Bären zählen wie Logistik-Karten.
 pythonEinrichten({ S, esc, mischen, zeige, kopf, verbuchen, speichern, heuteRichtig, TAGESZIEL });
 
+// ---------- Logistik-Vorlesungen anbinden ----------
+// Gleiches Prinzip wie bei Python: vorlesungen.js benutzt Speicher und Anzeige von hier.
+vorlesungenEinrichten({ S, esc, mischen, zeige, kopf, verbuchen, speichern, fachLaden, heute, tageZwischen });
+
 // ---------- Navigation ----------
 function route() {
   const [seite, a, b, c] = (location.hash.slice(1) || "start").split("/");
-  ({ start: startseite, py: () => pythonSeite(a, b, c), fach: () => fachSeite(a), paket: () => paketSeite(a, b), karten: () => karteikarten(a, b),
+  ({ start: startseite, py: () => pythonSeite(a, b, c), vl: () => vorlesungSeite(a, b, c), fach: () => fachSeite(a), paket: () => paketSeite(a, b), karten: () => karteikarten(a, b),
      quiz: () => quiz(a, b), probetest: () => probetest(a, b), schwerpunkte: () => schwerpunkte(a), kalender }[seite] || startseite)();
 }
 $app.addEventListener("click", (e) => {

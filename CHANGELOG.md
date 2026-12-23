@@ -2,6 +2,17 @@
 
 Neueste Änderungen stehen oben.
 
+## 2026-12-23 – Logistik: Vorlesung 1 bis 5 für die Klausur
+- Neue Datei `vorlesungen.js`: Im Fach Logistik steht oben jetzt „Klausur: Vorlesung 1 bis 5“ mit 25 Lernzielen. Jedes Lernziel geht in drei Schritten: Verstehen (Erklärung und Denkfrage), Lernkarten mit „Warum?“, Aufgaben. Dazu „Wiederholen“, „Gemischt üben“ und „Nachschlagen“ mit Suche. Adressen: `#vl/...`.
+- Neue Datei `aufgaben.js`: sieben Aufgabentypen (zuordnen, mehrere richtige, eine richtige, Reihenfolge, rechnen, offene Frage mit Punkteraster wie in der Klausur, Tour auf der Karte planen).
+- Neue Datei `touren.js`: Rechenaufgaben mit immer neuen Zahlen und die Verfahren Nächster Nachfolger, Sweep und Savings mit Lösungsweg.
+- Neue Dateien `data/logistik-vl01.json` bis `vl05.json`: 55 Lernkarten und 56 Aufgaben. Texte selbst formuliert, Übungen und Zahlen selbst erstellt, weil die Seite öffentlich ist.
+- `bilder.js`: 12 neue, selbst entworfene Bilder zu den Lernzielen (Namen beginnen mit `vl_`).
+- `app.js`: Vorlesungen angebunden, Fachseite zeigt sie über den Paketen. `data/faecher.json`: Logistik zählt jetzt bis zur Klausur am 29.01.2027. Der Kurztest mit allen 92 Begriffen bleibt unverändert darunter.
+- Lernfortschritt: Alte Daten bleiben, wie sie sind. Neue Karten stehen unter `logistik:vl…` im selben Speicher, dazu kommt ein eigener Teil `vorlesung` (gelesen, Datum der letzten Antwort, eigene Texte).
+- `sw.js`: neue Dateien offline gespeichert, Cache-Version auf v17 (v16 gehört zur Lernzeit). `README.md`: Anleitung, wie man eine neue Vorlesung ergänzt.
+- Warum: Nils will den Klausurstoff der Reihe nach in PaukBär lernen, erst verstehen, dann üben.
+
 ## 2026-12-23 – Python-Grundlagen als neues Fach
 - Neue Datei `python.js`: eigener Python-Bereich mit 9 Modulen wie eine Vorlesung (Modulziele, Lernkarten, Üben mit Erklärung, Modultest, „Sie wissen jetzt …“). Das nächste Modul wird erst freigeschaltet, wenn der Modultest bestanden ist (8 von 10). Danach Abschlusstest mit 30 Fragen.
 - Zum Fitbleiben: „Tagesmix“ (10 Fragen, unsichere zuerst) und „Fehler-Training“. Jede richtige Python-Antwort zählt fürs tägliche Trainingsziel des Bären.

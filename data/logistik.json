@@ -5,6 +5,13 @@
  "testdatum": "2026-11-27",
  "testinfo": "Fr 27.11.2026 · 20 Min · Multiple Choice",
  "symbol": "🚛",
+ "vorlesungen": [
+  "data/logistik-vl01.json",
+  "data/logistik-vl02.json",
+  "data/logistik-vl03.json",
+  "data/logistik-vl04.json",
+  "data/logistik-vl05.json"
+ ],
  "pakete": [
   {
    "nr": 1,

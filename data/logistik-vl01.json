@@ -1,0 +1,337 @@
+{
+ "nr": 1,
+ "titel": "Einführung und Grundlagen",
+ "kern": "Ware soll schnell und zuverlässig ankommen und dabei möglichst wenig kosten. Beides zieht in verschiedene Richtungen. Genau dieses Problem löst Logistik. VL 1 gibt dir dafür die Landkarte: Ziele, Kette und Prozesse.",
+ "lernziele": [
+  {
+   "titel": "So laufen Vorlesung und Klausur ab",
+   "stufe": "Wissen",
+   "verstehen": {
+    "text": "<p>Die Vorlesung geht von außen nach innen und schaut dann auf das Ganze: erst <b>Transport</b> außerhalb des Werks, dann <b>Intralogistik</b> im Werk, dann <b>Supply Chain Management</b> über mehrere Firmen hinweg.</p><p>In der Klausur gilt: <b>Punkte = Minuten</b>. Und jedes Lernziel hat eine Stufe. Sie verrät dir, was von dir erwartet wird.</p>",
+    "denkfrage": "In der Klausur steht: „Vergleichen Sie A und B. (4 P)“ Wie sieht eine volle Antwort aus?",
+    "antwort": "Du nimmst dir etwa 4 Minuten. Du stellst A und B <b>Kriterium für Kriterium gegenüber</b>. Zwei getrennte Beschreibungen reichen nicht. Und du begründest.",
+    "quelle": "VL 1, Folie 13–15; FW 1, Folie 8–10"
+   },
+   "karten": [
+    {
+     "frage": "Welche drei Blöcke hat die Vorlesung?",
+     "antwort": [
+      "<b>(Transport-)Logistik</b>: außerhalb der Werksgrenzen, VL 1–6",
+      "<b>Intralogistik</b>: innerhalb der Werksgrenzen, VL 7–13",
+      "<b>Supply Chain Management</b>: über mehrere Stufen, VL 14–25"
+     ],
+     "warum": "Von außen nach innen, danach der Blick auf die ganze Kette.",
+     "quelle": "VL 1, Folie 13–15"
+    },
+    {
+     "frage": "Was wird bei „Wissen“, „Verständnis“ und „Anwendung“ in der Klausur erwartet?",
+     "antwort": [
+      "<b>Wissen:</b> Stoff wiedergeben",
+      "<b>Verständnis:</b> vergleichen, erklären, einordnen, beurteilen",
+      "<b>Anwendung:</b> gerechnete Beispiele auf neue, ähnliche übertragen"
+     ],
+     "warum": "So weißt du beim Lernen, wie tief du gehen musst. Eine Aufzählung reicht bei „Verständnis“ nicht.",
+     "quelle": "FW 1, Folie 10"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche Stufe steckt hinter der Klausurfrage?</p>",
+     "gruppen": [
+      "Wissen",
+      "Verständnis",
+      "Anwendung"
+     ],
+     "eintraege": [
+      ["„Nennen Sie die logistischen Kernprozesse.“", 0],
+      ["„Erläutern Sie den Unterschied zwischen …“", 1],
+      ["„Erstellen Sie eine Tour mit dem Savings-Verfahren.“", 2],
+      ["„Begründen Sie, warum …“", 1],
+      ["„Berechnen Sie die Transportleistung.“", 2]
+     ],
+     "quelle": "Nach FW 1, Folie 10"
+    },
+    {
+     "typ": "mehrere",
+     "frage": "<p>Was darfst du in die Klausur mitnehmen? Wähle alles Richtige.</p>",
+     "optionen": [
+      ["Taschenrechner", true],
+      ["Lineal", true],
+      ["Gedrucktes, gekauftes Wörterbuch", true],
+      ["Eigenes Papier", false],
+      ["Bleistift", false],
+      ["Rotstift", false]
+     ],
+     "loesung": "<p>Erlaubt sind dokumentenechte Stifte, Taschenrechner, Lineal und ein gekauftes, nicht elektronisches Wörterbuch. Üb also gleich mit Kugelschreiber, auch bei Skizzen.</p>",
+     "quelle": "FW 1, Folie 5"
+    }
+   ]
+  },
+  {
+   "titel": "Ziele der Logistik",
+   "stufe": "Wissen",
+   "verstehen": {
+    "text": "<p>Stell dir eine Waage vor. Auf der einen Seite liegt, was der <b>Kunde</b> merkt: Wie schnell, wie pünktlich, wie korrekt, wie flexibel? Auf der anderen Seite liegt, was es das <b>Unternehmen</b> kostet.</p><p>Logistik will die Leistung <b>maximieren</b> und die Kosten <b>minimieren</b>. Beides gleichzeitig ganz zu erreichen geht nicht.</p>",
+    "bild": "vl_waage",
+    "bildtext": "Beide Seiten ziehen gegeneinander",
+    "denkfrage": "Warum bekommst du nicht einfach beides? Erkläre es am Beispiel „immer sofort lieferbar sein“.",
+    "antwort": "Wer immer sofort liefern will, braucht volle Lager. Volle Lager heißt: viel Geld liegt als Ware herum. Mehr Leistung kostet also Bestände.°",
+    "quelle": "VL 1, Folie 23"
+   },
+   "karten": [
+    {
+     "frage": "Die Logistikleistung soll maximiert werden. Welche vier Größen gehören dazu?",
+     "antwort": [
+      "Lieferzeit",
+      "Lieferzuverlässigkeit / Lieferbereitschaft",
+      "Lieferqualität",
+      "Lieferflexibilität"
+     ],
+     "warum": "Denk an deinen letzten Online-Kauf: Wie schnell? Wie versprochen? Alles richtig und heil? Ging auch ein Sonderwunsch?",
+     "quelle": "VL 1, Folie 23"
+    },
+    {
+     "frage": "Die Logistikkosten sollen minimiert werden. Welche Kostenblöcke gibt es?",
+     "antwort": [
+      "Transport",
+      "Umschlag und interner Materialfluss",
+      "Kommissionierung, Verpackung, Lagerung",
+      "Steuerung und IK-Systeme",
+      "Bestände"
+     ],
+     "warum": "Folge dem Paket: fahren, umladen, lagern, zusammenstellen, verpacken. Dazu kommen der Computer (Steuerung) und das Geld, das im Regal liegt (Bestände).",
+     "quelle": "VL 1, Folie 23"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Ein Kunde beschwert sich. Welche Größe der Logistikleistung ist verletzt?</p>",
+     "gruppen": [
+      "Lieferzeit",
+      "Zuverlässigkeit",
+      "Qualität",
+      "Flexibilität"
+     ],
+     "eintraege": [
+      ["„Zugesagt war Montag, gekommen ist es am Mittwoch.“", 1],
+      ["„Bestellt waren 10 Stück, geliefert wurden 8.“", 2],
+      ["„Normale Lieferungen dauern bei Ihnen drei Wochen.“", 0],
+      ["„Die Menge ließ sich am nächsten Tag nicht mehr ändern.“", 3],
+      ["„Die Ware ist zerkratzt.“", 2]
+     ],
+     "loesung": "<p>Der häufigste Fehler: Lieferzeit und Zuverlässigkeit verwechseln. <b>Lieferzeit</b> ist die Dauer. <b>Zuverlässigkeit</b> heißt, dass die vereinbarte Zeit eingehalten wird. Drei Wochen können also lang und trotzdem zuverlässig sein.</p>",
+     "quelle": "Nach VL 1, Folie 23"
+    },
+    {
+     "typ": "offen",
+     "punkte": 4,
+     "frage": "<p>Zara lässt etwa die Hälfte seiner Kleidung in Spanien, Portugal und Marokko fertigen statt günstig in Asien. Erläutern Sie an diesem Beispiel, warum sich höhere Kosten lohnen können. Gehen Sie auf <b>beide</b> Zielrichtungen der Logistik ein.</p>",
+     "musterloesung": "<p>Die Logistikkosten und Herstellkosten sind höher als bei Ware aus Asien.° Dafür ist die Logistikleistung viel besser: Vom Design bis zum Verkauf vergehen 15 Tage, bei anderen in der Regel eine ganze Saison. Zara trifft so den aktuellen Trend und erzielt etwa 85 % des vorgesehenen Preises, die Wettbewerber nur 60 bis 70 %. Die höhere Leistung bringt also mehr ein, als sie kostet.</p>",
+     "raster": [
+      ["Kostenseite genannt: teurer als Fertigung in Asien", 1],
+      ["Leistungsseite genannt: kurze Lieferzeit oder hohe Flexibilität", 1],
+      ["Nutzen erklärt: Trend getroffen, weniger Preisnachlass", 1],
+      ["Beides abgewogen: Zielkonflikt, die Leistung überwiegt hier", 1]
+     ],
+     "quelle": "Nach VL 1, Folie 20"
+    }
+   ]
+  },
+  {
+   "titel": "Die vier Elemente der Logistikkette",
+   "stufe": "Wissen + Verständnis",
+   "verstehen": {
+    "text": "<p>Folge einem Produkt: Material kommt <b>herein</b> (Beschaffung), wandert <b>durch das Werk</b> (Produktion) und geht <b>hinaus</b> zum Kunden (Distribution). Auf dem ganzen Weg fällt Abfall an. Der fließt in die <b>Gegenrichtung</b> (Entsorgung).</p><p>„Kette“ ist vereinfacht. In der Praxis ist es ein Netz aus vielen Firmen.</p>",
+    "bild": "vl_kette",
+    "bildtext": "Rein, durch, raus und wieder zurück",
+    "denkfrage": "Warum behandelt man Entsorgungslogistik als eigenes Element und nicht als Teil der Distribution?",
+    "antwort": "Weil sie <b>entgegengesetzt zum Güterfluss</b> läuft. Sie sammelt an jeder Stufe Abfälle, Verpackungen, Altgeräte und Paletten ein, statt etwas an Kunden zu verteilen.",
+    "quelle": "VL 1, Folie 24–27"
+   },
+   "karten": [
+    {
+     "frage": "Welche vier Elemente hat die Logistikkette?",
+     "antwort": [
+      "<b>Beschaffungslogistik:</b> Material heranschaffen und bereitstellen",
+      "<b>Produktionslogistik:</b> Materialfluss, Lagerung und Transport im Betrieb",
+      "<b>Distributionslogistik:</b> Güter zum Empfänger bringen",
+      "<b>Entsorgungslogistik:</b> Abfallflüsse steuern"
+     ],
+     "warum": "Rein, durch, raus, zurück.",
+     "quelle": "VL 1, Folie 24, 26, 27"
+    },
+    {
+     "frage": "Was fließt in der Entsorgungslogistik, und in welche Richtung?",
+     "antwort": ["Produktionsrückstände, Verpackungen, Altgeräte, Paletten", "Entgegengesetzt zum Güterfluss"],
+     "warum": "Leere Paletten sind das beste Bild: Sie fahren dorthin zurück, wo die Ware herkam.",
+     "quelle": "VL 1, Folie 27"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Zu welchem Element gehört der Vorgang?</p>",
+     "gruppen": [
+      "Beschaffung",
+      "Produktion",
+      "Distribution",
+      "Entsorgung"
+     ],
+     "eintraege": [
+      ["Stahlrollen vom Lieferanten ins Rohwarenlager bringen", 0],
+      ["Halbfertige Teile von Halle A nach Halle B bringen", 1],
+      ["Fertige Geräte über ein Außenlager zum Händler bringen", 2],
+      ["Leere Paletten und Folie einsammeln", 3],
+      ["Altgeräte von Kunden zurückholen", 3]
+     ],
+     "quelle": "Nach VL 1, Folie 24–27"
+    },
+    {
+     "typ": "offen",
+     "punkte": 4,
+     "frage": "<p>Ein Fahrradhersteller kauft Rahmen und Teile zu, montiert die Räder selbst und verkauft an Fachhändler. Benennen Sie die vier Elemente der Logistikkette und erläutern Sie jedes an diesem Beispiel.</p>",
+     "musterloesung": "<ul><li><b>Beschaffungslogistik:</b> Rahmen, Reifen und Bremsen kommen von Lieferanten ins Rohwarenlager.</li><li><b>Produktionslogistik:</b> Teile werden an die Montageplätze gebracht, halbfertige Räder zwischengelagert.</li><li><b>Distributionslogistik:</b> Fertige Räder gehen, eventuell über ein Außenlager, an die Fachhändler.</li><li><b>Entsorgungslogistik:</b> Kartons, leere Paletten und alte Räder laufen zurück, also entgegen dem Güterfluss.</li></ul>",
+     "raster": [
+      ["Beschaffung benannt und am Beispiel erklärt", 1],
+      ["Produktion benannt und am Beispiel erklärt", 1],
+      ["Distribution benannt und am Beispiel erklärt", 1],
+      ["Entsorgung benannt, mit Gegenrichtung", 1]
+     ],
+     "quelle": "Nach VL 1, Folie 24–27"
+    }
+   ]
+  },
+  {
+   "titel": "Kernprozesse und Unterstützungsprozesse",
+   "stufe": "Wissen",
+   "verstehen": {
+    "text": "<p>Kernprozesse <b>fassen die Ware an</b>: fahren, umladen, lagern, verpacken, zusammenstellen. Unterstützungsprozesse fassen sie nicht an, sondern sorgen dafür, dass alles richtig läuft: Daten, Zahlen, Verbesserung.°</p><p>Achtung bei zwei Wörtern: Transport im Betrieb heißt <b>Fördern</b>. Und <b>Umschlag</b> ist das Be- und Entladen zwischen zwei Transporten, nicht die Hülle.</p>",
+    "denkfrage": "Kommissionieren und Sortieren stehen immer zusammen. Worin liegt trotzdem der Unterschied?",
+    "antwort": "<b>Kommissionieren</b> stellt aus vielen Artikeln einen Auftrag zusammen. <b>Sortieren</b> heißt identifizieren und separieren, also erkennen und trennen.",
+    "quelle": "VL 1, Folie 30–36"
+   },
+   "karten": [
+    {
+     "frage": "Nenne die logistischen Kernprozesse.",
+     "antwort": [
+      "Transport (außer- und innerbetrieblich)",
+      "Umschlag (Beladen, Entladen)",
+      "Lagern (Einlagern, Lagern, Auslagern)",
+      "Verpacken",
+      "Kommissionieren und Sortieren"
+     ],
+     "warum": "Frag dich: Wird die Ware dabei angefasst? Dann ist es ein Kernprozess.°",
+     "quelle": "VL 1, Folie 30"
+    },
+    {
+     "frage": "Nenne die drei Unterstützungsprozesse.",
+     "antwort": [
+      "Information und Kommunikation",
+      "Controlling",
+      "(Ganzheitliche) Optimierung"
+     ],
+     "warum": "Wissen, messen, verbessern.",
+     "quelle": "VL 1, Folie 30"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Kernprozess oder Unterstützungsprozess?</p>",
+     "gruppen": ["Kern", "Unterstützung"],
+     "eintraege": [
+      ["Umschlag", 0],
+      ["Controlling", 1],
+      ["Verpacken", 0],
+      ["Information und Kommunikation", 1],
+      ["Kommissionieren", 0],
+      ["Optimierung", 1]
+     ],
+     "quelle": "VL 1, Folie 30"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welcher Kernprozess ist gemeint?</p>",
+     "gruppen": [
+      "Transport",
+      "Umschlag",
+      "Lagern",
+      "Verpacken",
+      "Kommissionieren"
+     ],
+     "eintraege": [
+      ["Ein Stapler bringt Ware von der Montage zum Lager.", 0],
+      ["Ein LKW wird an der Rampe entladen.", 1],
+      ["Aus sechs Regalfächern werden Artikel für einen Kundenauftrag geholt.", 4],
+      ["Ein oft gefragter Artikel bekommt einen Platz mit kurzer Anfahrt.", 2],
+      ["Der Karton wird gepolstert und zugeklebt.", 3]
+     ],
+     "loesung": "<p>Der Stapler zählt zum innerbetrieblichen Transport, dem Fördern. Der Platz mit kurzer Anfahrt ist „Zoning“, das kommt in VL 9 genauer.</p>",
+     "quelle": "Nach VL 1, Folie 31–35"
+    }
+   ]
+  },
+  {
+   "titel": "Warum Logistik wichtig ist",
+   "stufe": "Verständnis",
+   "verstehen": {
+    "text": "<p>Schau auf drei Ebenen, vom Großen zum Kleinen:</p><ul><li><b>Das Land:</b> Logistik ist der drittgrößte Wirtschaftsbereich in Deutschland, mit über 3 Mio. Beschäftigten und 274 Mrd. € Umsatz (2018).</li><li><b>Das Unternehmen:</b> Logistik kostet je nach Branche 3,5 % (Handel) bis 8,7 % (Prozessindustrie) des Umsatzes.</li><li><b>Der Wettbewerb:</b> Gute Logistik kann ein Vorteil sein, siehe Zara. Und ohne sie gäbe es keine verteilte Produktion wie bei Airbus.°</li></ul>",
+    "denkfrage": "Ein Händler macht 100 Mio. € Umsatz und hat 3,5 % Logistikkosten. Er senkt sie um ein Zehntel. Warum ist das viel?",
+    "antwort": "3,5 % von 100 Mio. € sind 3,5 Mio. €. Ein Zehntel davon sind <b>350.000 €</b>. Die gehen direkt ins Ergebnis, ohne dass er ein Teil mehr verkauft.°",
+    "quelle": "VL 1, Folie 18–20, 38, 39"
+   },
+   "karten": [
+    {
+     "frage": "Drei Argumente: Warum ist Logistik so bedeutend?",
+     "antwort": [
+      "<b>Volkswirtschaft:</b> drittgrößter Wirtschaftsbereich, über 3 Mio. Beschäftigte",
+      "<b>Kosten:</b> etwa 3,5 bis 8,7 % des Umsatzes, je nach Branche",
+      "<b>Wettbewerb:</b> schnelle, flexible Lieferung bringt Vorteile (Zara)"
+     ],
+     "warum": "Land, Firma, Kunde. Mit diesen drei Ebenen findest du die Argumente selbst wieder.",
+     "quelle": "VL 1, Folie 20, 38, 39"
+    },
+    {
+     "frage": "Welcher Posten ist bei den Logistikkosten in jeder gezeigten Branche der größte?",
+     "antwort": ["Der <b>Transport</b>", "Danach folgen Lagerhaus, Lagerhaltung und Verwaltung"],
+     "warum": "Deshalb beginnt die Vorlesung mit dem Transport und mit der Tourenplanung.°",
+     "quelle": "VL 1, Folie 39"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "rechnen",
+     "frage": "<p>Ein Unternehmen der Prozessindustrie macht <b>200 Mio. €</b> Umsatz. Der Anteil der Logistikkosten liegt bei <b>8,7 %</b>. Es senkt diese Kosten um <b>5 %</b>.</p>",
+     "felder": [
+      {
+       "name": "Logistikkosten vorher",
+       "einheit": "Mio. €",
+       "ergebnis": 17.4
+      },
+      {
+       "name": "Ersparnis pro Jahr",
+       "einheit": "Mio. €",
+       "ergebnis": 0.87
+      }
+     ],
+     "loesung": "<ol><li>200 Mio. € · 0,087 = <b>17,4 Mio. €</b></li><li>17,4 Mio. € · 0,05 = <b>0,87 Mio. €</b></li></ol><p>Der typische Fehler: 5 % vom Umsatz abziehen statt 5 % von den Logistikkosten.</p>",
+     "quelle": "Anteil aus VL 1, Folie 39; Aufgabe selbst erstellt"
+    },
+    {
+     "typ": "offen",
+     "punkte": 3,
+     "frage": "<p>Ein Kollege sagt: „Logistik ist nur LKW-Fahren und kostet nur Geld.“ Widerlegen Sie das mit <b>drei</b> begründeten Argumenten aus der Vorlesung.</p>",
+     "musterloesung": "<ul><li><b>Es ist viel mehr als Fahren:</b> Auch Umschlag, Lagern, Verpacken, Kommissionieren und die Informationsflüsse gehören dazu.</li><li><b>Es ist volkswirtschaftlich zentral:</b> drittgrößter Wirtschaftsbereich, über 3 Mio. Beschäftigte.</li><li><b>Es bringt Wettbewerbsvorteile:</b> Zara verkauft durch schnelle Logistik zu höheren Preisen.</li></ul><p>Auch gut: Logistik macht verteilte Produktion erst möglich (Airbus).</p>",
+     "raster": [
+      ["Erstes Argument mit Begründung", 1],
+      ["Zweites, klar unterscheidbares Argument mit Begründung", 1],
+      ["Drittes, klar unterscheidbares Argument mit Begründung", 1]
+     ],
+     "quelle": "Nach VL 1, Folie 18–20, 30, 38"
+    }
+   ]
+  }
+ ]
+}

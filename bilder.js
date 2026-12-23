@@ -263,6 +263,103 @@ export const BILDER = {
     ${[14, 24, 34].map((r) => `<path d="M${140 - r} ${60 - r} A${r} ${r} 0 0 0 ${140 - r} ${60 + r}" fill="none" stroke="${BLAU}" stroke-width="2"/>`).join("")}
     <rect x="140" y="44" width="40" height="32" rx="5" fill="${LINIE}"/>${text(160, 64, "Leser", 9, "#fff")}
     ${text(100, 114, "Funk-Chip · kein Sichtkontakt nötig", 9)}`,
+
+  // ---------- Bilder zu den Vorlesungen (vorlesungen.js), alle selbst entworfen ----------
+  // Waage: Leistung für den Kunden gegen Kosten für die Firma
+  vl_waage: () => `<path d="M100 26 V96 M78 98 H122" stroke="${LINIE}" stroke-width="4"/><path d="M42 34 L158 34" stroke="${LINIE}" stroke-width="3"/><circle cx="100" cy="30" r="6" fill="${LINIE}"/>
+    <path d="M42 34 L22 66 H62 Z M158 34 L138 66 H178 Z" fill="none" stroke="${GRAU}"/><rect x="16" y="66" width="52" height="20" rx="4" fill="${GRUEN}"/><rect x="132" y="66" width="52" height="20" rx="4" fill="${ROT}"/>
+    ${text(42, 80, "Leistung", 10, "#fff")}${text(158, 80, "Kosten", 10, "#fff")}${text(42, 112, "soll hoch sein", 9)}${text(158, 112, "sollen niedrig sein", 9)}`,
+
+  // Logistikkette: Material rein, durch, raus. Entsorgung läuft zurück
+  vl_kette: () => {
+    const kasten = (x, t) => `<rect x="${x}" y="42" width="44" height="26" rx="4" fill="${HELLGRAU}" stroke="${LINIE}"/>${text(x + 22, 58, t, 9)}`;
+    return `${kasten(8, "Lieferant")}${kasten(78, "Werk")}${kasten(148, "Kunde")}${pfeil(54, 55, 76, 55, BLAU)}${pfeil(124, 55, 146, 55, BLAU)}
+      ${text(46, 32, "Beschaffung", 9, BLAU)}${text(100, 20, "Produktion", 9, BLAU)}${text(154, 32, "Distribution", 9, BLAU)}<path d="M88 40 Q100 22 111 38" fill="none" stroke="${BLAU}" stroke-width="2.5"/><polygon points="113,41 106,38 112,33" fill="${BLAU}"/>
+      <path d="M170 70 V90 H36" fill="none" stroke="${ORANGE}" stroke-width="2.5"/>${pfeil(36, 90, 30, 72, ORANGE)}${text(103, 104, "Entsorgung: gegen den Güterfluss", 9, ORANGE)}`;
+  },
+
+  // Transportkette: Vorlauf mit LKW, Hauptlauf mit Schiff, Nachlauf mit LKW
+  vl_transportkette: () => {
+    const lkw = (x) => `<g transform="translate(${x} 48)"><rect x="0" y="4" width="28" height="18" fill="${BLAU}" stroke="${LINIE}"/><path d="M29 22 V9 H36 L41 15 V22 Z" fill="${ROT}" stroke="${LINIE}"/>${rad(8, 25, 4)}${rad(34, 25, 4)}</g>`;
+    return `${lkw(8)}<path d="M68 66 H134 L126 82 H76 Z" fill="${LINIE}"/>${[78, 93, 108].map((x, i) => `<rect x="${x}" y="${54}" width="14" height="12" fill="${[BLAU, ORANGE, GRUEN][i]}" stroke="${LINIE}"/>`).join("")}<path d="M62 86 q6 -5 12 0 t12 0 t12 0 t12 0 t12 0 t12 0" fill="none" stroke="${BLAU}" stroke-width="2"/>${lkw(151)}
+      ${text(29, 34, "Vorlauf", 10)}${text(101, 34, "Hauptlauf", 10)}${text(172, 34, "Nachlauf", 10)}${text(100, 108, "Box bleibt zu = kombiniert · Box wird geöffnet = gebrochen", 7)}`;
+  },
+
+  // Parallele Wege: günstig für den Alltag, schnell für den Notfall
+  vl_parallel: () => `<rect x="6" y="46" width="38" height="28" rx="4" fill="${HELLGRAU}" stroke="${LINIE}"/>${text(25, 63, "Werk", 9)}<rect x="156" y="46" width="38" height="28" rx="4" fill="${HELLGRAU}" stroke="${LINIE}"/>${text(175, 63, "Lager", 9)}
+    <path d="M44 66 Q100 104 150 70" fill="none" stroke="${BLAU}" stroke-width="4"/>${pfeil(147, 72, 155, 66, BLAU)}<path d="M44 54 Q100 16 150 50" fill="none" stroke="${ORANGE}" stroke-width="2" stroke-dasharray="5 3"/>${pfeil(147, 48, 155, 54, ORANGE)}
+    ${text(100, 24, "schnell und teuer: nur im Notfall", 9, ORANGE)}${text(100, 104, "langsam und günstig: jeden Tag", 9, BLAU)}`,
+
+  // Incoterms: bis wohin der Verkäufer zahlt (blau) und das Risiko trägt (orange)
+  vl_incoterms: () => {
+    const zeile = (y, name, kosten, risiko) => `${text(16, y + 9, name, 11, LINIE, 'font-weight="700"')}<rect x="32" y="${y}" width="158" height="13" fill="${HELLGRAU}"/>
+      <rect x="32" y="${y}" width="${kosten}" height="6" fill="${BLAU}"/><rect x="32" y="${y + 7}" width="${risiko}" height="6" fill="${ORANGE}"/>`;
+    return `${text(44, 12, "Verkäufer", 8)}${text(92, 12, "Versandort", 8)}${text(176, 12, "Käufer", 8)}<path d="M92 16 V96" stroke="${LINIE}" stroke-dasharray="2 2"/>
+      ${zeile(20, "E", 6, 6)}${zeile(39, "F", 60, 60)}${zeile(58, "C", 150, 60)}${zeile(77, "D", 150, 150)}
+      <rect x="32" y="101" width="8" height="8" fill="${BLAU}"/>${text(72, 109, "zahlt Verkäufer", 8)}<rect x="108" y="101" width="8" height="8" fill="${ORANGE}"/>${text(153, 109, "Risiko Verkäufer", 8)}`;
+  },
+
+  // Selektive Lagerhaltung: Schnelldreher überall, Langsamdreher nur zentral
+  vl_selektiv: () => {
+    const ware = (x, y, t, farbe) => `<rect x="${x}" y="${y}" width="16" height="14" fill="${farbe}" stroke="${LINIE}"/>${text(x + 8, y + 10.5, t, 9, "#fff")}`;
+    return `<rect x="8" y="36" width="70" height="44" rx="4" fill="${HELLGRAU}" stroke="${LINIE}"/>${ware(14, 56, "A", GRUEN)}${ware(35, 56, "B", ORANGE)}${ware(56, 56, "C", ROT)}${text(43, 50, "Zentrallager", 9)}
+      ${[10, 46, 82].map((y, i) => `${pfeil(80, 58, 126, y + 14, GRAU)}<rect x="130" y="${y}" width="62" height="26" rx="4" fill="${HELLGRAU}" stroke="${LINIE}"/>${ware(135, y + 6, "A", GRUEN)}${text(171, y + 16.5, `Region ${i + 1}`, 8.5)}`).join("")}
+      ${text(52, 98, "A = wird schnell verkauft", 7.5)}${text(52, 109, "C = wird selten verkauft", 7.5)}`;
+  },
+
+  // Zwei Netzformen im Vergleich: jeder mit jedem (10 Linien) und alles über die Mitte (5 Linien)
+  vl_netze: () => {
+    const kreis = (mx, my) => [0, 1, 2, 3, 4].map((i) => [mx + 32 * Math.sin((i * 2 * Math.PI) / 5), my - 32 * Math.cos((i * 2 * Math.PI) / 5)]);
+    const linie = ([x, y], [u, v]) => `<line x1="${x}" y1="${y}" x2="${u}" y2="${v}" stroke="${GRAU}" stroke-width="1.8"/>`;
+    const punkt = ([x, y]) => `<circle cx="${x}" cy="${y}" r="5" fill="${BLAU}"/>`;
+    const links = kreis(50, 50), rechts = kreis(150, 50);
+    return `${links.flatMap((a, i) => links.slice(i + 1).map((b) => linie(a, b))).join("")}${links.map(punkt).join("")}
+      ${rechts.map((a) => linie(a, [150, 50])).join("")}${rechts.map(punkt).join("")}<rect x="142" y="42" width="16" height="16" fill="${ORANGE}" stroke="${LINIE}"/>
+      ${text(50, 98, "Direktnetz", 10)}${text(50, 110, "5 Lager, 10 Verbindungen", 7.5)}${text(150, 98, "Hub-and-Spoke", 10)}${text(150, 110, "5 Lager, 5 Verbindungen", 7.5)}`;
+  },
+
+  // Sankey: 10.000 Paletten auf 60 Einheiten Höhe, Pfeile maßstäblich (rein 5 + 3 + 2, raus 6 + 4)
+  vl_sankey: () => {
+    const band = (x, y, b, h, farbe) => `<path d="M${x} ${y} H${x + b - 6} L${x + b} ${y + h / 2} L${x + b - 6} ${y + h} H${x} Z" fill="${farbe}" stroke="#fff"/>`;
+    return `${band(8, 24, 74, 30, BLAU)}${band(8, 54, 74, 18, "#7ba7de")}${band(8, 72, 74, 12, "#a9c6ea")}<rect x="83" y="24" width="32" height="60" fill="${LINIE}"/>${band(116, 24, 74, 36, ORANGE)}${band(116, 60, 74, 24, "#f3b98a")}
+      ${text(42, 42, "5.000", 10, "#fff")}${text(42, 66, "3.000", 10)}${text(42, 81.5, "2.000", 9)}${text(99, 57, "10.000", 9, "#fff")}${text(150, 45, "6.000", 10, "#fff")}${text(150, 75, "4.000", 10)}
+      ${text(42, 16, "Zuflüsse", 9)}${text(99, 16, "Lager", 9)}${text(150, 16, "Abflüsse", 9)}${text(100, 104, "doppelt so breit = doppelt so viel", 9)}`;
+  },
+
+  // D-I-Diagramm: rechts oben ist das teure Feld
+  vl_di: () => `<rect x="110" y="12" width="78" height="42" fill="#f6cfcf"/><path d="M32 10 V96 H190" fill="none" stroke="${LINIE}" stroke-width="2"/><path d="M110 12 V96 M32 54 H188" stroke="${GRAU}" stroke-dasharray="3 3"/>
+    ${text(149, 24, "viel und weit: teuer!", 7.5, ROT)}${text(71, 24, "weit, aber wenig", 7.5)}${text(71, 90, "wenig und nah", 7.5)}${text(149, 90, "viel, aber nah", 7.5)}
+    ${[[158, 34, ROT], [130, 42, ROT], [60, 38, GRAU], [52, 72, GRAU], [88, 66, GRAU], [150, 68, GRAU]].map(([x, y, f]) => `<circle cx="${x}" cy="${y}" r="4.5" fill="${f}" stroke="${LINIE}"/>`).join("")}
+    ${text(111, 110, "Menge →", 9)}${text(18, 56, "Entfernung →", 9, LINIE, 'transform="rotate(-90 18 56)"')}`,
+
+  // Nächster Nachfolger: Beispiel aus der Erklärung zu Lernziel 5.3 (4 + 7 + 10 + 21 + 10 = 52)
+  vl_nachfolger: () => {
+    const o = { L: [100, 62], A: [69, 74], B: [101, 25], C: [20, 24], D: [179, 65] };
+    const strecke = (a, b, km, tx, ty, farbe = BLAU) => {
+      const [x, y] = o[a], [u, v] = o[b], l = Math.hypot(u - x, v - y), k = 11 / l;
+      return `${pfeil(x + (u - x) * k, y + (v - y) * k, u - (u - x) * k, v - (v - y) * k, farbe)}${text(tx, ty, km, 10, farbe, 'font-weight="700"')}`;
+    };
+    // Die lange Strecke C -> D läuft als Bogen außen herum, damit sie nicht durch die anderen Orte geht
+    return `${strecke("L", "A", 4, 88, 78)}${strecke("A", "B", 7, 78, 50)}${strecke("B", "C", 10, 60, 17)}${strecke("D", "L", 10, 138, 58)}
+      <path d="M22 35 Q50 126 168 74" fill="none" stroke="${ROT}" stroke-width="2.5"/>${pfeil(162, 77, 170, 72, ROT)}${text(78, 106, "21", 12, ROT, 'font-weight="700"')}
+      ${Object.entries(o).map(([n, [x, y]]) => `<circle cx="${x}" cy="${y}" r="9" fill="${n === "L" ? ORANGE : "#fff"}" stroke="${LINIE}" stroke-width="1.5"/>${text(x, y + 4, n, 11)}`).join("")}`;
+  },
+
+  // Sweep: Strahl dreht sich um das Lager gegen den Uhrzeigersinn
+  vl_sweep: () => {
+    const kunden = [[160, 48], [118, 18], [52, 26], [40, 78], [140, 92]];
+    return `<path d="M100 58 L186 40" stroke="${ROT}" stroke-width="2.5" stroke-dasharray="4 3"/><path d="M150 40 A54 54 0 0 0 128 14" fill="none" stroke="${ROT}" stroke-width="2.5"/>${pfeil(131, 16, 124, 12)}
+      ${kunden.map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="9" fill="#fff" stroke="${BLAU}" stroke-width="2"/>${text(x, y + 4, i + 1, 11)}`).join("")}
+      <rect x="90" y="48" width="20" height="20" fill="${ORANGE}" stroke="${LINIE}"/>${text(100, 62, "L", 11)}${text(88, 114, "Der Strahl trifft 1, 2, 3, 4, 5", 9)}`;
+  },
+
+  // Savings: zwei einzelne Touren gegen eine gemeinsame
+  vl_savings: () => {
+    const punkt = (x, y, t, farbe = "#fff") => `<circle cx="${x}" cy="${y}" r="9" fill="${farbe}" stroke="${LINIE}" stroke-width="1.5"/>${text(x, y + 4, t, 11)}`;
+    return `${pfeil(43, 74, 20, 36, BLAU)}${pfeil(28, 32, 50, 70, BLAU)}${pfeil(54, 70, 72, 32, BLAU)}${pfeil(80, 36, 59, 76, BLAU)}${punkt(50, 80, "L", ORANGE)}${punkt(22, 27, "i")}${punkt(78, 27, "j")}
+      ${pfeil(144, 72, 126, 36, GRUEN)}${pfeil(132, 27, 167, 27, GRUEN)}${pfeil(175, 36, 157, 72, GRUEN)}${punkt(150, 80, "L", ORANGE)}${punkt(122, 27, "i")}${punkt(178, 27, "j")}
+      <path d="M100 14 V94" stroke="${GRAU}" stroke-dasharray="3 3"/>${text(50, 106, "jeder einzeln", 9)}${text(150, 106, "zusammen: kürzer", 9)}`;
+  },
 };
 
 // Zeichnet ein Bild mit hellem Hintergrund (so ist es auch im Dunkelmodus gut zu erkennen)

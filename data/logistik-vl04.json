@@ -1,0 +1,339 @@
+{
+ "nr": 4,
+ "titel": "Distributionslogistik und Distributionsnetze",
+ "kern": "Produktion und Kunden passen fast nie zusammen: anderer Ort, andere Zeit, andere Menge, anderes Sortiment. Distributionslogistik schließt diese Lücken. Die große Frage dabei: Wie viele Lager, und was liegt wo?",
+ "lernziele": [
+  {
+   "titel": "Wozu Distributionslogistik da ist",
+   "stufe": "Wissen",
+   "verstehen": {
+    "text": "<p>Das Werk macht 10.000 Flaschen auf einmal in Spanien. Der Kunde will morgen 40 Stück in Polen, zusammen mit etwas ganz anderem. Dazwischen steht die Distributionslogistik und <b>gleicht aus</b>.</p><p>Ihr Ziel: Bei Auftragsfertigung (<b>Make-to-Order</b>) die <b>Lieferzusage</b> einhalten. Bei Lagerfertigung (<b>Make-to-Stock</b>) die <b>erwartete Nachfrage</b> bedienen.</p>",
+    "denkfrage": "Warum fertigt das Werk nicht einfach genau dann genau so viel, wie der Kunde will? Dann bräuchte man kein Lager.",
+    "antwort": "Weil es in <b>wirtschaftlichen Losgrößen</b> produzieren will und die Nachfrage schwankt. Das Lager entkoppelt beides. Ob kleine Lose doch gehen, ist später das Thema von Just-in-Time.°",
+    "quelle": "VL 4, Folie 5, 7, 8"
+   },
+   "karten": [
+    {
+     "frage": "Was ist das Ziel der Distributionslogistik?",
+     "antwort": [
+      "Güter so beim Kunden bereitstellen, dass",
+      "<b>Lieferzusagen eingehalten</b> werden (Make-to-Order) bzw.",
+      "<b>erwartete Nachfragen befriedigt</b> werden (Make-to-Stock)"
+     ],
+     "warum": "Order = es gibt schon einen Kunden mit Zusage. Stock = es gibt nur eine Erwartung.",
+     "quelle": "VL 4, Folie 8"
+    },
+    {
+     "frage": "Welche Ausgleichsaufgaben hat sie, und womit löst sie diese?",
+     "antwort": [
+      "<b>Raumausgleich:</b> Transport",
+      "<b>Zeit- und Mengenausgleich:</b> Lagerung",
+      "<b>Sortimentsausgleich:</b> Strategie über die verschiedenen Lager"
+     ],
+     "warum": "Falscher Ort? Fahren. Falsche Zeit oder Menge? Lagern. Falsche Mischung? In den Lagern zusammenführen.",
+     "quelle": "VL 4, Folie 8"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welcher Ausgleich ist nötig?</p>",
+     "gruppen": [
+      "Raum",
+      "Zeit und Menge",
+      "Sortiment"
+     ],
+     "eintraege": [
+      ["Produziert wird in Spanien, gekauft wird in Polen.", 0],
+      ["Speiseeis wird schon im Winter vorproduziert.", 1],
+      ["Werk 1 macht Shampoo, Werk 2 Waschmittel. Der Händler will beides.", 2],
+      ["Das Werk fertigt 10.000 Stück, der Kunde bestellt 40.", 1]
+     ],
+     "quelle": "Nach VL 4, Folie 8, 12"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Ein Kunde bestellt eine Sondermaschine mit festem Liefertermin. Woran misst sich die Distributionslogistik?</p>",
+     "optionen": [
+      ["Die Lieferzusage wird eingehalten.", "Das ist Make-to-Order: Erst die Bestellung, dann die Fertigung. Es zählt die Zusage."],
+      ["Die erwartete Nachfrage wird befriedigt.", "Das wäre Make-to-Stock. Hier gibt es keine Erwartung, sondern einen konkreten Auftrag."],
+      ["Es liegen genug Maschinen auf Vorrat.", "Eine Sondermaschine legt man nicht auf Vorrat."]
+     ],
+     "quelle": "Nach VL 4, Folie 8"
+    }
+   ]
+  },
+  {
+   "titel": "Selektive Lagerhaltung",
+   "stufe": "Verständnis",
+   "verstehen": {
+    "text": "<p>Üblich sind zwei Lagertypen. Das <b>Vorratslager</b> hat viel vom Gleichen. Das <b>Verteillager</b> hat wenig von allem und sitzt nah am Kunden.</p><p>Jetzt der Trick: <b>Nicht jeder Artikel muss in jedem Lager liegen.</b> Das ist selektive Lagerhaltung. Schnelldreher (A) liegen dezentral beim Kunden, Langsamdreher (C) nur zentral.</p>",
+    "bild": "vl_selektiv",
+    "bildtext": "Schnelldreher überall, Langsamdreher nur zentral",
+    "denkfrage": "Warum legt man die Langsamdreher nicht auch in jedes Verteillager? Dann wären sie schneller beim Kunden.",
+    "antwort": "Dann bräuchte jedes Lager einen Puffer für Ware, die kaum jemand kauft. Das bindet Geld und birgt das Risiko, dass sie liegen bleibt. Zentral genügt <b>ein</b> gemeinsamer Puffer.°",
+    "quelle": "VL 4, Folie 11, 12, 21"
+   },
+   "karten": [
+    {
+     "frage": "Vorratslager und Verteillager: Was ist der Unterschied?",
+     "antwort": [
+      "<b>Vorratslager:</b> große Mengen gleicher Produkte, überregionaler Ausgleich, wenige",
+      "<b>Verteillager:</b> kleine Mengen aller Produkte, kommissioniert für den Kunden, kleiner und zahlreicher",
+      "Nachschub ins Verteillager: <b>Replenishment</b>"
+     ],
+     "warum": "Vorratslager ist der Großmarkt, Verteillager der Supermarkt um die Ecke.",
+     "quelle": "VL 4, Folie 11"
+    },
+    {
+     "frage": "Was ist selektive Lagerhaltung, und was liegt wo?",
+     "antwort": [
+      "Nicht jeder Artikel liegt in jedem Lager",
+      "<b>Schnelldreher</b> mit geringem Prognoserisiko: dezentral, wegen Lieferservice und Transportkosten",
+      "<b>Langsamdreher</b> und riskante Güter: nur zentral, wegen der Bestände",
+      "Braucht mindestens zwei Lagerstufen"
+     ],
+     "warum": "Milch gibt es in jedem Laden. Das seltene Gewürz wird bestellt.",
+     "quelle": "VL 4, Folie 21"
+    },
+    {
+     "frage": "Selektive Bevorratung und selektive Belieferung: Von wo kommt die Ware direkt zum Kunden?",
+     "antwort": ["Selektive <b>Bevorratung</b>: direkt vom <b>Zentrallager</b>", "Selektive <b>Belieferung</b>: direkt vom <b>Werk</b>"],
+     "warum": "Bevorratung braucht einen Vorrat, also ein Lager. Belieferung geht am Lager vorbei.",
+     "quelle": "VL 4, Folie 21"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Vorratslager oder Verteillager?</p>",
+     "gruppen": ["Vorratslager", "Verteillager"],
+     "eintraege": [
+      ["Große Mengen gleicher Produkte", 0],
+      ["Kommissioniert für einzelne Kunden", 1],
+      ["Dient dem überregionalen Ausgleich", 0],
+      ["Bekommt Nachschub per Replenishment", 1],
+      ["Großer Kommissionierbereich", 1]
+     ],
+     "quelle": "VL 4, Folie 11"
+    },
+    {
+     "typ": "offen",
+     "punkte": 4,
+     "frage": "<p>Ein Ersatzteilhändler lagert alle 8.000 Artikel in jedem seiner 12 Regionallager. 500 davon werden ständig bestellt, der Rest nur selten. Erläutern Sie, wie selektive Lagerhaltung hilft, und nennen Sie einen Nachteil.</p>",
+     "musterloesung": "<ul><li>Die <b>500 Schnelldreher</b> bleiben in den Regionallagern. So sind sie schnell beim Kunden, und die Transportkosten bleiben niedrig.</li><li>Die <b>7.500 Langsamdreher</b> liegen nur noch zentral.</li><li><b>Wirkung:</b> Es gibt nicht mehr zwölf Puffer für selten verkaufte Ware, sondern einen. Die Bestände sinken deutlich.</li><li><b>Nachteil:</b> Langsamdreher brauchen länger zum Kunden, und der Transportaufwand kann steigen.</li></ul>",
+     "raster": [
+      ["Schnelldreher dezentral, mit Grund", 1],
+      ["Langsamdreher nur zentral", 1],
+      ["Erklärt, warum die Bestände sinken", 1],
+      ["Nachteil genannt", 1]
+     ],
+     "quelle": "Nach VL 4, Folie 21, 36"
+    }
+   ]
+  },
+  {
+   "titel": "Netzformen vom Direktnetz bis zum Hub",
+   "stufe": "Wissen",
+   "verstehen": {
+    "text": "<p>Topologie heißt: <b>Wer ist mit wem verbunden?</b> Im Direktnetz kennt jeder jeden. Bei Hub-and-Spoke läuft alles über die Mitte, wie die Speichen am Rad.</p><p class=\"formel\">Direktnetz: n · (n − 1) / 2<br>Hub-and-Spoke: n</p><p>Die übrigen Netze liegen dazwischen: zwei Hubs (Regional-Hub), drei Stufen (Feeder-Hub) oder gemischt.</p>",
+    "bild": "vl_netze",
+    "bildtext": "Jeder mit jedem oder alles über die Mitte",
+    "denkfrage": "Warum teilst du beim Direktnetz durch 2?",
+    "antwort": "Jedes der n Lager hat n − 1 Partner. Dabei zählst du jede Leitung doppelt, einmal von A nach B und einmal von B nach A. Es ist aber dieselbe Verbindung.",
+    "quelle": "VL 4, Folie 22–24"
+   },
+   "karten": [
+    {
+     "frage": "Nenne die fünf idealtypischen Topologien.",
+     "antwort": [
+      "<b>Direktnetz:</b> alle direkt verbunden, kein Umschlag",
+      "<b>Hub-and-Spoke:</b> einstufig, alles über einen Hub",
+      "<b>Regional-Hub:</b> zweistufig, über zwei Hubs",
+      "<b>Feeder-Hub:</b> dreistufig",
+      "<b>Gemischt:</b> in der Praxis am häufigsten"
+     ],
+     "warum": "Zähl die Stufen: null, eins, zwei, drei, gemischt.",
+     "quelle": "VL 4, Folie 22–24"
+    },
+    {
+     "frage": "Wie viele Verbindungen hat ein Direktnetz, wie viele ein Hub-and-Spoke-Netz bei n Lagern?",
+     "antwort": ["Direktnetz: <b>n · (n − 1) / 2</b>", "Hub-and-Spoke: <b>n</b> (der Hub zählt nicht mit)"],
+     "warum": "Händeschütteln: Jeder gibt jedem die Hand. Beim Hub gibt jeder nur dem Gastgeber die Hand.",
+     "quelle": "VL 4, Folie 22, 23"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "verbindungen",
+     "quelle": "Eigene Aufgabe mit Zufallszahlen, Rechenweg nach VL 4, Folie 22, 23"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche Topologie ist beschrieben?</p>",
+     "gruppen": [
+      "Direktnetz",
+      "Hub-and-Spoke",
+      "Regional-Hub",
+      "Feeder-Hub",
+      "Gemischt"
+     ],
+     "eintraege": [
+      ["Sendungen laufen über zwei Hubs.", 2],
+      ["Kein Umschlag, jedes Lager ist mit jedem verbunden.", 0],
+      ["Dreistufige Struktur.", 3],
+      ["Ein zentraler Punkt, keine Verbindung der Lager untereinander.", 1],
+      ["Häufigste Variante in der Praxis.", 4]
+     ],
+     "quelle": "VL 4, Folie 22–24"
+    }
+   ]
+  },
+  {
+   "titel": "Cross-Docking",
+   "stufe": "Verständnis",
+   "verstehen": {
+    "text": "<p>Cross-Docking ist <b>Umschlag ohne Lagern</b>. Volle LKW der Lieferanten kommen an, leere LKW für die Kunden stehen bereit. Die Ware geht „über Kreuz“ vom einen in den anderen.</p><p>Der Unterschied der Varianten liegt in einer Frage: <b>Wer kommissioniert je Kunde?</b> Einstufig macht es der Hersteller. Zweistufig macht es das Cross-Dock.</p>",
+    "bild": "crossdocking",
+    "bildtext": "Die Ware geht über Kreuz durch die Halle",
+    "denkfrage": "Ein LKW steht zwei Stunden im Stau. Warum trifft das ein Cross-Dock härter als ein normales Lager?",
+    "antwort": "Es gibt <b>keinen Puffer</b>. Fehlt die Ware, warten die Kunden-LKW oder fahren unvollständig los.° Deshalb nennt die Vorlesung zuverlässige Planung und zuverlässige Transporte als Voraussetzung.",
+    "quelle": "VL 4, Folie 25, 26"
+   },
+   "karten": [
+    {
+     "frage": "Was ist Cross-Docking, und was bringt es?",
+     "antwort": ["Lagerfreies Verteilkonzept, reiner Umschlag von LKW zu LKW", "Ziel: weniger <b>Lagerstufen</b>, dadurch weniger <b>Bestände</b> und kürzere <b>Durchlaufzeit</b>"],
+     "warum": "Wie Umsteigen am Bahnhof: Niemand übernachtet dort.",
+     "quelle": "VL 4, Folie 25"
+    },
+    {
+     "frage": "Ein- und zweistufiges Cross-Docking: Wo liegt der Unterschied?",
+     "antwort": ["<b>Einstufig:</b> Der Hersteller kommissioniert, verpackt und etikettiert schon je Endempfänger", "<b>Zweistufig (Transshipment):</b> Ware kommt sortenrein an, kommissioniert wird im Cross-Dock"],
+     "warum": "Zähl die Arbeit im Cross-Dock: nur zusammenführen (einstufig) oder erst kommissionieren, dann zusammenführen (zweistufig).",
+     "quelle": "VL 4, Folie 26"
+    },
+    {
+     "frage": "Welche drei Voraussetzungen braucht Cross-Docking?",
+     "antwort": [
+      "Zuverlässige Planung",
+      "Zuverlässige Transporte",
+      "Hoher Umschlag in kurzer Zeit"
+     ],
+     "warum": "Ohne Lager gibt es nichts, was Fehler auffängt. Also muss alles pünktlich und schnell sein.",
+     "quelle": "VL 4, Folie 25"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Einstufig oder zweistufig?</p>",
+     "gruppen": ["einstufig", "zweistufig"],
+     "eintraege": [
+      ["Der Hersteller etikettiert schon für den Endempfänger.", 0],
+      ["Ein LKW bringt 500 Kartons derselben Sorte.", 1],
+      ["Im Cross-Dock wird je Kunde kommissioniert und verpackt.", 1],
+      ["Im Cross-Dock werden nur fertige Teilsendungen zusammengeführt.", 0],
+      ["Heißt auch Transshipment.", 1]
+     ],
+     "quelle": "VL 4, Folie 26"
+    },
+    {
+     "typ": "offen",
+     "punkte": 5,
+     "frage": "<p>Eine Supermarktkette möchte ihr Zentrallager durch ein Cross-Dock ersetzen. Vergleichen Sie ein- und zweistufiges Cross-Docking (3 P) und nennen Sie zwei Voraussetzungen, die erfüllt sein müssen (2 P).</p>",
+     "musterloesung": "<table><thead><tr><th></th><th>Einstufig</th><th>Zweistufig</th></tr></thead><tbody><tr><td><b>Anlieferung</b></td><td>vorkommissioniert je Filiale</td><td>sortenrein</td></tr><tr><td><b>Wer kommissioniert je Filiale?</b></td><td>Hersteller</td><td>Cross-Dock</td></tr><tr><td><b>Arbeit im Cross-Dock</b></td><td>nur zusammenführen</td><td>kommissionieren, verpacken, etikettieren</td></tr></tbody></table><p><b>Voraussetzungen (zwei genügen):</b> zuverlässige Planung, zuverlässige Transporte, hoher Umschlag in kurzer Zeit.</p>",
+     "raster": [
+      ["Anlieferung gegenübergestellt", 1],
+      ["Ort der Kommissionierung gegenübergestellt", 1],
+      ["Arbeit im Cross-Dock gegenübergestellt", 1],
+      ["Erste Voraussetzung", 1],
+      ["Zweite Voraussetzung", 1]
+     ],
+     "quelle": "Nach VL 4, Folie 25, 26"
+    }
+   ]
+  },
+  {
+   "titel": "Zentral oder dezentral lagern",
+   "stufe": "Anwendung + Verständnis",
+   "verstehen": {
+    "text": "<p>Alles dreht sich um einen Tausch: <b>Bestand gegen Transport.</b></p><div class=\"zwei\"><div><h4>Zentral</h4><p>Wenige Lager. Weniger Bestand, niedrigere Lagerkosten, einfache Planung. Dafür lange Wege: höhere Transportkosten, längere Lieferzeit.</p></div><div><h4>Dezentral</h4><p>Viele Lager. Kurze Wege, schnelle Belieferung. Dafür überall Sicherheitsbestand, mehr Planung und mehr Fehlverteilungen.</p></div></div><p>Deine Aufgabe in der Klausur: Bedingungen lesen, Netz skizzieren, abwägen, <b>begründet</b> empfehlen.</p>",
+    "denkfrage": "Ein Schmuckgroßhändler und ein Getränkehändler planen ihre Netze. Wer sollte eher zentral lagern?",
+    "antwort": "Der <b>Schmuckgroßhändler</b>. Teure Ware, breites Sortiment, geringer Umschlag: Jeder doppelte Bestand kostet viel. Getränke sind billig, schwer und schnell verkauft. Da zählen kurze Wege.°",
+    "quelle": "VL 4, Folie 19, 20"
+   },
+   "karten": [
+    {
+     "frage": "Je zentraler ein Netz, desto …? Nenne Vorteile und Nachteile.",
+     "antwort": [
+      "Niedriger: <b>Lagerkosten, Bestände, Planungsaufwand</b>",
+      "Höher: <b>Transportkosten</b>",
+      "Länger: <b>Lieferzeit</b>"
+     ],
+     "warum": "Bestand gegen Transport. Merk dir nur diesen Tausch, der Rest folgt daraus. Dezentral ist alles umgekehrt.",
+     "quelle": "VL 4, Folie 19"
+    },
+    {
+     "frage": "Woran erkennst du, dass ein zentrales Netz passt?",
+     "antwort": [
+      "Teure Produkte, breites Sortiment",
+      "Geringe Umschlaghäufigkeit",
+      "Eine Quelle (Werk oder Lieferant)",
+      "Wenige Großkunden",
+      "Lieferzeit darf länger sein, wenig regionale Besonderheiten"
+     ],
+     "warum": "Frag dich immer: Wäre es teuer, diese Ware mehrfach hinzulegen? Wenn ja, zentral.°",
+     "quelle": "VL 4, Folie 20"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Wofür spricht das Merkmal?</p>",
+     "gruppen": ["zentral", "dezentral"],
+     "eintraege": [
+      ["Teure Produkte", 0],
+      ["Viele Kleinkunden", 1],
+      ["Breites Sortiment", 0],
+      ["Hohe Umschlaghäufigkeit", 1],
+      ["Kunden holen selbst ab", 1],
+      ["Nur eine Produktionsstätte", 0]
+     ],
+     "quelle": "VL 4, Folie 20"
+    },
+    {
+     "typ": "offen",
+     "punkte": 6,
+     "frage": "<p>Ein Online-Händler verkauft Designlampen: 6.000 Artikel, hoher Wert, kleine Stückzahlen. Alles kommt von einem Lieferanten in Italien. Die Kunden wohnen in ganz Deutschland, 3 bis 5 Tage Lieferzeit sind in Ordnung. Soll er zentral oder dezentral lagern? Begründen Sie mit drei Kriterien und nennen Sie einen Vor- und einen Nachteil.</p>",
+     "musterloesung": "<p><b>Empfehlung: ein Zentrallager.</b></p><ul><li><b>Produktwert hoch:</b> Mehrfacher Bestand wäre teuer.</li><li><b>Sortiment breit, Umschlag gering:</b> 6.000 selten verkaufte Artikel in jedem Lager wären kaum zu bezahlen.</li><li><b>Eine Quelle, Lieferzeit ausreichend:</b> Es gibt keinen Grund für viele Lager nah am Kunden.</li></ul><p><b>Vorteil:</b> weniger Bestände und Lagerkosten. <b>Nachteil:</b> höhere Transportkosten und längere Wege.</p><p>Gegenargument, das Eindruck macht: Die Kunden sind viele Einzelne, das spricht eigentlich für dezentral. Hier wiegen die anderen Kriterien schwerer.°</p>",
+     "raster": [
+      ["Erstes Kriterium richtig zugeordnet und begründet", 1],
+      ["Zweites Kriterium richtig zugeordnet und begründet", 1],
+      ["Drittes Kriterium richtig zugeordnet und begründet", 1],
+      ["Vorteil genannt", 1],
+      ["Nachteil genannt", 1],
+      ["Klare Empfehlung", 1]
+     ],
+     "quelle": "Nach VL 4, Folie 19, 20"
+    },
+    {
+     "typ": "offen",
+     "punkte": 6,
+     "frage": "<p>Eine Sportartikelkette bekommt Ware von 60 Lieferanten über ein Zentrallager. Das Zentrallager und alle 40 Filialen führen das volle Sortiment, auch Artikel, die kaum jemand kauft. Die Bestände sind zu hoch. Skizzieren Sie auf Papier drei Alternativen und nennen Sie je die Idee und die Wirkung: <b>selektive Bevorratung, Regionallager statt Zentrallager, selektive Belieferung</b>.</p>",
+     "musterloesung": "<ul><li><b>Selektive Bevorratung:</b> Die Filialen haben nur noch Schnelldreher. Langsamdreher liegen allein im Zentrallager und gehen bei Bestellung von dort direkt zum Kunden. Wirkung: weniger Bestand bei gleich vielen Lagern, dafür eventuell mehr Transport.</li><li><b>Regionallager statt Zentrallager:</b> Einige große Filialen versorgen die kleineren in ihrer Nähe. Die Lieferanten fahren diese Regionallager direkt an, das Zentrallager entfällt. Wirkung: eine Lagerstufe weniger, also weniger Bestand. Dafür mehr Transport, weil jeder Lieferant mehrere Ziele hat.</li><li><b>Selektive Belieferung:</b> Langsamdreher bleiben beim Lieferanten und kommen bei Bestellung direkt von dort. Wirkung: deutlich weniger Bestand. Der Transport steigt nur wenig, weil diese Artikel selten bestellt werden.</li></ul>",
+     "raster": [
+      ["Selektive Bevorratung: Idee", 1],
+      ["Selektive Bevorratung: Wirkung", 1],
+      ["Regionallager: Idee", 1],
+      ["Regionallager: Wirkung", 1],
+      ["Selektive Belieferung: Idee", 1],
+      ["Selektive Belieferung: Wirkung", 1]
+     ],
+     "quelle": "Eigenes Beispiel, Konzepte aus VL 4, Folie 21, 34–38"
+    }
+   ]
+  }
+ ]
+}

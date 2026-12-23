@@ -1,0 +1,347 @@
+{
+ "nr": 3,
+ "titel": "Warenbegleitdokumente, Incoterms, Logistikdienstleister",
+ "kern": "Sobald Ware über eine Grenze geht, stellen sich drei Fragen: Welche Papiere braucht sie? Wer zahlt und wer trägt das Risiko? Und wer führt den Transport überhaupt durch?",
+ "lernziele": [
+  {
+   "titel": "Papiere im Außenhandel",
+   "stufe": "Wissen",
+   "verstehen": {
+    "text": "<p>Frag bei jedem Papier: <b>Wer will das sehen, und wozu?</b></p><ul><li>Der <b>Zoll</b> will Geld: zollrechtliche Dokumente.</li><li>Der <b>Staat</b> will erlauben oder verbieten: außenwirtschaftsrechtliche Dokumente.</li><li>Die <b>Geschäftspartner</b> wollen abwickeln: Handelsdokumente, also Begleitpapiere (Rechnung, Packliste) und Versanddokumente (Frachtbrief).</li></ul>",
+    "denkfrage": "Commercial Invoice und Pro-forma-Invoice können fast gleich aussehen. Warum braucht man trotzdem beide?",
+    "antwort": "Die <b>Commercial Invoice</b> ist die echte Rechnung, der Käufer muss zahlen. Die <b>Pro-forma-Invoice</b> kommt vorher, in der Angebotsphase. Sie löst keine Zahlung aus, hilft aber zum Beispiel beim Antrag auf eine Importlizenz.",
+    "quelle": "VL 3, Folie 6, 14–19"
+   },
+   "karten": [
+    {
+     "frage": "Welche drei Gruppen von Dokumenten gibt es im Außenhandel, und wozu dienen sie?",
+     "antwort": [
+      "<b>Zollrechtlich:</b> Erhebung der Zollgebühr",
+      "<b>Außenwirtschaftsrechtlich:</b> Genehmigung von Import und Export",
+      "<b>Handelsdokumente:</b> Begleitpapiere und Versanddokumente"
+     ],
+     "warum": "Zoll will Geld, Staat will Kontrolle, Partner wollen Klarheit.",
+     "quelle": "VL 3, Folie 14"
+    },
+    {
+     "frage": "Commercial Invoice oder Pro-forma-Invoice: Wo muss der Käufer zahlen?",
+     "antwort": ["<b>Commercial Invoice:</b> ja. Sie ist auch Grundlage für den Zollwert.", "<b>Pro-forma-Invoice:</b> nein. Meist in der Angebotsphase, z. B. für die Importlizenz."],
+     "warum": "„Pro forma“ heißt „der Form halber“. Sie sieht nur aus wie eine Rechnung.",
+     "quelle": "VL 3, Folie 15"
+    },
+    {
+     "frage": "Wie heißen die Frachtbriefe für Straße, Schiene, Luft und Schiff?",
+     "antwort": [
+      "Straße: <b>CMR</b>",
+      "Schiene: <b>CIM</b>",
+      "Luft: <b>AWB</b> (Airway Bill)",
+      "Schiff: <b>B/L</b> (Bill of Lading, Konnossement)"
+     ],
+     "warum": "AWB und B/L verraten sich selbst: Air und Lading. Bei CMR und CIM hilft der letzte Buchstabe von CMR: R wie „routes“, die Straße.",
+     "quelle": "VL 3, Folie 19"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>In welche Gruppe gehört das Dokument?</p>",
+     "gruppen": [
+      "Zoll",
+      "Genehmigung",
+      "Handel"
+     ],
+     "eintraege": [
+      ["Zollanmeldung", 0],
+      ["Ausfuhrgenehmigung", 1],
+      ["Packliste", 2],
+      ["Versandanmeldung", 0],
+      ["Endverbleibsnachweis", 1],
+      ["CMR-Frachtbrief", 2]
+     ],
+     "loesung": "<p>„Genehmigung“ steht hier für die außenwirtschaftsrechtlichen Dokumente. Vorsicht mit der Ausfuhranmeldung (ATLAS): Sie klingt nach Zoll, steht in den Folien aber bei den außenwirtschaftsrechtlichen.</p>",
+     "quelle": "VL 3, Folie 14–19"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welcher Frachtbrief gehört dazu?</p>",
+     "gruppen": [
+      "CMR",
+      "CIM",
+      "AWB",
+      "B/L"
+     ],
+     "eintraege": [
+      ["LKW nach Italien", 0],
+      ["Containerschiff nach New York", 3],
+      ["Ersatzteil im Flugzeug nach Dubai", 2],
+      ["Güterzug nach Polen", 1]
+     ],
+     "quelle": "Nach VL 3, Folie 19"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Ein Kunde in Brasilien hat noch nicht bestellt. Er braucht ein Papier, um eine Importlizenz zu beantragen. Was schickst du?</p>",
+     "optionen": [
+      ["Pro-forma-Invoice", "Genau dafür ist sie da: Angebotsphase, keine Zahlungspflicht."],
+      ["Commercial Invoice", "Das wäre die echte Rechnung mit Zahlungspflicht. Er hat aber noch nicht bestellt."],
+      ["Packliste", "Sie beschreibt die verpackte Ware genauer, für Zoll und Versicherung."],
+      ["Bill of Lading", "Das ist der Frachtbrief für das Schiff. Es fährt aber noch nichts."]
+     ],
+     "quelle": "VL 3, Folie 15, 16, 19"
+    }
+   ]
+  },
+  {
+   "titel": "Incoterms: was sie regeln und was nicht",
+   "stufe": "Verständnis",
+   "verstehen": {
+    "text": "<p>Zwei Firmen aus zwei Ländern schließen einen Vertrag. Jede hat andere Gewohnheiten. Damit später niemand streitet, nutzen sie eine gemeinsame Kurzsprache: die <b>Incoterms</b>.</p><p>Ein Kürzel wie „FCA Hamburg“ klärt drei Dinge: <b>Pflichten</b> (wer macht was), <b>Kosten</b> (wer zahlt bis wohin) und <b>Risiko</b> (wer trägt den Schaden).</p>",
+    "denkfrage": "Incoterms sind kein Gesetz. Warum halten sich trotzdem alle daran?",
+    "antwort": "Sie gelten, weil Käufer und Verkäufer sie <b>im Kaufvertrag vereinbaren</b>. Danach sind sie bindend. Die Nutzung ist freiwillig, aber üblich, weil sie Missverständnisse und Rechtsstreit vermeidet.",
+    "quelle": "VL 3, Folie 23–26"
+   },
+   "karten": [
+    {
+     "frage": "Welche drei Dinge regeln Incoterms?",
+     "antwort": [
+      "<b>Pflichten:</b> z. B. Transport organisieren, Ausfuhr erledigen",
+      "<b>Kosten:</b> bis zum Übergabepunkt der Verkäufer, danach der Käufer",
+      "<b>Risiko:</b> wer trägt Verlust oder Beschädigung"
+     ],
+     "warum": "Alles, was mit der <b>Reise</b> der Ware zu tun hat.",
+     "quelle": "VL 3, Folie 24"
+    },
+    {
+     "frage": "Was regeln Incoterms nicht?",
+     "antwort": [
+      "Zahlungsabwicklung und Zahlungsbedingungen",
+      "Eigentumsübergang",
+      "Rechtsfolgen von Vertragsbrüchen",
+      "Produkthaftung",
+      "Verpackung"
+     ],
+     "warum": "Alles, was nicht zur Reise gehört: Geld, Besitz, Haftung. Das muss extra in den Kaufvertrag.",
+     "quelle": "VL 3, Folie 25"
+    },
+    {
+     "frage": "Welche rechtliche Stellung haben Incoterms?",
+     "antwort": [
+      "Kein Gesetz, keine Gesetzeskraft",
+      "Gelten nur, wenn sie im <b>Kaufvertrag vereinbart</b> sind",
+      "Freiwillig, aber üblich",
+      "Nur ein <b>Mindeststandard</b>, individuell anpassbar"
+     ],
+     "warum": "Wie Spielregeln: Sie gelten erst, wenn beide zustimmen, danach zu spielen.",
+     "quelle": "VL 3, Folie 26"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Regeln Incoterms diese Frage?</p>",
+     "gruppen": ["geregelt", "nicht geregelt"],
+     "eintraege": [
+      ["Wer bezahlt den Haupttransport?", 0],
+      ["Ab wann gehört die Ware dem Käufer?", 1],
+      ["Wer trägt den Schaden, wenn der Container über Bord geht?", 0],
+      ["Bis wann muss die Rechnung bezahlt sein?", 1],
+      ["Wer erledigt die Ausfuhrformalitäten?", 0],
+      ["Wer haftet für ein fehlerhaftes Produkt?", 1]
+     ],
+     "loesung": "<p>Die beliebteste Falle ist das <b>Eigentum</b>. Risiko und Eigentum sind zwei verschiedene Dinge: Du kannst das Risiko tragen, obwohl dir die Ware noch nicht gehört.</p>",
+     "quelle": "Nach VL 3, Folie 24, 25"
+    },
+    {
+     "typ": "offen",
+     "punkte": 3,
+     "frage": "<p>Ein Kunde schreibt: „Wir haben FCA vereinbart, damit ist ja alles geregelt.“ Nehmen Sie Stellung.</p>",
+     "musterloesung": "<p>Das stimmt nur zum Teil. FCA regelt <b>Pflichten, Kosten und Risiko</b> rund um den Transport. <b>Nicht</b> geregelt sind zum Beispiel Zahlungsbedingungen, Eigentumsübergang und Produkthaftung. Diese Punkte müssen <b>ausdrücklich in den Kaufvertrag</b>, sonst gilt das Recht, das dem Vertrag zugrunde liegt.</p>",
+     "raster": [
+      ["Was geregelt ist: Pflichten, Kosten, Risiko", 1],
+      ["Mindestens zwei nicht geregelte Punkte genannt", 1],
+      ["Folge: im Kaufvertrag ausdrücklich vereinbaren", 1]
+     ],
+     "quelle": "Nach VL 3, Folie 24–26"
+    }
+   ]
+  },
+  {
+   "titel": "Incoterms im Vergleich",
+   "stufe": "Verständnis",
+   "verstehen": {
+    "text": "<p>Stell dir den Weg als Linie vor. Der Incoterm sagt, <b>bis wohin der Verkäufer</b> zahlt und das Risiko trägt. Ganz links steht EXW, der Käufer macht alles. Ganz rechts steht DDP, der Verkäufer macht alles.</p><p>Eine Gruppe tanzt aus der Reihe: Bei <b>C</b> bezahlt der Verkäufer den Haupttransport, das Risiko trägt aber schon ab dem Versandort der Käufer.</p>",
+    "bild": "vl_incoterms",
+    "bildtext": "Bei C liegen Kosten und Risiko auseinander",
+    "denkfrage": "Vereinbart ist CIF. Das Schiff sinkt auf halbem Weg. Wer hat den Transport bezahlt, wer trägt den Schaden?",
+    "antwort": "Bezahlt hat der <b>Verkäufer</b>. Das Risiko trägt der <b>Käufer</b>, weil es schon am Verschiffungshafen übergeht. Deshalb steckt im CIF das I für Insurance: Der Verkäufer muss versichern.",
+    "quelle": "VL 3, Folie 27–31"
+   },
+   "karten": [
+    {
+     "frage": "Erkläre EXW, FCA und DDP in je einem Satz.",
+     "antwort": [
+      "<b>EXW</b> (Ex Works): Der Käufer organisiert den kompletten Transport und alle Formalitäten.",
+      "<b>FCA</b> (Free Carrier): Der Verkäufer verpackt, macht die Exportanmeldung und übergibt an den Frachtführer.",
+      "<b>DDP</b> (Delivery Duty Paid): Der Verkäufer trägt alles bis zum Kunden, auch Zoll."
+     ],
+     "warum": "Zwei Extreme und die Mitte. Das E ist „ab Werk“, bei DDP steht „Duty Paid“ für bezahlten Zoll.",
+     "quelle": "VL 3, Folie 27–30"
+    },
+    {
+     "frage": "Was bedeuten die Gruppen E, F, C und D?",
+     "antwort": [
+      "<b>E:</b> Käufer holt ab",
+      "<b>F:</b> Käufer zahlt den Haupttransport",
+      "<b>C:</b> Verkäufer zahlt den Haupttransport, Risiko geht am Versandort über",
+      "<b>D:</b> Verkäufer liefert bis zum Ziel"
+     ],
+     "warum": "Von E nach D übernimmt der Verkäufer immer mehr. F wie „free“ (für den Verkäufer), C wie „Cost“ oder „Carriage“ bezahlt, D wie „Delivered“.",
+     "quelle": "VL 3, Folie 27, 28"
+    },
+    {
+     "frage": "Was ist das Besondere an den C-Klauseln?",
+     "antwort": [
+      "Kosten- und Risikoübergang fallen <b>auseinander</b>",
+      "Kosten: Verkäufer bis zum Bestimmungsort",
+      "Risiko: Käufer ab Übergabe am Versandort"
+     ],
+     "warum": "Der Verkäufer kauft nur die Fahrkarte. Was unterwegs passiert, ist Sache des Käufers.",
+     "quelle": "VL 3, Folie 27"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "reihenfolge",
+     "frage": "<p>Sortiere danach, wie viel der <b>Verkäufer</b> übernimmt. Beginne mit dem wenigsten.</p>",
+     "eintraege": [
+      "EXW",
+      "FCA",
+      "FOB",
+      "CIF",
+      "DAP",
+      "DDP"
+     ],
+     "loesung": "<p>EXW → FCA → FOB → CIF → DAP → DDP. Die Reihenfolge der Gruppen ist E, F, C, D.</p>",
+     "quelle": "VL 3, Folie 27–31"
+    },
+    {
+     "typ": "zufall",
+     "name": "incoterm",
+     "quelle": "Eigene Aufgabe mit Zufallszahlen, Rechenweg nach VL 3, Folie 27–31"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Du sitzt in Toronto und vergleichst zwei Angebote. <b>A: 78.000 € FCA. B: 80.200 € DAP Toronto.</b> Transport, Versicherung und Entladung ab dem FCA-Punkt würden dich 2.400 € kosten. Was ist günstiger?</p>",
+     "optionen": [
+      ["Angebot B", "A kostet dich 78.000 + 2.400 = 80.400 €. B kostet 80.200 €. Zoll und Einfuhrsteuer kommen bei beiden noch dazu."],
+      ["Angebot A", "Der Preis sieht niedriger aus, aber bei FCA zahlst du den Weg ab dem Frachtführer selbst: 78.000 + 2.400 = 80.400 €."],
+      ["Beide gleich", "Rechne beide bis zum gleichen Punkt: A 80.400 €, B 80.200 €."]
+     ],
+     "quelle": "Eigene Aufgabe, Rechenweg nach VL 3, Folie 27–31"
+    }
+   ]
+  },
+  {
+   "titel": "Logistikdienstleister von 1PL bis 4PL",
+   "stufe": "Wissen",
+   "verstehen": {
+    "text": "<p>Die Zahl vor „PL“ steigt mit der <b>Verantwortung</b>:</p><ul><li><b>1PL</b> fährt.</li><li><b>2PL</b> fährt, schlägt um und lagert.</li><li><b>3PL</b> macht zusätzlich Dinge, die über Logistik hinausgehen, z. B. Montage oder Rechnungen.</li><li><b>4PL</b> fasst selbst nichts mehr an. Er plant und steuert die ganze Kette mit Subunternehmern.</li></ul>",
+    "denkfrage": "Warum kann ein 4PL eine Kette oft neutraler planen als ein 3PL?",
+    "antwort": "Er hat <b>keine eigenen LKW oder Lager</b>. Er muss also nichts Eigenes auslasten und kann für jede Aufgabe den passenden Partner wählen.°",
+    "quelle": "VL 3, Folie 36–43"
+   },
+   "karten": [
+    {
+     "frage": "Was machen 1PL, 2PL, 3PL und 4PL?",
+     "antwort": [
+      "<b>1PL:</b> Transport",
+      "<b>2PL:</b> Transport, Umschlag, Lagerung (TUL)",
+      "<b>3PL:</b> Kontraktlogistik, TUL plus Mehrwertdienste (Verpacken, Montage, Rechnungsstellung)",
+      "<b>4PL:</b> plant und steuert die ganze Kette, ohne eigene Ressourcen"
+     ],
+     "warum": "Fahren, lagern, mitarbeiten, dirigieren.",
+     "quelle": "VL 3, Folie 36–40"
+    },
+    {
+     "frage": "Frachtführer oder Spediteur: Wer macht was?",
+     "antwort": ["<b>Frachtführer:</b> befördert die Ware physisch", "<b>Spediteur:</b> organisiert und schließt Verträge im eigenen Namen"],
+     "warum": "Der Frachtführer führt die Fracht, er sitzt am Steuer. Der Spediteur sitzt am Schreibtisch.",
+     "quelle": "VL 3, Folie 38"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche Stufe ist das?</p>",
+     "gruppen": [
+      "1PL",
+      "2PL",
+      "3PL",
+      "4PL"
+     ],
+     "eintraege": [
+      ["Fährt im Auftrag Container von A nach B.", 0],
+      ["Übernimmt Wareneingang, Lager, Verpackung und Montage für einen Hersteller.", 2],
+      ["Steuert die ganze Kette, besitzt aber keinen einzigen LKW.", 3],
+      ["Transportiert und lagert Ware in eigenen Hallen.", 1]
+     ],
+     "quelle": "Nach VL 3, Folie 36–40"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Wer ist gemeint?</p>",
+     "gruppen": [
+      "Frachtführer",
+      "Spediteur",
+      "Vermittler"
+     ],
+     "eintraege": [
+      ["Fährt die Ware selbst und liefert sie ab.", 0],
+      ["Organisiert den Transport und schließt Verträge im eigenen Namen.", 1],
+      ["Organisiert ebenfalls, aber ohne Vertrag im eigenen Namen.", 2]
+     ],
+     "loesung": "<p>Der Vermittler heißt auch (Freight) Forwarder. Ein <b>Makler</b> wird von Fall zu Fall beauftragt, ein <b>Agent</b> dauerhaft.</p>",
+     "quelle": "VL 3, Folie 38"
+    }
+   ]
+  },
+  {
+   "titel": "Warum Firmen ihre Logistik auslagern",
+   "stufe": "Verständnis",
+   "verstehen": {
+    "text": "<p>Denk an dich selbst: Warum bringst du dein Auto in die Werkstatt? Weil es nicht dein Beruf ist, weil die Werkstatt mehr davon versteht und weil sie es günstiger hinbekommt. Genau so denken Hersteller über Logistik.</p>",
+    "denkfrage": "Was passiert laut Vorlesung, wenn ein Hersteller Logistik nur nebenbei macht?",
+    "antwort": "Die Prozesse sind häufig nicht optimal und voller Verschwendung. Die Folgen: hohe Kosten, lange Lieferzeiten, schlechte Termintreue und hohe Bestände.",
+    "quelle": "VL 3, Folie 34"
+   },
+   "karten": [
+    {
+     "frage": "Drei Gründe: Warum setzen Unternehmen auf Logistikdienstleister?",
+     "antwort": [
+      "Logistik ist <b>kein Kerngeschäft</b> und keine Kernkompetenz",
+      "<b>Spezialwissen</b> ist nötig",
+      "Das <b>Lohnniveau</b> ist beim LDL häufig niedriger (Tarifstruktur)",
+      "Ergebnis: oft günstiger und zuverlässiger, Trend zum Outsourcing"
+     ],
+     "warum": "Das Werkstatt-Bild: nicht mein Beruf, die können es besser, die sind günstiger.",
+     "quelle": "VL 3, Folie 34"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "offen",
+     "punkte": 4,
+     "frage": "<p>Ein Hersteller von Küchengeräten betreibt sein Lager selbst. Die Kosten sind hoch, Lieferungen kommen oft zu spät. Die Geschäftsführung überlegt, die Logistik auszulagern. Begründen Sie mit <b>drei</b> Argumenten, was dafür spricht, und nennen Sie <b>ein</b> Risiko.</p>",
+     "musterloesung": "<ul><li><b>Kein Kerngeschäft:</b> Die Firma verdient mit Geräten Geld, nicht mit Lagern. Nebenbei betriebene Logistik hat oft viel Verschwendung, das erklärt Kosten und Verspätung.</li><li><b>Spezialwissen:</b> Ein LDL hat Erfahrung und eingespielte Prozesse.</li><li><b>Lohnniveau:</b> Durch andere Tarife sind die Löhne beim LDL häufig niedriger.</li><li><b>Risiko:</b> z. B. Abhängigkeit vom Dienstleister oder Verlust von eigenem Know-how.°</li></ul><p>Die Risiken stehen so nicht in den Folien. Wenn die Aufgabe nur nach Gründen fragt, bleib bei den drei Gründen.</p>",
+     "raster": [
+      ["Kein Kerngeschäft, mit Folge erklärt", 1],
+      ["Spezialwissen erklärt", 1],
+      ["Lohnniveau erklärt", 1],
+      ["Ein sinnvolles Risiko genannt", 1]
+     ],
+     "quelle": "Nach VL 3, Folie 34; Risiko selbst ergänzt"
+    }
+   ]
+  }
+ ]
+}
