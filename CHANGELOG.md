@@ -2,6 +2,11 @@
 
 Neueste Änderungen stehen oben.
 
+## 2026-12-23 – BPM / MSIM: kleine Kopfrechnungen
+- Neue Datei `kopfrechnen.js`: 20 kleine Kopfrechnungen mit immer neuen, runden Zahlen, z. B. Break-even, FIFO, Leverage. Neuer Aufgabentyp `kopf`, in `data/bpm-msim-bN.json` jeweils hinten angehängt. Der Lernfortschritt bleibt.
+- `vorlesungen.js`: `fertigeAufgabe` holt die Kopfrechnungen. `sw.js`: neue Datei offline, Cache-Version auf v21.
+- Warum: Nils möchte in PaukBär kleine Rechnungen behalten, aber nichts, wofür man Taschenrechner oder Blatt braucht.
+
 ## 2026-12-23 – Logistik: keine Aufgaben mehr für Taschenrechner und Papier
 - `data/logistik-vl01.json` bis `vl05.json`: 14 Aufgaben sind raus, weil man dafür Taschenrechner oder Papier braucht: Kostenanteil, Transportleistung, Preis je Incoterm, Verbindungen, Sankey, D-I-Diagramm mit Zahlen und alle Touren. Dafür gibt es 14 kurze neue: Kopfrechnen, Schritte sortieren, Verfahren erkennen. Eine offene Frage in VL 4 braucht keine Skizze mehr.
 - An der Stelle einer gelöschten Aufgabe steht `{ "typ": "entfernt" }`. Dadurch behalten alle anderen Aufgaben ihre Nummer und der Lernfortschritt passt weiter (`vorlesungen.js`).

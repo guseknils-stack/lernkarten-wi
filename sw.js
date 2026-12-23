@@ -1,8 +1,8 @@
 // Service Worker: sorgt dafür, dass die App auch ohne Internet funktioniert.
 // Offline-Unterstützung: zuerst Netz (damit Updates ankommen), sonst Cache.
-const CACHE = "paukbaer-v20";
+const CACHE = "paukbaer-v21";
 const DATEIEN = [
-  "./", "index.html", "style.css", "app.js", "python.js", "vorlesungen.js", "aufgaben.js", "bear.js", "bilder.js", "manifest.webmanifest",
+  "./", "index.html", "style.css", "app.js", "python.js", "vorlesungen.js", "aufgaben.js", "kopfrechnen.js", "bear.js", "bilder.js", "manifest.webmanifest",
   "data/faecher.json", "data/logistik.json", "data/python.json",
   "data/logistik-vl01.json", "data/logistik-vl02.json", "data/logistik-vl03.json", "data/logistik-vl04.json", "data/logistik-vl05.json",
   "data/bpm-msim.json",

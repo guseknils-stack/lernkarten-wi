@@ -344,6 +344,11 @@
      ],
      "loesung": "<p>Geliehenes Geld muss mehr verdienen, als es kostet. Sonst zieht der Hebel nach unten.</p>",
      "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 3, Folie 12–13"
+    },
+    {
+     "typ": "kopf",
+     "name": "leverage",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 3, Folie 12–13"
     }
    ]
   }

@@ -21,6 +21,7 @@ Nils ist Programmier-Einsteiger. Der Code muss für ihn und für andere nachvoll
 - `python.js`: Python-Bereich (Module, Üben, Tests, Tagesmix, Nachschlagen)
 - `vorlesungen.js`: alle Klausurfächer, zurzeit Logistik und BPM / MSIM (Startseite des Fachs, Lernziele, Lernrunde, Wiederholen, Nachschlagen)
 - `aufgaben.js`: Aufgabentypen der Vorlesungen (zuordnen, Kopfrechnen, offene Frage …)
+- `kopfrechnen.js`: kleine Kopfrechnungen mit immer neuen Zahlen (BPM / MSIM)
 - `bear.js`: zeichnet den Bären als SVG
 - `bilder.js`: gezeichnete Bilder zu den Begriffen (SVG)
 - `style.css`: Design

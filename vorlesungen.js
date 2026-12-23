@@ -12,6 +12,7 @@
 // Zeichen ° in den Texten = eigene Folgerung, steht nicht in den Folien.
 
 import { bildSVG } from "./bilder.js";
+import { KOPFRECHNUNGEN } from "./kopfrechnen.js";
 import { aufgabeZeigen, GESCHAFFT_AB } from "./aufgaben.js";
 
 // ---------- Einstellungen ----------
@@ -196,6 +197,9 @@ const ARTNAME = { verstehen: "Verstehen", karte: "Karte", aufgabe: "Aufgabe" };
 const alsKarte = (x) => ({ art: "karte", x });
 const alsAufgabe = (x) => ({ art: "aufgabe", x });
 
+// Macht aus einem Eintrag der Datendatei eine fertige Aufgabe. Kopfrechnungen würfeln dabei neue Zahlen.
+const fertigeAufgabe = (a) => (a.typ === "kopf" ? { ...KOPFRECHNUNGEN[a.name](), quelle: a.quelle } : a);
+
 function runde({ titel, zurueck, schritte, start = 0, ende }) {
   let pos = start;
 
@@ -250,10 +254,10 @@ function runde({ titel, zurueck, schritte, start = 0, ende }) {
       lesen: () => stand().notizen[a.id] || "",
       schreiben: (text) => { stand().notizen[a.id] = text; W.speichern(); },
     };
-    aufgabeZeigen(document.getElementById("aufgabe"), a, notiz, (wieGut) => {
+    aufgabeZeigen(document.getElementById("aufgabe"), fertigeAufgabe(a), notiz, (wieGut) => {
       merken(a, wieGut >= GESCHAFFT_AB);
       document.getElementById("danach").innerHTML = `<button class="knopf" id="weiter">Weiter</button><div class="abstand"></div>
-        <button class="knopf zweit" id="nochmal">Nochmal versuchen</button>`;
+        <button class="knopf zweit" id="nochmal">${a.typ === "kopf" ? "Nochmal mit neuen Zahlen" : "Nochmal versuchen"}</button>`;
       document.getElementById("weiter").onclick = weiter;
       document.getElementById("nochmal").onclick = () => aufgabe(a);
     });
