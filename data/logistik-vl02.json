@@ -1,0 +1,333 @@
+{
+ "nr": 2,
+ "titel": "Außerbetriebliche Transportlogistik",
+ "kern": "Womit bringst du Ware von A nach B? Es gibt kein bestes Transportmittel, nur ein passendes. VL 2 zeigt dir, wie du das passende findest und mehrere zu einer Kette verbindest.",
+ "lernziele": [
+  {
+   "titel": "Transportgut, Transportmittel, Transportleistung",
+   "stufe": "Wissen",
+   "verstehen": {
+    "text": "<p><b>Transportgut</b> ist die Ware. <b>Transportmittel</b> ist das Fahrzeug. <b>Transportleistung</b> misst, wie viel Arbeit in einem Transport steckt: Gewicht mal Strecke.</p><p class=\"formel\">Transportleistung [tkm] = Gewicht [t] · Entfernung [km]</p>",
+    "denkfrage": "Warum reicht es nicht, einfach die Tonnen zu zählen?",
+    "antwort": "Dann wäre eine Tonne ins Nachbarhaus genauso viel wert wie eine Tonne nach Budapest. Erst mit der Strecke wird der Aufwand vergleichbar.°",
+    "quelle": "VL 2, Folie 8, 9, 28"
+   },
+   "karten": [
+    {
+     "frage": "Wie berechnest du die Transportleistung, und in welcher Einheit?",
+     "antwort": ["Gewicht · Entfernung", "Einheit: <b>Tonnenkilometer (tkm)</b>"],
+     "warum": "Die Einheit verrät die Formel: Tonnen mal Kilometer. Ändert sich unterwegs das Gewicht, rechnest du jeden Abschnitt einzeln.",
+     "quelle": "VL 2, Folie 8, 9"
+    },
+    {
+     "frage": "Verkehrsmittel oder Verkehrsträger: Was ist was? Und welcher Sonderfall ist beides?",
+     "antwort": [
+      "<b>Verkehrsmittel</b> (= Transportmittel): das Fahrzeug, z. B. LKW, Zug, Schiff",
+      "<b>Verkehrsträger:</b> der Weg, z. B. Straße, Schiene, Wasser oder Luft",
+      "Sonderfall: die <b>Pipeline</b> ist beides in einem"
+     ],
+     "warum": "Der Träger „trägt“ das Fahrzeug. Die Straße trägt den LKW.",
+     "quelle": "VL 2, Folie 28"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "tkm",
+     "quelle": "Eigene Aufgabe mit Zufallszahlen, Rechenweg nach VL 2, Folie 8, 9"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Verkehrsmittel, Verkehrsträger oder beides?</p>",
+     "gruppen": [
+      "Verkehrsmittel",
+      "Verkehrsträger",
+      "beides"
+     ],
+     "eintraege": [
+      ["LKW", 0],
+      ["Schiene", 1],
+      ["Pipeline", 2],
+      ["Containerschiff", 0],
+      ["Fluss", 1]
+     ],
+     "quelle": "VL 2, Folie 28"
+    }
+   ]
+  },
+  {
+   "titel": "Arten von Gütern und Ladungsträgern",
+   "stufe": "Wissen",
+   "verstehen": {
+    "text": "<p><b>Stückgut</b> behält seine Form und lässt sich als eine Einheit bewegen. <b>Schüttgut</b> verändert seine Gestalt, wie Sand. <b>Flüssigkeiten und Gase</b> brauchen besondere Rücksicht auf ihre Stoffeigenschaften.</p><p>Ladungsträger unterscheidest du danach, wie viele Seiten sie schützen: nur <b>unten</b> (tragend), unten und <b>an den Seiten</b> (umschließend) oder <b>rundum</b>, auch oben (abschließend).</p>",
+    "denkfrage": "Fast alles wird für den Transport zu Stückgut gemacht, sogar Öl und Sand. Warum?",
+    "antwort": "In einem Packmittel wie Fass oder Big Bag wird daraus <b>eine Einheit</b>. Die lässt sich mit Geräten greifen, stapeln und ohne Umfüllen vom Lieferanten bis zum Kunden bringen.°",
+    "quelle": "VL 2, Folie 13–21"
+   },
+   "karten": [
+    {
+     "frage": "Welche drei Arten von Transportgut gibt es, und woran erkennst du sie?",
+     "antwort": [
+      "<b>Stückgut:</b> bleibt in Form, als eine Einheit handhabbar (Karton)",
+      "<b>Schüttgut:</b> verändert die Gestalt, körnig oder staubförmig (Sand)",
+      "<b>Flüssigkeiten und Gase:</b> brauchen ein Gefäß, das zum Stoff passt (Tankwagen)"
+     ],
+     "warum": "Frag dich: Was passiert, wenn ich es ohne Behälter auf den Boden stelle?",
+     "quelle": "VL 2, Folie 13"
+    },
+    {
+     "frage": "Ladungsträger haben drei Funktionsstufen. Nenne sie mit je einem Beispiel.",
+     "antwort": [
+      "<b>tragend:</b> Palette",
+      "<b>tragend + umschließend:</b> Gitterbox, Big Bag",
+      "<b>tragend + umschließend + abschließend:</b> Tank / IBC, Silo"
+     ],
+     "warum": "Unten, dann Wände, dann Deckel. Jede Stufe schließt die vorige ein.",
+     "quelle": "VL 2, Folie 15, 19–21"
+    },
+    {
+     "frage": "Welche Maße haben Euro-Palette und Industriepalette?",
+     "antwort": [
+      "Euro-Palette: <b>800 × 1200 mm</b>",
+      "Industriepalette: <b>1000 × 1200 mm</b>",
+      "Halbpalette: 600 × 800 mm, Viertelpalette: 400 × 600 mm"
+     ],
+     "warum": "Halbe und viertel Palette entstehen durch Halbieren der Euro-Palette. Merk dir also nur 800 × 1200 und falte sie im Kopf. Du brauchst das Maß in VL 12 wieder.",
+     "quelle": "VL 2, Folie 19"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche Funktion hat der Ladungsträger?</p>",
+     "gruppen": [
+      "tragend",
+      "+ umschließend",
+      "+ abschließend"
+     ],
+     "eintraege": [
+      ["Euro-Palette", 0],
+      ["Gitterbox", 1],
+      ["IBC (Tank auf Palette)", 2],
+      ["Big Bag", 1],
+      ["Silo", 2],
+      ["Rollpalette", 0]
+     ],
+     "quelle": "VL 2, Folie 15, 19–21"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche Art von Transportgut ist das, so wie es hier beschrieben ist?</p>",
+     "gruppen": [
+      "Stückgut",
+      "Schüttgut",
+      "Flüssig / Gas"
+     ],
+     "eintraege": [
+      ["Loser Kies im Kipper", 1],
+      ["Waschmaschine im Karton", 0],
+      ["Heizöl im Tankwagen", 2],
+      ["Zement im Silofahrzeug", 1],
+      ["Getränkekisten auf einer Palette", 0]
+     ],
+     "loesung": "<p>Achte auf den Zustand beim Transport. Lack in Fässern auf einer Palette wäre Stückgut, weil Verpacktes in der Regel als Stückgut zählt.</p>",
+     "quelle": "Nach VL 2, Folie 13, 14, 25"
+    }
+   ]
+  },
+  {
+   "titel": "Modalsplit, kombinierter und gebrochener Verkehr",
+   "stufe": "Verständnis",
+   "verstehen": {
+    "text": "<p>Kein Transportmittel ist auf der ganzen Strecke ideal. Ein Schiff ist billig, kommt aber nicht bis zur Haustür. Also schaltest du mehrere <b>hintereinander</b>. Das ist der <b>Modalsplit</b>: Vorlauf, Hauptlauf, Nachlauf.</p><p>Beim Wechsel gibt es zwei Möglichkeiten. Bleibt die Box <b>zu</b> und wechselt als Ganzes, ist es <b>kombinierter</b> Verkehr. Wird sie <b>aufgemacht</b> und die Ware einzeln umgeladen, ist es <b>gebrochener</b> Verkehr.</p>",
+    "bild": "vl_transportkette",
+    "bildtext": "Mehrere Transportmittel hintereinander",
+    "denkfrage": "Ein Container kommt in Rotterdam an. Im Hafen werden die Kartons nach Empfängern sortiert und auf drei LKW verteilt. Welcher Verkehr ist das, und warum?",
+    "antwort": "<b>Gebrochener Verkehr.</b> Die Ladeeinheit wird geöffnet und einzelne Waren werden umgeladen, hier sogar mit Sortieren.",
+    "quelle": "VL 2, Folie 44–46"
+   },
+   "karten": [
+    {
+     "frage": "Was ist der Modalsplit?",
+     "antwort": ["Mehrere Transportmittel <b>hintereinander (seriell)</b> auf einer Strecke", "Aufbau: Vorlauf, Hauptlauf, Nachlauf"],
+     "warum": "„Modal“ kommt von der Art des Transports, „Split“ von der Aufteilung. Die Strecke wird auf mehrere Arten aufgeteilt.",
+     "quelle": "VL 2, Folie 44"
+    },
+    {
+     "frage": "Kombinierter oder gebrochener Verkehr: Was ist der Unterschied?",
+     "antwort": ["<b>Kombiniert:</b> die vollständige Ladeeinheit wird umgeschlagen (Container, Wechselbrücke)", "<b>Gebrochen:</b> einzelne Waren werden umgeladen, eventuell mit Sortieren und Kommissionieren"],
+     "warum": "Gebrochen heißt: Die Ladung wird aufgebrochen.",
+     "quelle": "VL 2, Folie 44"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Kombiniert oder gebrochen?</p>",
+     "gruppen": ["kombiniert", "gebrochen"],
+     "eintraege": [
+      ["Eine Wechselbrücke wird vom LKW auf den Zug gehoben.", 0],
+      ["Paletten werden einzeln aus dem Waggon auf zwei LKW verteilt.", 1],
+      ["Ein verschlossener Container reist per LKW, Schiff und Bahn.", 0],
+      ["Im Hafen wird die Ware ausgepackt und neu kommissioniert.", 1]
+     ],
+     "quelle": "Nach VL 2, Folie 44–46"
+    },
+    {
+     "typ": "offen",
+     "punkte": 4,
+     "frage": "<p>Ein Möbelhändler in Stuttgart kauft einen Container Gartenmöbel in Vietnam. Er hat acht Wochen Zeit. Beschreiben Sie eine sinnvolle Transportkette mit Vor-, Haupt- und Nachlauf. Ist das kombinierter oder gebrochener Verkehr? Begründen Sie.</p>",
+     "musterloesung": "<ol><li><b>Vorlauf:</b> LKW vom Werk zum Hafen, weil nur die Straße direkt zum Werk führt.</li><li><b>Hauptlauf:</b> Seeschiff nach Europa, weil es über weite Strecken günstig ist und genug Zeit bleibt.</li><li><b>Nachlauf:</b> Bahn oder LKW ins Inland, die letzte Meile per LKW.</li></ol><p>Bleibt der Container bis Stuttgart verschlossen, ist es <b>kombinierter Verkehr</b>, weil die vollständige Ladeeinheit umgeschlagen wird.</p>",
+     "raster": [
+      ["Vorlauf sinnvoll und begründet", 1],
+      ["Hauptlauf sinnvoll und begründet", 1],
+      ["Nachlauf sinnvoll und begründet", 1],
+      ["Verkehrsart richtig, mit Begründung über die Ladeeinheit", 1]
+     ],
+     "quelle": "Nach VL 2, Folie 37, 44, 45"
+    }
+   ]
+  },
+  {
+   "titel": "Zwei Transportwege parallel nutzen",
+   "stufe": "Verständnis",
+   "verstehen": {
+    "text": "<p>Die Idee: Du richtest <b>zwei Wege gleichzeitig</b> ein. Einen <b>günstigen</b> für den Alltag, zum Beispiel das Schiff. Und einen <b>schnellen</b> für den Notfall, zum Beispiel das Flugzeug.</p><p>Der Gewinn liegt nicht im Transport, sondern im <b>Lager</b>: Laut Vorlesung können Sicherheitsbestände dadurch drastisch sinken.</p>",
+    "bild": "vl_parallel",
+    "bildtext": "Zwei Wege mit klarer Aufgabe",
+    "denkfrage": "Warum brauchst du weniger Sicherheitsbestand, nur weil ein Flugzeug bereitsteht, das du fast nie nutzt?",
+    "antwort": "Der Puffer muss die Zeit überbrücken, bis Nachschub kommt. Hast du nur das Schiff, sind das Wochen. Mit dem Flugzeug sind es Tage. Also reicht ein kleinerer Puffer.°",
+    "quelle": "VL 2, Folie 47"
+   },
+   "karten": [
+    {
+     "frage": "Was bringen parallele, multimodale Transportketten?",
+     "antwort": [
+      "Günstiger Weg für den Standard, Express-Weg für Ausnahmen",
+      "Kurze Reaktionszeit bei Störungen",
+      "<b>Sicherheitsbestände sinken drastisch</b>",
+      "Beispiel: Seefracht plus Luftfracht"
+     ],
+     "warum": "Wie ein Ersatzschlüssel beim Nachbarn: Du nutzt ihn selten, aber du musst nicht mehr vorsorgen. Nachteil: Express ist teuer und bleibt die Ausnahme.°",
+     "quelle": "VL 2, Folie 47"
+    },
+    {
+     "frage": "In welchen vier Fällen kommt der Express-Weg zum Einsatz?",
+     "antwort": [
+      "Qualitätsprobleme",
+      "Auftragsspitzen",
+      "„Lost orders“",
+      "Frachtverlust oder Verspätung"
+     ],
+     "warum": "Zwei Probleme mit der Ware (schlecht, verloren), zwei mit der Bestellung (zu viel, vergessen).°",
+     "quelle": "VL 2, Folie 47"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "mehrere",
+     "frage": "<p>Wann ist der Express-Weg sinnvoll? Wähle alles Richtige.</p>",
+     "optionen": [
+      ["Eine Charge ist fehlerhaft, das Werk braucht Ersatz.", true],
+      ["Ein Kunde bestellt überraschend die doppelte Menge.", true],
+      ["Der monatliche Nachschub an Standardschrauben steht an.", false],
+      ["Das Containerschiff hat drei Wochen Verspätung.", true],
+      ["Die Seefracht ist gerade besonders günstig.", false]
+     ],
+     "quelle": "Nach VL 2, Folie 47"
+    },
+    {
+     "typ": "offen",
+     "punkte": 3,
+     "frage": "<p>Ein Maschinenbauer bezieht Teile aus China nur per Schiff. Wegen der langen Laufzeit hält er hohe Sicherheitsbestände. Machen Sie einen Vorschlag, begründen Sie, warum die Bestände dadurch sinken, und nennen Sie einen Nachteil.</p>",
+     "musterloesung": "<p><b>Vorschlag:</b> Eine parallele Kette aufbauen, Seefracht für Standardbedarf und Luftfracht für Notfälle.</p><p><b>Begründung:</b> Bei Störungen kommt Nachschub in Tagen statt in Wochen. Der Puffer muss nur noch diese kurze Zeit überbrücken.</p><p><b>Nachteil:</b> Der Express-Weg ist deutlich teurer. Er lohnt sich nur als Ausnahme.°</p>",
+     "raster": [
+      ["Zwei parallele Wege mit klarer Aufgabe", 1],
+      ["Kürzere Reaktionszeit als Grund für weniger Bestand", 1],
+      ["Nachteil genannt und begründet", 1]
+     ],
+     "quelle": "Nach VL 2, Folie 47"
+    }
+   ]
+  },
+  {
+   "titel": "Den passenden Verkehrsträger empfehlen",
+   "stufe": "Anwendung",
+   "verstehen": {
+    "text": "<p>Geh immer gleich vor:°</p><ol><li><b>Herauslesen:</b> Entfernung, Menge, Eile, Warenwert, Gleis oder Hafen?</li><li><b>Ausschließen:</b> Kein Hafen, kein Schiff. Zu wenig Menge, keine Bahn.</li><li><b>Abwägen:</b> Zeit gegen Kosten.</li><li><b>Kette bauen:</b> Vor- und Nachlauf fast immer per LKW.</li><li><b>Begründen.</b></li></ol>",
+    "denkfrage": "Flugzeuge bewegen nur etwa 2 % der Waren. Gemessen am Wert ist es aber mehr als ein Drittel. Was sagt dir das?",
+    "antwort": "Geflogen wird fast nur, was <b>wertvoll oder eilig</b> ist. Bei teurer Ware fallen die hohen Frachtkosten kaum ins Gewicht.°",
+    "quelle": "VL 2, Folie 33–43"
+   },
+   "karten": [
+    {
+     "frage": "Wann nimmst du Flugzeug, Schiff, Bahn, LKW oder Pipeline?",
+     "antwort": [
+      "<b>Flugzeug:</b> eilig oder sehr wertvoll",
+      "<b>Seeschiff:</b> weit, viel, zeitunkritisch",
+      "<b>Bahn:</b> große gebündelte Mengen über lange Strecken",
+      "<b>LKW:</b> flexibel, von Haus zu Haus, erste und letzte Meile",
+      "<b>Pipeline:</b> dauerhaft Flüssigkeit oder Gas"
+     ],
+     "warum": "Stell dir zu jedem die typische Ware vor: Mikrochip, Turnschuhe, Stahl, Möbel, Öl.",
+     "quelle": "VL 2, Folie 28, 33–43"
+    },
+    {
+     "frage": "Ab wann lohnt sich die Bahn?",
+     "antwort": [
+      "Wenn genug Ware für <b>30 bis 35 LKW</b> zusammenkommt",
+      "Wenn der Hauptlauf mindestens <b>300 km</b> lang ist",
+      "Gleisanschluss nötig, sonst muss die Lücke überbrückt werden"
+     ],
+     "warum": "Ein ganzer Zug muss erst voll werden, und das Umladen am Anfang und Ende kostet. Das lohnt nur bei viel Ware und langer Strecke.°",
+     "quelle": "VL 2, Folie 36"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welcher Verkehrsträger passt für den Hauptlauf am besten?</p>",
+     "gruppen": [
+      "Straße",
+      "Schiene",
+      "Seeschiff",
+      "Luft",
+      "Rohrleitung"
+     ],
+     "eintraege": [
+      ["40 LKW-Ladungen Stahl täglich, 500 km, Gleisanschluss vorhanden", 1],
+      ["40 kg Elektronikteile aus Übersee, das Band steht", 3],
+      ["Ein Container Schrauben aus Asien, acht Wochen Zeit", 2],
+      ["Drei Paletten für morgen, 80 km entfernt", 0],
+      ["Jeden Tag große Mengen Rohöl zur selben Raffinerie", 4]
+     ],
+     "quelle": "Nach VL 2, Folie 28, 33–43"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Temperaturempfindliche, teure Medikamente sollen per LKW fahren. Welcher Aufbau passt?</p>",
+     "optionen": [
+      ["Kofferfahrzeug", "Der feste Aufbau schützt vor Diebstahl und erlaubt temperierte Transporte."],
+      ["Curtainsider", "Die Plane lädt schnell und ist günstig. Sie schützt aber kaum und lässt sich nicht gut temperieren.°"],
+      ["Kipper", "Kipper sind für Schüttgut gedacht."]
+     ],
+     "quelle": "VL 2, Folie 25, 34"
+    },
+    {
+     "typ": "offen",
+     "punkte": 5,
+     "frage": "<p>Ein Getränkehersteller ohne Gleisanschluss schickt pro Woche 10 LKW-Ladungen an ein Lager in 250 km Entfernung. Die Chefin möchte auf die Bahn umsteigen. Geben Sie eine begründete Empfehlung.</p>",
+     "musterloesung": "<p><b>Empfehlung: beim LKW bleiben.</b></p><ul><li><b>Menge:</b> 10 LKW-Einheiten liegen klar unter der Schwelle von 30 bis 35.</li><li><b>Entfernung:</b> 250 km liegen unter den 300 km, ab denen sich die Bahn lohnt.</li><li><b>Anbindung:</b> Ohne Gleisanschluss kommen Vor- und Nachlauf mit zusätzlichem Umschlag dazu.</li><li><b>LKW:</b> flexibel, dichtes Netz, von Haus zu Haus.</li></ul><p>Das kippt, wenn mehrere Versender ihre Mengen bündeln oder die Strecke deutlich länger wird.°</p>",
+     "raster": [
+      ["Menge mit der Schwelle 30 bis 35 LKW-Einheiten verglichen", 1],
+      ["Entfernung mit 300 km verglichen", 1],
+      ["Fehlender Gleisanschluss und Folge genannt", 1],
+      ["Stärke des LKW genannt", 1],
+      ["Klare Empfehlung, die aus den Gründen folgt", 1]
+     ],
+     "quelle": "Nach VL 2, Folie 33, 36"
+    }
+   ]
+  }
+ ]
+}
