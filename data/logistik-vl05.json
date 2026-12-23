@@ -1,7 +1,7 @@
 {
  "nr": 5,
  "titel": "Planung von Distributionsnetzen",
- "kern": "Lange Tabellen mit Strecken und Mengen kann niemand im Kopf auswerten. VL 5 gibt dir zwei Bilder, um Probleme zu sehen, und drei Verfahren, um eine gute Rundfahrt zu finden. Hier zählt nur das Können: Nimm Papier und Taschenrechner dazu.",
+ "kern": "Lange Tabellen mit Strecken und Mengen kann niemand im Kopf auswerten. VL 5 gibt dir zwei Bilder, um Probleme zu sehen, und drei Verfahren, um eine gute Rundfahrt zu finden. Hier lernst du die Regeln und Formeln dahinter. Große Rechnungen und Touren übst du extra auf Papier.",
  "lernziele": [
   {
    "titel": "Sankey-Diagramm",
@@ -33,25 +33,24 @@
     }
    ],
    "aufgaben": [
+    { "typ": "entfernt" },
+    { "typ": "entfernt" },
     {
-     "typ": "zufall",
-     "name": "sankey",
-     "quelle": "Eigene Aufgabe mit Zufallszahlen, Rechenweg nach VL 5, Folie 8, 9"
+     "typ": "reihenfolge",
+     "frage": "<p>Wie entsteht ein Sankey-Diagramm? Tippe die Schritte der Reihe nach an.</p>",
+     "eintraege": ["Höhe des Knotens wählen", "Zuflüsse addieren", "Maßstab bilden", "Pfeilbreiten bestimmen", "Kontrolle: beide Seiten gleich hoch"],
+     "loesung": "<p>Ohne Gesamtmenge kein Maßstab, ohne Maßstab keine Pfeilbreite. Deshalb geht es nur in dieser Reihenfolge.</p>",
+     "quelle": "Eigene Aufgabe zu VL 5, Folie 8, 9"
     },
     {
-     "typ": "offen",
-     "punkte": 6,
-     "frage": "<p>Zeichne auf Papier das Sankey-Diagramm nach <b>Wert</b>. Der Knoten ist das Zentrallager Kassel, 10 cm hoch.</p><div class=\"zwei\"><div><h4>Zuflüsse in T€</h4><p>Adler 2.400, Brandt 400, Conrad 1.600, Dietz 2.000, Ebert 1.200, Falk 400</p></div><div><h4>Abflüsse in T€</h4><p>Leipzig 1.200, Hamburg 2.800, Kiel 400, Köln 1.600, München 2.000</p></div></div>",
-     "musterloesung": "<p>Beide Seiten ergeben <b>8.000 T€</b>. Maßstab: 1 cm = 800 T€.</p><div class=\"zwei\"><div><h4>Zuflüsse, sortiert</h4><p>Adler 3,0 cm<br>Dietz 2,5 cm<br>Conrad 2,0 cm<br>Ebert 1,5 cm<br>Brandt 0,5 cm<br>Falk 0,5 cm</p></div><div><h4>Abflüsse, sortiert</h4><p>Hamburg 3,5 cm<br>München 2,5 cm<br>Köln 2,0 cm<br>Leipzig 1,5 cm<br>Kiel 0,5 cm</p></div></div><p>Kontrolle: Beide Seiten ergeben zusammen 10 cm. Nach Menge statt nach Wert kann das Bild ganz anders aussehen. Lies deshalb genau, welche Größe verlangt ist.</p>",
-     "raster": [
-      ["Summe 8.000 T€ auf beiden Seiten", 1],
-      ["Maßstab 1 cm = 800 T€", 1],
-      ["Breiten der Zuflüsse richtig", 1],
-      ["Breiten der Abflüsse richtig", 1],
-      ["Der Größe nach sortiert", 1],
-      ["Alle Pfeile mit Name und Wert beschriftet", 1]
+     "typ": "rechnen",
+     "frage": "<p>Kopfrechnen: In den Knoten fließen <b>20.000 Paletten</b>. Er ist <b>10 cm</b> hoch. Werk A liefert <b>6.000 Paletten</b>.</p>",
+     "felder": [
+      {"name": "1 cm entspricht", "einheit": "Paletten", "ergebnis": 2000},
+      {"name": "Pfeil von Werk A", "einheit": "cm", "ergebnis": 3}
      ],
-     "quelle": "Eigene Aufgabe, Vorgehen nach VL 5, Folie 8, 9"
+     "loesung": "<ol><li>Maßstab: 20.000 / 10 = <b>2.000 Paletten</b> pro cm</li><li>Pfeilbreite: 6.000 / 2.000 = <b>3 cm</b></li></ol>",
+     "quelle": "Eigene Aufgabe, Zahlen selbst gewählt. Zu VL 5, Folie 9"
     }
    ]
   },
@@ -85,11 +84,7 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "di",
-     "quelle": "Eigene Aufgabe mit Zufallszahlen, Rechenweg nach VL 5, Folie 14, 15"
-    },
+    { "typ": "entfernt" },
     {
      "typ": "offen",
      "punkte": 4,
@@ -102,6 +97,19 @@
       ["Einschränkung genannt, z. B. Zuflüsse oder Umzugskosten", 1]
      ],
      "quelle": "Eigene Aufgabe, Vorgehen nach VL 5, Folie 14, 15, 19"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>In welches Feld des D-I-Diagramms gehört die Strecke?</p>",
+     "gruppen": ["rechts oben", "links oben", "rechts unten", "links unten"],
+     "eintraege": [
+      ["Viel Ware, weiter Weg", 0],
+      ["Wenig Ware, kurzer Weg", 3],
+      ["Viel Ware, kurzer Weg", 2],
+      ["Wenig Ware, weiter Weg", 1]
+     ],
+     "loesung": "<p>Menge nach rechts, Entfernung nach oben. Mit dem Optimieren fängst du <b>rechts oben</b> an.</p>",
+     "quelle": "Eigene Aufgabe zu VL 5, Folie 14, 15"
     }
    ]
   },
@@ -136,18 +144,30 @@
     }
    ],
    "aufgaben": [
+    { "typ": "entfernt" },
+    { "typ": "entfernt" },
     {
-     "typ": "netz",
-     "netz": "sueden",
-     "verfahren": "nachfolger",
-     "lager": "Stuttgart",
-     "frage": "<p>Ein Fahrradhändler beliefert ab <b>Stuttgart</b> fünf Filialen. Plane die Tour mit <b>Nächster Nachfolger</b>. Du brauchst nur die Tabelle, die Karte hilft beim Vorstellen.</p>",
-     "quelle": "Eigene Aufgabe, Entfernungen sind Luftlinie. Verfahren nach VL 5, Folie 28"
+     "typ": "auswahl",
+     "frage": "<p>Nächster Nachfolger: Du bist gerade bei Kunde <b>A</b>. Von dort sind es zum Lager 4 km, zu B 7 km, zu C 10 km und zu D 12 km. B, C und D fehlen noch. Wohin fährst du?</p>",
+     "optionen": [
+      ["Zu B", "B ist der nächste Kunde, bei dem du noch nicht warst."],
+      ["Zum Lager", "Es liegt zwar am nächsten. Zum Lager geht es aber erst zurück, wenn alle Kunden besucht sind."],
+      ["Zu D", "Den weitesten zuerst zu nehmen ist eine andere Regel. Hier zählt immer der kürzeste nächste Weg."]
+     ],
+     "quelle": "Eigene Aufgabe zu VL 5, Folie 28"
     },
     {
-     "typ": "zufall",
-     "name": "nachfolger",
-     "quelle": "Neues Netz bei jeder Runde, selbst erstellt"
+     "typ": "ordnen",
+     "frage": "<p>Heuristik oder exaktes Verfahren?</p>",
+     "gruppen": ["Heuristik", "exakt"],
+     "eintraege": [
+      ["Findet garantiert die beste Lösung", 1],
+      ["Arbeitet mit einer Faustregel", 0],
+      ["Wird bei vielen Kunden schnell zu aufwendig", 1],
+      ["Liefert schnell eine gute Lösung", 0],
+      ["Nächster Nachfolger, Sweep und Savings", 0]
+     ],
+     "quelle": "Eigene Aufgabe zu VL 5, Folie 25"
     }
    ]
   },
@@ -176,28 +196,25 @@
     }
    ],
    "aufgaben": [
+    { "typ": "entfernt" },
+    { "typ": "entfernt" },
+    { "typ": "entfernt" },
     {
-     "typ": "netz",
-     "netz": "sueden",
-     "verfahren": "sweep",
-     "lager": "Stuttgart",
-     "erster": "Ulm",
-     "frage": "<p>Gleiche Karte, anderes Verfahren: Plane die Tour ab <b>Stuttgart</b> mit dem <b>Sweep-Verfahren</b>, gegen den Uhrzeigersinn. Erstes Ziel ist <b>Ulm</b>.</p>",
-     "quelle": "Eigene Aufgabe, Entfernungen sind Luftlinie. Verfahren nach VL 5, Folie 30–32"
+     "typ": "reihenfolge",
+     "frage": "<p>Stell dir das Lager in der Mitte vor. Je ein Kunde liegt im Norden, Süden, Osten und Westen. Du startest beim Kunden im <b>Osten</b>. In welcher Reihenfolge fährst du beim Sweep-Verfahren?</p>",
+     "eintraege": ["Osten", "Norden", "Westen", "Süden"],
+     "loesung": "<p>Osten → Norden → Westen → Süden, dann zurück zum Lager. Gegen den Uhrzeigersinn heißt: von rechts nach oben, dann nach links und nach unten.</p>",
+     "quelle": "Eigene Aufgabe zu VL 5, Folie 30–32"
     },
     {
-     "typ": "netz",
-     "netz": "sueden",
-     "verfahren": "sweep",
-     "lager": "Stuttgart",
-     "erster": "Mannheim",
-     "frage": "<p>Jetzt ist <b>Mannheim</b> dein erstes Ziel, sonst bleibt alles gleich. Überlege vorher: Wird die Tour genauso lang wie mit Ulm als erstem Ziel (805 km)?</p>",
-     "quelle": "Eigene Aufgabe, Entfernungen sind Luftlinie. Verfahren nach VL 5, Folie 30–32"
-    },
-    {
-     "typ": "zufall",
-     "name": "sweep",
-     "quelle": "Neues Netz bei jeder Runde, selbst erstellt"
+     "typ": "auswahl",
+     "frage": "<p>Zwei Kunden liegen in fast der gleichen Richtung, einer 5 km und einer 60 km entfernt. Was entscheidet beim Sweep, wer zuerst dran ist?</p>",
+     "optionen": [
+      ["Wen die Gerade beim Drehen zuerst trifft", "Nur die Richtung vom Lager aus zählt."],
+      ["Wer näher am Lager liegt", "Die Entfernung spielt für die Reihenfolge keine Rolle. Genau das ist die Schwäche des Verfahrens.°"],
+      ["Wer die größere Ersparnis bringt", "Das wäre das Savings-Verfahren."]
+     ],
+     "quelle": "Eigene Aufgabe zu VL 5, Folie 30–32"
     }
    ]
   },
@@ -275,18 +292,28 @@
      ],
      "quelle": "Nach VL 5, Folie 34–37"
     },
+    { "typ": "entfernt" },
+    { "typ": "entfernt" },
     {
-     "typ": "zufall",
-     "name": "savings",
-     "quelle": "Selbst erstellt, neue Zahlen bei jeder Runde. Verfahren nach VL 5, Folie 33–37"
+     "typ": "reihenfolge",
+     "frage": "<p>Wie läuft das Savings-Verfahren ab? Tippe die Schritte der Reihe nach an.</p>",
+     "eintraege": ["Ersparnis für alle Paare", "Absteigend sortieren", "Mit dem größten Paar starten", "Passende Kunden an den Enden anhängen", "Zurück zum Lager"],
+     "loesung": "<p>Nach jedem Anhängen fängst du in der Liste wieder oben an.</p>",
+     "quelle": "Eigene Aufgabe zu VL 5, Folie 33–37"
     },
     {
-     "typ": "netz",
-     "netz": "sueden",
-     "verfahren": "savings",
-     "lager": "Stuttgart",
-     "frage": "<p>Die Königsdisziplin mit fünf Kunden: Plane die Tour ab <b>Stuttgart</b> mit dem <b>Savings-Verfahren</b>. Berechne zuerst auf Papier alle zehn Ersparnisse und sortiere sie.</p>",
-     "quelle": "Eigene Aufgabe, Entfernungen sind Luftlinie. Verfahren nach VL 5, Folie 33–37"
+     "typ": "ordnen",
+     "frage": "<p>Welches Verfahren ist gemeint?</p>",
+     "gruppen": ["Nächster Nachfolger", "Sweep", "Savings"],
+     "eintraege": [
+      ["Eine Gerade dreht sich um das Lager.", 1],
+      ["Immer zum nächstgelegenen offenen Kunden.", 0],
+      ["Am Anfang hat jeder Kunde seine eigene Fahrt.", 2],
+      ["Die Reihenfolge hängt nur von der Richtung ab.", 1],
+      ["Neue Kunden kommen nur an die Enden der Route.", 2],
+      ["Am Ende bleiben oft weite Wege übrig.", 0]
+     ],
+     "quelle": "Eigene Aufgabe zu VL 5, Folie 28–37"
     }
    ]
   }

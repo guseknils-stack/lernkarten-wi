@@ -33,10 +33,11 @@ Jedes Lernziel hat `verstehen` (Text, Bild aus `bilder.js`, Denkfrage, Antwort),
 | `mehrere` | mehrere richtige Antworten wählen | `optionen`: [Text, true/false] |
 | `auswahl` | eine richtige Antwort wählen | `optionen`: [Text, Begründung], richtige zuerst |
 | `reihenfolge` | Begriffe sortieren | `eintraege` in der richtigen Reihenfolge |
-| `rechnen` | Zahlen eintragen | `felder`: `name`, `einheit`, `ergebnis`, `toleranz` |
+| `rechnen` | Kopfrechnen: Zahlen eintragen | `felder`: `name`, `einheit`, `ergebnis`, `toleranz` |
+| `kopf` | Kopfrechnen mit immer neuen Zahlen | `name` einer Funktion aus `KOPFRECHNUNGEN` in `kopfrechnen.js` |
+| `entfernt` | nichts, hält nur den Platz einer gelöschten Aufgabe frei | keine |
 | `offen` | selbst schreiben, dann Punkte ankreuzen | `punkte`, `musterloesung`, `raster`: [Text, Punkte] |
-| `zufall` | Aufgabe mit immer neuen Zahlen | `name` einer Funktion aus `ZUFALL` in `touren.js` |
-| `kopf` | Kleine Kopfrechnung mit immer neuen Zahlen | `name` einer Funktion aus `KOPFRECHNUNGEN` in `kopfrechnen.js` |
-| `netz` | Tour auf einer festen Karte planen | `netz`, `verfahren`, `lager`, beim Sweep `erster` |
 
-**Wichtig:** Neue Karten und Aufgaben immer hinten anhängen. Der Lernfortschritt hängt an der Position, z. B. `vl2-3-k1` = VL 2, Lernziel 3, Karte 1.
+**Regel für alle Klausurfächer:** Keine Aufgabe, für die man Taschenrechner oder Papier braucht. Formeln erklären und kleine Rechnungen im Kopf sind erwünscht.
+
+**Wichtig:** Neue Karten und Aufgaben immer hinten anhängen. Der Lernfortschritt hängt an der Position, z. B. `vl2-3-k1` = VL 2, Lernziel 3, Karte 1. Wer eine Aufgabe löscht, schreibt an ihre Stelle `{ "typ": "entfernt" }`.

@@ -1,14 +1,15 @@
 // PaukBär – Aufgabentypen für die Vorlesungen: zuordnen, mehrere richtige, eine richtige, Reihenfolge,
-// rechnen, offene Frage mit Punkten und Tourenplanung.
+// Kopfrechnen und offene Frage mit Punkten.
+// Regel von Nils: nichts, wofür man Taschenrechner oder Papier braucht. Das große Rechnen übt er getrennt.
 // aufgabeZeigen() zeichnet eine Aufgabe in ein Feld der Seite, prüft die Antwort und zeigt die Lösung.
 // Die Texte kommen aus den Dateien unter data/ (z. B. data/logistik-vl01.json) und dürfen HTML enthalten (z. B. <b>), deshalb hier kein esc().
-
-import { zahl, entfernung, tourLaenge, entfernungsTabelle } from "./touren.js";
 
 // ---------- Einstellungen ----------
 export const GESCHAFFT_AB = 0.75; // ab diesem Anteil gilt eine Aufgabe als gelöst
 
 // ---------- Hilfsfunktionen ----------
+// Zahl auf Deutsch schreiben, z. B. 1234.5 -> "1.234,5"
+const zahl = (x) => x.toLocaleString("de-DE", { maximumFractionDigits: 2 });
 const mischen = (liste) => {
   const b = [...liste];
   for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
@@ -140,7 +141,7 @@ const TYPEN = {
     });
   },
 
-  // Rechenaufgabe mit einem oder mehreren Zahlenfeldern
+  // Kopfrechnen mit einem oder mehreren Zahlenfeldern. Nur Zahlen nehmen, die ohne Taschenrechner und Papier gehen.
   rechnen(el, a, fertig) {
     el.innerHTML = a.felder.map(zahlFeld).join("");
     pruefKnopf(el, () => {
@@ -155,7 +156,7 @@ const TYPEN = {
   // Offene Frage wie in der Klausur: selbst schreiben, dann mit der Musterlösung vergleichen und Punkte ankreuzen.
   // raster: [Wofür gibt es Punkte, wie viele]. notiz = Speicher für den eigenen Text.
   offen(el, a, fertig, notiz) {
-    el.innerHTML = `<label class="leise" for="eigene-antwort">Deine Antwort. Du kannst auch auf Papier schreiben, wie in der Klausur.</label><textarea class="eingabe" id="eigene-antwort" rows="6"></textarea>`;
+    el.innerHTML = `<label class="leise" for="eigene-antwort">Sag deine Antwort laut oder tipp Stichworte ein.</label><textarea class="eingabe" id="eigene-antwort" rows="6"></textarea>`;
     const feld = el.querySelector("textarea");
     feld.value = notiz.lesen(); // über value statt HTML, weil es Text von Nils ist
     feld.oninput = () => notiz.schreiben(feld.value);
@@ -172,101 +173,7 @@ const TYPEN = {
     }, "Musterlösung zeigen");
   },
 
-  // Tourenplanung: Orte der Reihe nach antippen, Länge ausrechnen, bei Savings vorher die Ersparnisse
-  tour(el, a, fertig) {
-    const namen = Object.keys(a.orte), route = [], paare = a.paare || [];
-    const laengeFeld = { name: "Länge der Tour", einheit: a.einheit, ergebnis: tourLaenge(a.weg, a.tour) };
-    const felder = [...paare, laengeFeld];
-    el.innerHTML = `${a.linien ? "" : entfernungsTabelle(a.weg, namen)}
-      ${paare.length ? `<h3>1. Ersparnisse</h3><div class="paare">${paare.map(zahlFeld).join("")}</div><h3>2. Tour</h3>` : ""}
-      <div class="plan"></div>
-      ${a.linien ? `<details><summary>Entfernungen als Tabelle</summary>${entfernungsTabelle(a.weg, namen)}</details>` : ""}
-      <p class="weg" aria-live="polite"></p>
-      <div class="wahl">${namen.filter((n) => n !== a.lager).map((n) => `<button data-ort="${n}">${n}</button>`).join("")}</div>
-      <button class="knopf zweit klein" data-zurueck>Letzten Ort zurück</button>
-      ${paare.length ? "<h3>3. Länge</h3>" : ""}${zahlFeld(laengeFeld, paare.length)}`;
-
-    const ganzeTour = () => [a.lager, ...route, ...(route.length === namen.length - 1 ? [a.lager] : [])];
-    const zeichnen = (loesung = null) => {
-      el.querySelector(".plan").innerHTML = planSVG(a, ganzeTour(), loesung);
-      el.querySelector(".weg").textContent = route.length ? ganzeTour().join(" – ") : `${a.lager} – … Tippe die Orte der Reihe nach an.`;
-      el.querySelectorAll("button[data-ort]").forEach((b) => b.setAttribute("aria-pressed", route.includes(b.dataset.ort)));
-    };
-    zeichnen();
-    // Ein Klick-Empfänger für Karte und Knöpfe, weil die Karte bei jedem Schritt neu gezeichnet wird
-    let geprueft = false;
-    el.onclick = (e) => {
-      const ort = e.target.closest("[data-ort]")?.dataset.ort;
-      if (geprueft || !ort || ort === a.lager) return;
-      if (route.at(-1) === ort) route.pop(); else if (!route.includes(ort)) route.push(ort);
-      zeichnen();
-    };
-    el.querySelector("[data-zurueck]").onclick = () => { route.pop(); zeichnen(); };
-
-    pruefKnopf(el, () => {
-      if (route.length < namen.length - 1) return "Es fehlen noch Orte in der Tour.";
-      if (zahlenFehlen(el)) return paare.length ? "Es fehlen noch Ersparnisse oder die Länge." : "Trag noch die Länge der Tour ein.";
-      geprueft = true;
-      const zahlOk = felder.map((f, i) => zahlFeldPruefen(el, f, i));
-      const meine = ganzeTour().join("|");
-      const tourOk = meine === a.tour.join("|") || (a.umkehrbar && meine === [...a.tour].reverse().join("|"));
-      zeichnen(tourOk ? null : a.tour);
-      sperren(el);
-      // Gewichtung: Bei Savings zählen Ersparnisse und Tour je 40 %, die Länge 20 %. Sonst Tour 75 %, Länge 25 %.
-      const laengeOk = zahlOk.at(-1);
-      const anteil = paare.length
-        ? (zahlOk.slice(0, -1).filter(Boolean).length / paare.length) * 0.4 + (tourOk ? 0.4 : 0) + (laengeOk ? 0.2 : 0)
-        : (tourOk ? 0.75 : 0) + (laengeOk ? 0.25 : 0);
-      const text = tourOk ? "Die Reihenfolge stimmt." : "Die Reihenfolge stimmt nicht. Die richtige Tour ist in der Karte grün gestrichelt.";
-      fertig(anteil, `<p>${text}</p>${a.loesung}`, a.punkte ? `${zahl(Math.round(anteil * a.punkte * 2) / 2)} von ${zahl(a.punkte)} Punkten` : "");
-    });
-  },
 };
-
-// ---------- Karte für die Tourenplanung ----------
-// Zeichnet Orte, die eigene Tour (Pfeile) und nach dem Prüfen die richtige Tour (grün gestrichelt)
-function planSVG(a, tour, loesung) {
-  const punkte = Object.values(a.orte), rand = 62;
-  const xs = punkte.map((p) => p[0]), ys = punkte.map((p) => p[1]);
-  const x0 = Math.min(...xs) - rand, y0 = Math.min(...ys) - rand;
-  const breite = Math.max(...xs) + rand - x0, hoehe = Math.max(...ys) + rand - 20 - y0;
-  // Mit gezeichneten Strecken steht der Name im Kreis (großer Kreis), sonst darüber (kleiner Kreis)
-  const radius = a.linien ? 24 : 11;
-  // Punkt kurz vor dem Ziel, damit der Pfeil nicht im Kreis verschwindet
-  const kurzVor = ([x, y], [u, v], abstand) => {
-    const l = Math.hypot(u - x, v - y);
-    return [u - ((u - x) / l) * abstand, v - ((v - y) / l) * abstand];
-  };
-  const pfeile = (t, klasse) => t.slice(1).map((ort, i) => {
-    const von = a.orte[t[i]], nach = a.orte[ort];
-    const [x1, y1] = kurzVor(nach, von, radius + 2), [x2, y2] = kurzVor(von, nach, radius + 7);
-    return `<line class="${klasse}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" marker-end="url(#spitze-${klasse})"/>`;
-  }).join("");
-  const spitze = (klasse) => `<marker id="spitze-${klasse}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path class="${klasse}-spitze" d="M0 0L10 5L0 10z"/></marker>`;
-
-  // Strecken mit Länge (nur wenn a.linien gesetzt ist)
-  const linien = Object.entries(a.linien || {}).map(([name, stelle]) => {
-    const [von, nach] = name.split("-"), [x, y] = a.orte[von], [u, v] = a.orte[nach];
-    const tx = x + (u - x) * stelle, ty = y + (v - y) * stelle;
-    return { strich: `<line class="strecke" x1="${x}" y1="${y}" x2="${u}" y2="${v}"/>`,
-      laenge: `<circle class="grund" cx="${tx}" cy="${ty}" r="17"/><text x="${tx}" y="${ty + 8}">${zahl(entfernung(a.weg, von, nach))}</text>` };
-  });
-  // Startlinie beim Sweep: vom Lager durch den ersten Kunden bis zum Rand
-  let strahl = "";
-  if (a.strahlZu) {
-    const [x, y] = a.orte[a.lager], [u, v] = a.orte[a.strahlZu], l = Math.hypot(u - x, v - y);
-    strahl = `<line class="strahl" x1="${x}" y1="${y}" x2="${x + ((u - x) / l) * 900}" y2="${y + ((v - y) / l) * 900}"/>`;
-  }
-  const orte = Object.entries(a.orte).map(([name, [x, y]]) => {
-    const art = name === a.lager ? "lager" : tour.includes(name) ? "besucht" : "";
-    // Der unsichtbare große Kreis macht den Ort auf dem Handy leichter antippbar
-    return `<g class="ort ${art} ${a.linien ? "gross" : ""}" data-ort="${name}"><circle class="tippfeld" cx="${x}" cy="${y}" r="40"/>
-      <circle cx="${x}" cy="${y}" r="${radius}"/><text x="${x}" y="${a.linien ? y + 8 : y - 20}">${name}</text></g>`;
-  }).join("");
-  return `<svg class="tourplan" viewBox="${x0} ${y0} ${breite} ${hoehe}" role="img" aria-label="Karte der Orte">
-    <defs>${spitze("meine")}${spitze("soll")}</defs>
-    ${strahl}${linien.map((l) => l.strich).join("")}${pfeile(tour, "meine")}${loesung ? pfeile(loesung, "soll") : ""}${linien.map((l) => l.laenge).join("")}${orte}</svg>`;
-}
 
 // ---------- Aufgabe anzeigen ----------
 // Zeichnet Frage, Eingabe und nach dem Prüfen das Ergebnis. beiErgebnis(anteil) wird genau einmal aufgerufen.

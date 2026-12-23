@@ -4,9 +4,15 @@ Neueste Änderungen stehen oben.
 
 ## 2026-12-23 – BPM / MSIM: kleine Kopfrechnungen
 - Neue Datei `kopfrechnen.js`: 20 kleine Kopfrechnungen mit immer neuen, runden Zahlen, z. B. Break-even, FIFO, Leverage. Neuer Aufgabentyp `kopf`, in `data/bpm-msim-bN.json` jeweils hinten angehängt. Der Lernfortschritt bleibt.
-- `vorlesungen.js`: `fertigeAufgabe` würfelt die Kopfrechnungen. `sw.js`: neue Datei offline, Cache-Version auf v20.
-- `CLAUDE.md`: Regel für alle Klausurfächer ergänzt.
+- `vorlesungen.js`: `fertigeAufgabe` holt die Kopfrechnungen. `sw.js`: neue Datei offline, Cache-Version auf v21.
 - Warum: Nils möchte in PaukBär kleine Rechnungen behalten, aber nichts, wofür man Taschenrechner oder Blatt braucht.
+
+## 2026-12-23 – Logistik: keine Aufgaben mehr für Taschenrechner und Papier
+- `data/logistik-vl01.json` bis `vl05.json`: 14 Aufgaben sind raus, weil man dafür Taschenrechner oder Papier braucht: Kostenanteil, Transportleistung, Preis je Incoterm, Verbindungen, Sankey, D-I-Diagramm mit Zahlen und alle Touren. Dafür gibt es 14 kurze neue: Kopfrechnen, Schritte sortieren, Verfahren erkennen. Eine offene Frage in VL 4 braucht keine Skizze mehr.
+- An der Stelle einer gelöschten Aufgabe steht `{ "typ": "entfernt" }`. Dadurch behalten alle anderen Aufgaben ihre Nummer und der Lernfortschritt passt weiter (`vorlesungen.js`).
+- `touren.js` ist gelöscht, dazu die Aufgabentypen `tour`, `netz` und `zufall` in `aufgaben.js` und ihr Stil in `style.css`. Wer sie wieder braucht, findet sie in Git im Commit `080ea96`.
+- `sw.js`: Cache-Version auf v20. `README.md` und `CLAUDE.md`: Die Regel steht jetzt für alle Klausurfächer drin.
+- Warum: Nils will in PaukBär auswendig lernen. Große Rechnungen übt er getrennt, kleine im Kopf bleiben drin.
 
 ## 2026-12-23 – BPM / MSIM: der Auswendig-Teil für die Klausur am 21.01.2027
 - Neues Fach „BPM / MSIM“ mit 9 Blöcken, 40 Lernzielen, 138 Lernkarten und 55 kurzen Merkaufgaben (`data/bpm-msim.json`, `data/bpm-msim-b1.json` bis `b9.json`). Es enthält nur Begriffe, Formeln und Schemata, die man auswendig können muss. Die Reihenfolge ist chronologisch wie in den Unterlagen, so wollte Nils es: BPM Kapitel 1 bis 6, dann MSIM Teil A, B und C.

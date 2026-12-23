@@ -10,7 +10,7 @@ import { vorlesungenEinrichten, vorlesungSeite, lernzieleGeschafft } from "./vor
 
 // ---------- Einstellungen ----------
 const TAGESZIEL_MINUTEN = 15; // so viele Minuten Lernzeit pro Tag ergeben einen Trainingstag, egal in welchem Fach
-const PAUSE_NACH_MINUTEN = 5; // ohne Tippen oder Scrollen stoppt die Lernzeit nach so vielen Minuten (großzügig, wegen Rechnen auf Papier)
+const PAUSE_NACH_MINUTEN = 5; // ohne Tippen oder Scrollen stoppt die Lernzeit nach so vielen Minuten (großzügig, wegen Nachdenken und laut Erklären)
 const TAGESZIEL_ALT = 10;    // alte Regel bis zur Umstellung: so viele richtige Karten ergaben einen Trainingstag
 const FORTSCHRITT_MAX = 22;  // so viele Lerntage, bis der Bär voll entwickelt ist
 const FORTSCHRITT_MIN = -10; // tiefster Stand: Bär ist richtig krank

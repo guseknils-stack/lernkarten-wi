@@ -12,7 +12,6 @@
 // Zeichen ° in den Texten = eigene Folgerung, steht nicht in den Folien.
 
 import { bildSVG } from "./bilder.js";
-import { aufgabeBauen } from "./touren.js";
 import { KOPFRECHNUNGEN } from "./kopfrechnen.js";
 import { aufgabeZeigen, GESCHAFFT_AB } from "./aufgaben.js";
 
@@ -31,6 +30,7 @@ export function vorlesungenEinrichten(werkzeuge) { W = werkzeuge; }
 // Kennungen entstehen aus Kürzel und Position in der Datei, z. B. vl2-3-k1 = VL 2, Lernziel 3, Karte 1 (a = Aufgabe)
 // oder bm1-2-a1 = BPM / MSIM, Block 1, Lernziel 2, Aufgabe 1.
 // Daran hängt der Lernfortschritt. Deshalb neue Karten und Aufgaben immer HINTEN anhängen, nie dazwischen.
+// Fällt eine Aufgabe weg, bleibt an ihrer Stelle { "typ": "entfernt" } stehen. So behalten die anderen ihre Nummer.
 //
 // laden() liefert ein Klausurfach f mit: id, kuerzel, titel, pruefung, testdatum (aus faecher.json),
 // einheit, name, mehrzahl, hinweis, buchstaben (aus der Datei des Fachs) und liste = alle Kapitel mit Inhalt.
@@ -46,6 +46,7 @@ async function laden(fachId) {
     Object.assign(lz, { id: `${f.kuerzel}${v.nr}-${i + 1}`, nr, vl: v, fach: fachId });
     lz.karten.forEach((k, j) => Object.assign(k, { id: `${lz.id}-k${j + 1}`, lz, fach: fachId }));
     lz.aufgaben.forEach((a, j) => Object.assign(a, { id: `${lz.id}-a${j + 1}`, lz, fach: fachId }));
+    lz.aufgaben = lz.aufgaben.filter((a) => a.typ !== "entfernt"); // erst nach dem Nummerieren
   }));
   GELADEN[fachId] = f;
   return f;
@@ -197,7 +198,7 @@ const alsKarte = (x) => ({ art: "karte", x });
 const alsAufgabe = (x) => ({ art: "aufgabe", x });
 
 // Macht aus einem Eintrag der Datendatei eine fertige Aufgabe. Kopfrechnungen würfeln dabei neue Zahlen.
-const fertigeAufgabe = (a) => (a.typ === "kopf" ? { ...KOPFRECHNUNGEN[a.name](), quelle: a.quelle } : aufgabeBauen(a));
+const fertigeAufgabe = (a) => (a.typ === "kopf" ? { ...KOPFRECHNUNGEN[a.name](), quelle: a.quelle } : a);
 
 function runde({ titel, zurueck, schritte, start = 0, ende }) {
   let pos = start;
@@ -246,7 +247,7 @@ function runde({ titel, zurueck, schritte, start = 0, ende }) {
     };
   };
 
-  // Schritt 3: Aufgabe. Zufallsaufgaben bekommen bei jedem Aufruf neue Zahlen.
+  // Schritt 3: Aufgabe
   const aufgabe = (a) => {
     zeichnen(`<div id="aufgabe"></div><div id="danach"><button class="knopf zweit" id="weiter">Überspringen</button></div>`);
     const notiz = {
@@ -256,7 +257,7 @@ function runde({ titel, zurueck, schritte, start = 0, ende }) {
     aufgabeZeigen(document.getElementById("aufgabe"), fertigeAufgabe(a), notiz, (wieGut) => {
       merken(a, wieGut >= GESCHAFFT_AB);
       document.getElementById("danach").innerHTML = `<button class="knopf" id="weiter">Weiter</button><div class="abstand"></div>
-        <button class="knopf zweit" id="nochmal">${["zufall", "kopf"].includes(a.typ) ? "Nochmal mit neuen Zahlen" : "Nochmal versuchen"}</button>`;
+        <button class="knopf zweit" id="nochmal">${a.typ === "kopf" ? "Nochmal mit neuen Zahlen" : "Nochmal versuchen"}</button>`;
       document.getElementById("weiter").onclick = weiter;
       document.getElementById("nochmal").onclick = () => aufgabe(a);
     });
