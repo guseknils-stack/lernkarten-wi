@@ -1,428 +1,349 @@
 {
  "nr": 5,
- "titel": "Planspiel TOPSIM",
- "zeitraum": "07.01. bis 10.01.",
- "kern": "Alles, was du über das Planspiel wissen musst, auch ohne den Bildschirm vor dir. In der alten Teilprüfung kamen sieben von acht Aufgaben aus diesem Bereich.",
+ "titel": "Investition und Finanzierung",
+ "herkunft": "BPM Kapitel 5",
+ "kern": "Zuerst ein paar Begriffe, dann der Kapitalwert. Die Kapitalwertformel steht in der Formelsammlung der Übungsklausur. Wissen musst du, wie man die Zahlungsreihe aufstellt und das Ergebnis deutet.",
  "lernziele": [
   {
-   "titel": "Die fünf Kapazitätshebel",
-   "liste": "B.4",
-   "klausur": "MSIM-Teilprüfung 2023, Aufgabe 4 und 7",
+   "titel": "Investition, Finanzierung, Eigen- und Fremdkapital",
+   "liste": "5.1 und 5.2",
    "verstehen": {
-    "text": "<p>Du willst mehr Geräte bauen, als die Anlagen schaffen. An fünf Stellen kannst du drehen: Anlagen <b>kaufen</b>, Anlagen <b>verkaufen</b> (weniger), besser <b>warten</b>, <b>rationalisieren</b> oder <b>länger laufen</b> lassen.</p><p>Gerechnet wird als Kette: Jeder Schritt wird mit dem vorigen malgenommen.</p>",
-    "denkfrage": "Warum sind Überstunden im Planspiel teuer, selbst wenn du nur ein einziges Gerät mehr brauchst?",
-    "antwort": "Weil sofort eine ganze Schicht mit Aufsicht anfällt. Das kostet 2,5 Mio. €, egal ob für ein Gerät oder tausend. Das sind sprungfixe Kosten.",
-    "quelle": "TOPSIM-Handbuch, S. 18–22"
+    "text": "<p>Zwei Seiten derselben Sache: <b>Finanzierung</b> heißt, Geld ins Unternehmen holen. <b>Investition</b> heißt, es dort einzusetzen. In der Bilanz steht rechts (Passiva), woher das Kapital kommt, und links (Aktiva), worin es steckt.</p><p><b>Eigenkapital</b> kommt von Eigentümern. Sie tragen das Risiko, dürfen dafür mitreden und bekommen den Gewinn. <b>Fremdkapital</b> ist geliehen. Die Bank bekommt feste Zinsen und will das Geld zurück, egal wie es läuft.</p>",
+    "denkfrage": "Warum verlangen Eigentümer meist mehr Rendite als eine Bank?",
+    "antwort": "Weil sie mehr riskieren. Geht die Firma pleite, werden zuerst die Gläubiger bezahlt. Eigentümer bekommen nur, was übrig bleibt.",
+    "quelle": "BPM Kap. 5, Folie 285–294, 308"
    },
    "karten": [
     {
-     "frage": "Mit welchen fünf Maßnahmen änderst du in TOPSIM die Fertigungskapazität?",
+     "frage": "Investition oder Finanzierung: Was steht wo in der Bilanz?",
      "antwort": [
-      "<b>Investition</b> in neue Anlagen",
-      "<b>Desinvestition</b> alter Anlagen",
-      "<b>Instandhaltung</b>",
-      "<b>Rationalisierung</b>",
-      "<b>Überstunden</b>"
+      "<b>Finanzierung</b> = Kapitalherkunft = <b>Passiva</b> (rechts)",
+      "<b>Investition</b> = Kapitalverwendung = <b>Aktiva</b> (links)"
      ],
-     "warum": "Zwei ändern die Zahl der Anlagen, zwei machen sie besser, eine lässt sie länger laufen.",
-     "quelle": "TOPSIM-Handbuch, S. 19; MSIM-Teilprüfung 2023, Aufgabe 7",
-     "merke": "<b>I</b>gel <b>d</b>ürfen <b>i</b>m <b>R</b>egen <b>ü</b>bernachten."
+     "warum": "Jeder Euro muss irgendwo herkommen und irgendwo stecken. Deshalb sind beide Seiten gleich groß.",
+     "quelle": "BPM Kap. 5, Folie 286",
+     "merke": "<b>A</b>ktiva: was für dich <b>a</b>rbeitet. <b>P</b>assiva: wem du es <b>p</b>flichtig bist."
     },
     {
-     "frage": "Wie lautet die Kapazitätskette?",
+     "frage": "Worin unterscheiden sich Eigen- und Fremdkapital?",
      "antwort": [
-      "<p class=\"formel\">Normale Kapazität · Verfügbarkeit · Rationalisierungsindex · Überstundenfaktor</p>"
+      "<b>Haftung:</b> EK haftet, FK nicht",
+      "<b>Ertrag:</b> EK bekommt Gewinnanteil, FK feste Zinsen",
+      "<b>Mitreden:</b> EK ja, FK grundsätzlich nein",
+      "<b>Dauer:</b> EK unbegrenzt, FK mit Rückzahlung",
+      "<b>Bei Pleite:</b> FK wird zuerst bedient"
      ],
-     "warum": "Alles sind Faktoren um die 1. 0,95 heißt fünf Prozent weniger, 1,05 fünf Prozent mehr.",
-     "quelle": "TOPSIM-Handbuch, S. 20–21",
-     "merke": "Reihenfolge wie im Leben: <b>da</b> sein, <b>laufen</b>, <b>besser</b> laufen, <b>länger</b> laufen."
+     "warum": "Alles folgt aus einer Idee: Eigentümer oder nur Gläubiger?",
+     "quelle": "BPM Kap. 5, Folie 291",
+     "merke": "<b>HEMD</b>: <b>H</b>aftung, <b>E</b>rtrag, <b>M</b>itreden, <b>D</b>auer."
     },
     {
-     "frage": "Was weißt du über Überstunden im Planspiel?",
+     "frage": "Welche Investitionsarten gibt es nach Gegenstand und nach Anlass?",
      "antwort": [
-      "höchstens <b>+10 %</b>",
-      "starten <b>automatisch</b>, wenn die Kapazität nicht reicht",
-      "kosten <b>2,5 Mio. €</b> je Periode, sprungfix"
+      "<b>Gegenstand:</b> Sachinvestition, Finanzinvestition, immaterielle Investition",
+      "<b>Anlass:</b> Erstinvestition, Ersatzinvestition, Erweiterungsinvestition"
      ],
-     "warum": "Eine zusätzliche Schicht gibt es nur ganz oder gar nicht.",
-     "quelle": "TOPSIM-Handbuch, S. 21, 26"
+     "warum": "Gegenstand fragt: Was kaufe ich? Anlass fragt: Warum kaufe ich?",
+     "quelle": "BPM Kap. 5, Folie 287–288"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Eigenkapital oder Fremdkapital?</p>",
+     "gruppen": [
+      "Eigenkapital",
+      "Fremdkapital"
+     ],
+     "eintraege": [
+      [
+       "Neue Gesellschafterin zahlt 50.000 € ein",
+       0
+      ],
+      [
+       "Bankdarlehen über fünf Jahre",
+       1
+      ],
+      [
+       "Gewinn bleibt in der Firma",
+       0
+      ],
+      [
+       "Lieferant gibt 30 Tage Zeit zum Zahlen",
+       1
+      ],
+      [
+       "Firmenanleihe wird verkauft",
+       1
+      ]
+     ],
+     "loesung": "<p>Frag dich: Muss es zurückgezahlt werden? Dann ist es Fremdkapital.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 291–306"
+    }
+   ]
+  },
+  {
+   "titel": "Finanzierungsformen und goldene Regeln",
+   "liste": "5.3 und A.8",
+   "verstehen": {
+    "text": "<p>Zwei Fragen sortieren jede Finanzierung:</p><ul><li><b>Woher?</b> Von außen (jemand gibt Geld) oder von innen (aus dem eigenen Geschäft).</li><li><b>Was wird es?</b> Eigenkapital oder Fremdkapital.</li></ul><div class=\"breit\"><table><thead><tr><th></th><th>außen</th><th>innen</th></tr></thead><tbody><tr><th>eigen</th><td>Beteiligung</td><td>Selbstfinanzierung: Gewinn behalten</td></tr><tr><th>fremd</th><td>Kredit, Anleihe</td><td>Rückstellungen</td></tr></tbody></table></div><p>Abschreibungen und der Verkauf von Vermögen sind ebenfalls Innenfinanzierung. Dort wird vorhandenes Vermögen nur umgeschichtet.</p>",
+    "denkfrage": "Warum ist der Verkauf eines alten LKW Innenfinanzierung, obwohl der Käufer von außen kommt?",
+    "antwort": "Weil kein neues Kapital in die Firma kommt. Aus einem LKW wird Geld, die Bilanzsumme ändert sich nicht. Außenfinanzierung wäre es nur, wenn jemand Kapital <b>gibt</b>.",
+    "quelle": "BPM Kap. 5, Folie 295–306; MSIM Modul 3, Folie 4–11"
+   },
+   "karten": [
+    {
+     "frage": "Nenne je ein Beispiel für die vier Felder innen/außen und eigen/fremd.",
+     "antwort": [
+      "außen + eigen: <b>Beteiligung</b>, neue Aktien",
+      "außen + fremd: <b>Kredit</b>, Anleihe, Lieferantenkredit",
+      "innen + eigen: <b>Selbstfinanzierung</b> (Gewinn behalten)",
+      "innen + fremd: <b>Rückstellungen</b>, z. B. für Pensionen"
+     ],
+     "warum": "Innen heißt: Es stammt aus dem Geschäft selbst.",
+     "quelle": "BPM Kap. 5, Folie 295–306; Modul 3, Folie 4–9",
+     "merke": "Zeichne immer das <b>Vier-Felder-Kreuz</b>, dann vergisst du nichts."
     },
     {
-     "frage": "Formel: Instandhaltung je Stück",
+     "frage": "Was sagt die goldene Finanzierungsregel?",
      "antwort": [
-      "<p class=\"formel\">Instandhaltungsaufwand / (Normalkapazität · Verfügbarkeit)</p>"
+      "Kapital soll mindestens so <b>lange zur Verfügung stehen</b>, wie das Vermögen gebunden ist (Fristenkongruenz)"
      ],
-     "warum": "Danach vergleichst du: Bringen die zusätzlichen Geräte mehr Gewinn, als die zusätzliche Wartung kostet?",
-     "quelle": "TOPSIM-Handbuch, S. 20; MSIM-Teilprüfung 2023, Aufgabe 4"
+     "warum": "Zahlst du eine Halle mit einem Kredit für drei Monate, musst du zurückzahlen, bevor die Halle etwas verdient hat.",
+     "quelle": "MSIM Modul 3, Folie 11",
+     "merke": "<b>Lang für lang, kurz für kurz.</b>"
     },
     {
-     "frage": "Was passiert, wenn du eine Anlage vom Typ A verschrottest?",
+     "frage": "Was sagt die goldene Bilanzregel?",
      "antwort": [
-      "Du bekommst nur <b>20 % des Restbuchwerts</b> als Geld",
-      "Der Rest ist <b>Verlust</b> (zusätzliche Abschreibung)",
-      "Sie fehlt schon in <b>dieser</b> Periode"
+      "Das <b>Anlagevermögen</b> soll durch Eigenkapital gedeckt sein, weiter gefasst durch <b>Eigenkapital plus langfristiges Fremdkapital</b>°"
      ],
-     "warum": "Verkaufen ist also meistens teuer, wenn die Anlage noch nicht abgeschrieben ist.",
-     "quelle": "TOPSIM-Handbuch, S. 19–20"
+     "warum": "Sie ist die Fristenregel, angewendet auf die Bilanz: Anlagen bleiben lange, also braucht es langes Kapital.",
+     "quelle": "MSIM Modul 3, Folie 11"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Innen- oder Außenfinanzierung?</p>",
+     "gruppen": [
+      "innen",
+      "außen"
+     ],
+     "eintraege": [
+      [
+       "Gewinn wird nicht ausgeschüttet",
+       0
+      ],
+      [
+       "Neue Aktien werden ausgegeben",
+       1
+      ],
+      [
+       "Eine alte Presse wird verkauft",
+       0
+      ],
+      [
+       "Kontokorrentkredit bei der Bank",
+       1
+      ],
+      [
+       "Der Umsatz bringt die Abschreibungen wieder ein",
+       0
+      ],
+      [
+       "Kundin zahlt eine Anzahlung",
+       1
+      ]
+     ],
+     "loesung": "<p>Eine Anzahlung ist ein Kredit der Kundin, also außen und fremd.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 295–306"
+    }
+   ]
+  },
+  {
+   "titel": "Vier statische Verfahren",
+   "liste": "5.4 und C.8",
+   "verstehen": {
+    "text": "<p>Statisch heißt: Du schaust auf <b>ein typisches Jahr</b> und ignorierst, wann das Geld fließt. Es gibt vier Verfahren. Jedes nächste braucht man, wenn beim vorigen etwas nicht mehr vergleichbar ist:</p><ol><li><b>Kosten</b> vergleichen, wenn die Erlöse gleich sind.</li><li><b>Gewinn</b> vergleichen, wenn die Erlöse verschieden sind.</li><li><b>Rentabilität</b> vergleichen, wenn auch der Kapitaleinsatz verschieden ist.</li><li><b>Amortisation:</b> Wann ist das Geld wieder da?</li></ol>",
+    "denkfrage": "Maschine A bringt 5.000 € Gewinn, B 6.000 €. Warum kann A trotzdem besser sein?",
+    "antwort": "Wenn A viel weniger Kapital braucht. 5.000 € aus 25.000 € sind 20 %, 6.000 € aus 60.000 € nur 10 %. Dafür gibt es die Rentabilität.",
+    "quelle": "BPM Kap. 5, Folie 310–327; MSIM Investitionsrechnung, Folie 7–23"
+   },
+   "karten": [
+    {
+     "frage": "Wie heißen die vier statischen Verfahren und wann nimmst du welches?",
+     "antwort": [
+      "<b>Kostenvergleich:</b> Erlöse sind gleich",
+      "<b>Gewinnvergleich:</b> Erlöse sind verschieden",
+      "<b>Rentabilität:</b> Kapitaleinsatz ist verschieden",
+      "<b>Amortisation:</b> Risiko, wann kommt das Geld zurück?"
+     ],
+     "warum": "Jedes Verfahren nimmt etwas mehr dazu: Kosten, dann Erlöse, dann Kapital, dann Zeit.",
+     "quelle": "BPM Kap. 5, Folie 313–326",
+     "merke": "<b>K</b>eine <b>G</b>ans <b>r</b>ennt <b>a</b>llein: <b>K</b>osten, <b>G</b>ewinn, <b>R</b>entabilität, <b>A</b>mortisation."
+    },
+    {
+     "frage": "Formel: Rentabilität einer Investition",
+     "antwort": [
+      "<p class=\"formel\">(Gewinn + Zinsen) / Ø gebundenes Kapital · 100</p>",
+      "Ø gebundenes Kapital = (Anschaffung + Restwert) / 2"
+     ],
+     "warum": "Die Zinsen kommen wieder dazu, weil du wissen willst, was das ganze Kapital verdient, auch das geliehene. Im Schnitt steckt nur etwa die Hälfte drin, weil die Maschine nach und nach zurückverdient wird.",
+     "quelle": "BPM Kap. 5, Folie 320–322"
+    },
+    {
+     "frage": "Formel: Amortisationszeit",
+     "antwort": [
+      "<p class=\"formel\">Kapitaleinsatz / jährlicher Rückfluss</p>",
+      "Rückfluss ≈ <b>Gewinn + Abschreibungen</b>",
+      "Bei schwankenden Rückflüssen: Jahr für Jahr aufaddieren"
+     ],
+     "warum": "Abschreibungen sind Aufwand, aber kein Geld, das wegfließt. Also zählen sie wieder dazu.",
+     "quelle": "BPM Kap. 5, Folie 323–326; Investitionsrechnung, Folie 17–22"
+    },
+    {
+     "frage": "Was ist an statischen Verfahren gut und was schlecht?",
+     "antwort": [
+      "Gut: <b>einfach und schnell</b>, wenige Daten",
+      "Schlecht: Es ist egal, <b>wann</b> Geld fließt",
+      "Schlecht: Ein Durchschnittsjahr verdeckt Schwankungen"
+     ],
+     "warum": "Für kleine, kurze Entscheidungen reicht das. Für große nimmt man den Kapitalwert.",
+     "quelle": "BPM Kap. 5, Folie 327; Investitionsrechnung, Folie 23"
     }
    ],
    "aufgaben": [
     {
      "typ": "zufall",
-     "name": "instandhaltung",
-     "quelle": "Eigene Zahlen, Weg wie MSIM-Teilprüfung 2023, Aufgabe 4"
+     "name": "statisch",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 313–326"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Zwei Maschinen bringen <b>gleiche Erlöse</b>, kosten aber unterschiedlich viel im Betrieb. Welches Verfahren reicht?</p>",
+     "optionen": [
+      [
+       "Kostenvergleich",
+       "Genau. Sind die Erlöse gleich, entscheidet nur, was billiger ist."
+      ],
+      [
+       "Gewinnvergleich",
+       "Geht auch, ist aber unnötig. Die Erlöse sind ja gleich."
+      ],
+      [
+       "Rentabilitätsvergleich",
+       "Nötig erst, wenn der Kapitaleinsatz verschieden ist und du das berücksichtigen willst."
+      ]
+     ],
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 313–320"
+    }
+   ]
+  },
+  {
+   "titel": "Zeitwert des Geldes und Kapitalwert",
+   "liste": "5.5 und 5.6",
+   "klausur": "BPM-Übungsklausur, Aufgabe 4",
+   "verstehen": {
+    "text": "<p>100 € heute sind mehr wert als 100 € in einem Jahr, denn du könntest sie heute anlegen. Deshalb rechnet man spätere Zahlungen auf heute zurück. Das heißt <b>Abzinsen</b>.</p><p>Der <b>Kapitalwert</b> ist die Summe aller abgezinsten Zahlungen, inklusive der Anschaffung am Anfang. Er sagt: So viel reicher bist du in heutigem Geld, verglichen mit dem Anlegen zum Kalkulationszins.</p>",
+    "bild": "bm_zins",
+    "bildtext": "Jede Zahlung wird auf heute zurückgerechnet",
+    "denkfrage": "Der Kapitalwert ist genau 0. Machst du Verlust?",
+    "antwort": "Nein. Du bekommst dein Geld zurück und genau den Zins, den du verlangt hast. Es ist nur nicht besser als die andere Anlage.",
+    "quelle": "BPM Kap. 5, Folie 329–344"
+   },
+   "karten": [
+    {
+     "frage": "Formel: Auf- und Abzinsen",
+     "antwort": [
+      "<p class=\"formel\">Aufzinsen: K<sub>n</sub> = K<sub>0</sub> · (1 + i)<sup>n</sup></p>",
+      "<p class=\"formel\">Abzinsen: K<sub>0</sub> = K<sub>n</sub> / (1 + i)<sup>n</sup></p>"
+     ],
+     "warum": "In die Zukunft wächst Geld, also malnehmen. Zurück nach heute schrumpft es, also teilen.",
+     "quelle": "BPM Kap. 5, Folie 330",
+     "merke": "<b>Auf</b> geht es rauf, <b>ab</b> geht es runter."
+    },
+    {
+     "frage": "Wie rechnest du einen Kapitalwert Schritt für Schritt?",
+     "antwort": [
+      "1. Zahlungsreihe aufstellen: pro Jahr <b>Einzahlung − Auszahlung</b>",
+      "2. t = 0 ist die Anschaffung, <b>negativ</b> und ohne Abzinsen",
+      "3. Im letzten Jahr den <b>Restwert</b> dazuzählen",
+      "4. Jede Zahl durch (1 + i)<sup>t</sup> teilen",
+      "5. Alles addieren"
+     ],
+     "warum": "Die Formel bekommst du in der Übungsklausur gestellt. Punkte verlierst du beim Aufstellen der Zahlungsreihe.",
+     "quelle": "BPM Kap. 5, Folie 334–339"
+    },
+    {
+     "frage": "Wie deutest du den Kapitalwert?",
+     "antwort": [
+      "<b>größer 0:</b> durchführen",
+      "<b>gleich 0:</b> egal, nur der Kalkulationszins wird verdient",
+      "<b>kleiner 0:</b> ablehnen",
+      "Bei mehreren: den <b>höchsten</b> positiven nehmen"
+     ],
+     "warum": "Schreib in der Klausur immer den Antwortsatz mit Entscheidung dazu.",
+     "quelle": "BPM Kap. 5, Folie 340–341"
+    },
+    {
+     "frage": "Was gehört <b>nicht</b> in die Zahlungsreihe?",
+     "antwort": [
+      "<b>Abschreibungen</b>, denn es fließt kein Geld",
+      "<b>Zinsen</b> für den Kredit, denn sie stecken schon im Kalkulationszins"
+     ],
+     "warum": "Sonst würdest du die Anschaffung oder die Zinsen doppelt zählen.",
+     "quelle": "BPM Kap. 5, Folie 334, 343",
+     "merke": "Frag immer: <b>Bewegt sich das Bankkonto?</b> Und bei Zinsen: Steckt es schon im i?"
+    },
+    {
+     "frage": "Was spricht für und gegen die Kapitalwertmethode?",
+     "antwort": [
+      "Für: beachtet <b>alle Zahlungen</b> und ihren <b>Zeitpunkt</b>",
+      "Gegen: Zahlungen sind <b>geschätzt</b>",
+      "Gegen: Der <b>Zinssatz</b> ist gewählt und entscheidet mit"
+     ],
+     "warum": "Ein höherer Zins drückt vor allem späte Zahlungen. So kann dieselbe Investition kippen.",
+     "quelle": "BPM Kap. 5, Folie 344"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "kapitalwert",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 335–341"
     },
     {
      "typ": "mehrere",
-     "frage": "<p>Was verändert die Kapazität der <b>Fertigungsanlagen</b>?</p>",
+     "frage": "<p>Was nimmst du in die Zahlungsreihe auf?</p>",
      "optionen": [
       [
-       "Mehr Werbung",
+       "Abschreibungen",
        false
       ],
       [
-       "Instandhaltung",
+       "Kaufpreis der Maschine",
        true
       ],
       [
-       "Mehr F&E-Mitarbeiter",
+       "Zinsen für den Bankkredit",
        false
       ],
       [
-       "Desinvestition",
+       "Erlöse aus den Produkten",
        true
       ],
       [
-       "Rationalisierung",
+       "Löhne für die Bedienung",
+       true
+      ],
+      [
+       "Verkaufserlös am Ende",
        true
       ]
      ],
-     "loesung": "<p>Die fünf Hebel: Investition, Desinvestition, Instandhaltung, Rationalisierung, Überstunden.</p>",
-     "quelle": "TOPSIM-Handbuch, S. 19"
-    },
-    {
-     "typ": "zufall",
-     "name": "kapazitaet",
-     "quelle": "Eigene Zahlen, Weg wie TOPSIM-Handbuch, S. 20–21"
-    }
-   ]
-  },
-  {
-   "titel": "Personal und Produktivität",
-   "liste": "B.5",
-   "klausur": "MSIM-Teilprüfung 2023, Aufgabe 2",
-   "verstehen": {
-    "text": "<p>Wie viele Leute brauchst du? Teile die geplante Menge durch das, was eine Person schafft. Eine Person schafft im Planspiel normal <b>50 Geräte</b> pro Periode. Dieser Wert wird mit zwei Indizes malgenommen:</p><ul><li><b>Index I:</b> Prozessoptimierung, Einarbeitung, Qualifikation, Motivation.</li><li><b>Index II:</b> Lernkurve. Wer schon viel gebaut hat, wird schneller.</li></ul>",
-    "denkfrage": "Du stellst auf einen Schlag viele neue Leute ein. Warum steigt die Menge nicht im gleichen Maß?",
-    "antwort": "Neue müssen eingearbeitet werden, der Einarbeitungsindex sinkt. Außerdem drückt zu schnelles Wachstum die Motivation.",
-    "quelle": "TOPSIM-Handbuch, S. 23–28"
-   },
-   "karten": [
-    {
-     "frage": "Formel: Personalbedarf in der Fertigung",
-     "antwort": [
-      "<p class=\"formel\">Menge / Produktivität je Person</p>"
-     ],
-     "warum": "Schafft eine Person 54 Geräte und du brauchst 54.000, sind das 1.000 Leute. Runde immer auf.",
-     "quelle": "TOPSIM-Handbuch, S. 26–28; MSIM-Teilprüfung 2023, Aufgabe 2"
-    },
-    {
-     "frage": "Wie berechnest du die tatsächliche Produktivität?",
-     "antwort": [
-      "<p class=\"formel\">Grundproduktivität · Index I · Index II</p>",
-      "Index I = Prozess · Einarbeitung · Qualifikation · Motivation",
-      "Index II = <b>Lernkurve</b>"
-     ],
-     "warum": "Index I kannst du steuern, Index II kommt mit der Erfahrung von selbst.",
-     "quelle": "TOPSIM-Handbuch, S. 27–28",
-     "merke": "Index I: <b>P</b>ausen <b>e</b>rhöhen <b>q</b>uasi die <b>M</b>otivation. Index II: Übung macht den Meister."
-    },
-    {
-     "frage": "Prozessoptimierung und Training: Was ist der Unterschied bei den Fehlzeiten?",
-     "antwort": [
-      "Beide erhöhen die <b>Produktivität</b>",
-      "<b>Prozessoptimierung</b> erhöht die Fehlzeiten",
-      "<b>Training</b> senkt die Fehlzeiten"
-     ],
-     "warum": "Schneller arbeiten belastet, besser können entlastet.",
-     "quelle": "TOPSIM-Handbuch, S. 26–28",
-     "merke": "<b>T</b>raining <b>t</b>ut gut, <b>P</b>rozess macht <b>p</b>latt."
-    },
-    {
-     "frage": "Was hält die Motivation hoch?",
-     "antwort": [
-      "Auslastung um <b>98 %</b>",
-      "<b>Überschaubares</b> Wachstum, keine Sprünge",
-      "Training und zufriedene Kunden"
-     ],
-     "warum": "Zu wenig Arbeit ist so schlecht wie zu viel. Und Entlassungen verunsichern alle.",
-     "quelle": "TOPSIM-Handbuch, S. 26"
-    }
-   ],
-   "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "personal",
-     "quelle": "Eigene Zahlen, Weg wie MSIM-Teilprüfung 2023, Aufgabe 2"
-    },
-    {
-     "typ": "ordnen",
-     "frage": "<p>Wie wirkt die Maßnahme auf die <b>Fehlzeiten</b>?</p>",
-     "gruppen": [
-      "steigen",
-      "sinken"
-     ],
-     "eintraege": [
-      [
-       "Projekte zur Prozessoptimierung",
-       0
-      ],
-      [
-       "Mehr Trainingstage",
-       1
-      ],
-      [
-       "Höhere Motivation",
-       1
-      ]
-     ],
-     "loesung": "<p>Belastung treibt die Fehlzeiten hoch, Können und gute Stimmung senken sie.</p>",
-     "quelle": "TOPSIM-Handbuch, S. 26–28"
-    }
-   ]
-  },
-  {
-   "titel": "Erfolgszahlen im Planspiel",
-   "liste": "B.7",
-   "klausur": "MSIM-Teilprüfung 2023, Aufgabe 3 und 8",
-   "verstehen": {
-    "text": "<p>Vier Zahlen zeigen, wie gut deine Firma dasteht: Umsatzrendite, Eigenkapitalrendite, Unternehmenswert und Shareholder Earnings. Die Formeln sind kurz, aber es gibt zwei Fallen: Bei der Eigenkapitalrendite nimmst du das Eigenkapital der <b>Vorperiode</b>, und beim Unternehmenswert brauchst du die Zahl der Aktien: <b>500.000</b>.</p>",
-    "denkfrage": "Warum nimmt man das Eigenkapital der Vorperiode und nicht das aktuelle?",
-    "antwort": "Mit dem Kapital vom Anfang wurde der Gewinn erarbeitet. Im aktuellen Eigenkapital steckt der neue Gewinn schon drin.",
-    "quelle": "TOPSIM-Handbuch, S. 31–32; MSIM-Teilprüfung 2023, Aufgabe 3 und 8"
-   },
-   "karten": [
-    {
-     "frage": "Formeln: Umsatzrendite und Eigenkapitalrendite im Planspiel",
-     "antwort": [
-      "<p class=\"formel\">Umsatzrendite = Betriebsergebnis / Umsatz</p>",
-      "<p class=\"formel\">EK-Rendite = Periodenüberschuss / Eigenkapital der Vorperiode</p>"
-     ],
-     "warum": "Umsatz passt zum Betrieb, Eigenkapital zu dem, was am Ende übrig bleibt.",
-     "quelle": "MSIM-Teilprüfung 2023, Aufgabe 3",
-     "merke": "EK-Rendite: <b>E</b>rst zurückblättern, dann teilen."
-    },
-    {
-     "frage": "Formel: Unternehmenswert",
-     "antwort": [
-      "<p class=\"formel\">Aktienkurs · 500.000 Aktien</p>"
-     ],
-     "warum": "Der Wert der ganzen Firma ist der Wert aller Aktien zusammen.",
-     "quelle": "TOPSIM-Handbuch, S. 32; MSIM-Teilprüfung 2023, Aufgabe 3"
-    },
-    {
-     "frage": "Woraus bestehen die Shareholder Earnings?",
-     "antwort": [
-      "Gezahlte <b>Dividenden</b>",
-      "<b>Kurssteigerungen</b> der Aktie"
-     ],
-     "warum": "Eine Aktionärin verdient auf zwei Wegen: Geld aufs Konto und eine Aktie, die mehr wert ist.",
-     "quelle": "TOPSIM-Handbuch, S. 32; MSIM-Teilprüfung 2023, Aufgabe 8",
-     "merke": "Wie beim Huhn: Es legt <b>Eier</b> (Dividende) und wird selbst <b>schwerer</b> (Kurs)."
-    },
-    {
-     "frage": "Nenne Einflüsse auf den Aktienkurs.",
-     "antwort": [
-      "Eigenkapital und Jahresüberschuss",
-      "Dividende",
-      "Umsatz und Umsatzrendite",
-      "Bekanntheit, Kundenzufriedenheit, Produktqualität",
-      "Planungsqualität",
-      "Fremdkapitalquote"
-     ],
-     "warum": "Anleger schauen auf Gewinn, auf Risiko und auf die Zukunft.",
-     "quelle": "TOPSIM-Handbuch, S. 32",
-     "merke": "Drei Schubladen: <b>Geld</b>, <b>Kunden</b>, <b>Risiko und Planung</b>."
-    }
-   ],
-   "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "planspiel",
-     "quelle": "Eigene Zahlen, Weg wie MSIM-Teilprüfung 2023, Aufgabe 3"
-    }
-   ]
-  },
-  {
-   "titel": "Marketing und Marktforschungsbericht",
-   "liste": "B.2 und B.3",
-   "klausur": "MSIM-Teilprüfung 2023, Aufgabe 6",
-   "verstehen": {
-    "text": "<p>Der Preis ist nicht alles. In der alten Prüfung hatten zwei Firmen niedrige Preise und trotzdem kleine Marktanteile. Der Grund stand in den anderen Spalten: zu wenig Werbung, schwächere Technik, der schlechteste Ökologieindex. Und beide hatten nur ihr altes Gerät aufgefrischt, statt ein neues zu bringen.</p><p>So gehst du vor: Preis abhaken, dann <b>Technologieindex, Ökologieindex, Werbung, Vertriebsleute, Bekanntheit, Kundenzufriedenheit</b> mit den anderen vergleichen. Nenne die Zahl und sag, was sie bewirkt.</p>",
-    "denkfrage": "Eine Firma hat einen Technologieindex von 96 und den niedrigsten Preis. Warum kauft trotzdem kaum jemand?",
-    "antwort": "Unter 100 gilt das Produkt als nicht marktreif. Kunden meiden es, da hilft auch ein niedriger Preis nicht.",
-    "quelle": "TOPSIM-Handbuch, S. 8–17; MSIM-Teilprüfung 2023, Aufgabe 6"
-   },
-   "karten": [
-    {
-     "frage": "Was bedeutet ein Technologieindex unter 100?",
-     "antwort": [
-      "Das Gerät gilt als <b>nicht marktreif</b> und wird gemieden",
-      "Auch der <b>Abstand</b> zur Konkurrenz zählt",
-      "Verbessern: mehr <b>F&E-Mitarbeiter</b>"
-     ],
-     "warum": "100 ist der Startwert. Bleibst du stehen, während andere entwickeln, fällst du zurück.",
-     "quelle": "TOPSIM-Handbuch, S. 10, 16"
-    },
-    {
-     "frage": "Welche Entscheidung im Spiel gehört zu welchem P?",
-     "antwort": [
-      "<b>Product:</b> Zahl der F&E-Mitarbeiter",
-      "<b>Price:</b> Absatzpreis",
-      "<b>Place:</b> Zahl der Vertriebsmitarbeiter",
-      "<b>Promotion:</b> Werbung und Corporate Identity"
-     ],
-     "warum": "Place ist hier nicht der Ort, sondern wer das Gerät zum Kunden bringt.",
-     "quelle": "TOPSIM-Handbuch, S. 8",
-     "merke": "<b>P</b>roduct wird <b>erfunden</b>, <b>P</b>rice <b>festgelegt</b>, <b>P</b>lace <b>verkauft</b>, <b>P</b>romotion <b>erzählt</b>."
-    },
-    {
-     "frage": "Werbung und Corporate Identity: Was ist der Unterschied?",
-     "antwort": [
-      "<b>Werbung:</b> wirkt vor allem sofort, für ein Produkt auf einem Markt",
-      "<b>Corporate Identity:</b> wirkt langfristig, für die ganze Firma auf allen Märkten",
-      "Beide: <b>abnehmender Grenznutzen</b>"
-     ],
-     "warum": "Der erste Euro wirkt stark, der millionste kaum noch.",
-     "quelle": "TOPSIM-Handbuch, S. 12–13"
-    },
-    {
-     "frage": "Was macht Kunden im Planspiel zufrieden?",
-     "antwort": [
-      "<b>Stabile oder sinkende</b> Preise",
-      "<b>Pünktlich</b> liefern können",
-      "<b>Wenige Altgeräte</b> ausliefern",
-      "Hoher <b>Umweltindex</b>"
-     ],
-     "warum": "Alles davon merkt der Kunde direkt.",
-     "quelle": "TOPSIM-Handbuch, S. 15",
-     "merke": "<b>PLAU</b>: <b>P</b>reis, <b>L</b>ieferung, <b>A</b>ltgeräte, <b>U</b>mwelt."
-    },
-    {
-     "frage": "Was bringt die Wertanalyse, und was haben alle drei F&E-Wege gemeinsam?",
-     "antwort": [
-      "<b>Wertanalyse:</b> weniger Materialverbrauch",
-      "Technologie, Ökologie und Wertanalyse: alle erhöhen die Kosten für <b>Nacharbeit</b>"
-     ],
-     "warum": "Höhere Ansprüche, mehr Fehler, die man ausbessern muss.",
-     "quelle": "TOPSIM-Handbuch, S. 16"
-    }
-   ],
-   "aufgaben": [
-    {
-     "typ": "offen",
-     "frage": "<p>Firma Nord verlangt 2.850 € und hat 9 % Marktanteil. Der Markt liegt im Schnitt bei 3.000 €. Nord: Technologieindex 98, Werbung 2 Mio. €, Vertrieb 100 Leute. Durchschnitt der anderen: Technologieindex 108, Werbung 7 Mio. €, Vertrieb 105 Leute. Erkläre, warum der Marktanteil niedrig ist.</p>",
-     "punkte": 4,
-     "musterloesung": "<p>Am Preis liegt es nicht, er ist sogar niedriger als im Durchschnitt.</p><p><b>Technologie:</b> 98 liegt unter 100. Das Gerät gilt als nicht marktreif, und der Abstand zu 108 ist groß.</p><p><b>Werbung:</b> 2 statt 7 Mio. €. So wenig nimmt der Kunde kaum wahr. Das günstige Angebot bleibt unbekannt.</p><p>Der Vertrieb ist fast gleich groß und erklärt den Unterschied nicht.</p>",
-     "raster": [
-      [
-       "Preis ausgeschlossen",
-       1
-      ],
-      [
-       "Technologieindex unter 100 = nicht marktreif",
-       1
-      ],
-      [
-       "Werbung viel niedriger als bei den anderen",
-       1
-      ],
-      [
-       "Wirkung auf die Nachfrage erklärt",
-       1
-      ]
-     ],
-     "quelle": "Aufbau wie MSIM-Teilprüfung 2023, Aufgabe 6, eigene Zahlen"
-    },
-    {
-     "typ": "ordnen",
-     "frage": "<p>Welches P ist betroffen?</p>",
-     "gruppen": [
-      "Product",
-      "Price",
-      "Place",
-      "Promotion"
-     ],
-     "eintraege": [
-      [
-       "20 neue Leute im Vertrieb",
-       2
-      ],
-      [
-       "1 Mio. € mehr für Corporate Identity",
-       3
-      ],
-      [
-       "10 neue Ingenieure in der Entwicklung",
-       0
-      ],
-      [
-       "Gerät kostet jetzt 2.950 €",
-       1
-      ]
-     ],
-     "loesung": "<p>Vertrieb = Place, Firmenbild = Promotion, Entwicklung = Product.</p>",
-     "quelle": "TOPSIM-Handbuch, S. 8"
-    }
-   ]
-  },
-  {
-   "titel": "Geld im Planspiel: Zahlung, Kredit, Rating",
-   "liste": "B.6",
-   "verstehen": {
-    "text": "<p>Auch im Spiel ist Umsatz noch kein Geld. Nur <b>80 %</b> kommen sofort, <b>20 %</b> erst in der nächsten Periode. Reicht die Kasse nicht, springt automatisch ein teurer Überziehungskredit ein. Dein <b>Rating</b> entscheidet, wie teuer Kredite in der nächsten Periode werden.</p>",
-    "denkfrage": "Du verdoppelst deinen Umsatz. Warum kann dir trotzdem das Geld ausgehen?",
-    "antwort": "Material und Löhne zahlst du jetzt voll, aber ein Fünftel des Umsatzes kommt erst später. Wachstum frisst also erst einmal Geld.",
-    "quelle": "TOPSIM-Handbuch, S. 28–31; TOPSIM-Einführung, Folie 20–21"
-   },
-   "karten": [
-    {
-     "frage": "Wann zahlen die Kunden im Planspiel?",
-     "antwort": [
-      "<b>80 %</b> sofort, <b>20 %</b> eine Periode später",
-      "Großabnehmer und Ausschreibungen: <b>100 %</b> sofort"
-     ],
-     "warum": "Die offenen 20 % stehen in der Bilanz als Forderungen.",
-     "quelle": "TOPSIM-Handbuch, S. 28"
-    },
-    {
-     "frage": "Wie wirkt das Rating auf den Zins?",
-     "antwort": [
-      "<b>BB</b> ist die Mitte: ± 0 %",
-      "Jede Stufe besser: <b>−1 %</b>, jede Stufe schlechter: <b>+1 %</b>",
-      "Von AAA (−4 %) bis D (+5 %), gilt in der <b>nächsten</b> Periode"
-     ],
-     "warum": "Die Bank verlangt mehr, wenn sie mehr Angst um ihr Geld hat.",
-     "quelle": "TOPSIM-Handbuch, S. 30; TOPSIM-Einführung, Folie 21"
-    },
-    {
-     "frage": "Welche festen Zahlen aus dem Planspiel solltest du kennen?",
-     "antwort": [
-      "Steuersatz <b>40 %</b>",
-      "<b>500.000</b> Aktien",
-      "Grundproduktivität <b>50</b> Geräte je Person",
-      "Überstunden höchstens <b>10 %</b>"
-     ],
-     "warum": "Diese Zahlen brauchst du beim Rechnen. Sie stehen nicht unbedingt in der Aufgabe.°",
-     "quelle": "TOPSIM-Handbuch, S. 26, 31–32",
-     "merke": "<b>40, 50, 500.000, 10</b>: Schreib sie einmal auf einen Zettel an den Kühlschrank."
-    }
-   ],
-   "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "zahlungsziel",
-     "quelle": "Eigene Zahlen, Weg wie TOPSIM-Handbuch, S. 28"
+     "loesung": "<p>Alles, was das Konto bewegt. Zinsen sind die Ausnahme: Sie stecken im Kalkulationszins.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 334, 343"
     }
    ]
   }

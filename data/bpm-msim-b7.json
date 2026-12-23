@@ -1,279 +1,358 @@
 {
  "nr": 7,
- "titel": "Vertiefung: Maschinen, Teilkosten, Investition",
- "zeitraum": "11.01. bis 14.01.",
- "kern": "Dieser Stoff kam in der alten Teilprüfung von 2023 <b>gar nicht</b> vor. Ob er diesmal drankommt, ist offen. Mach ihn deshalb zuletzt, außer deine Kommilitonen sagen etwas anderes.",
+ "titel": "Rechnungswesen und Leverage",
+ "herkunft": "MSIM Teil A",
+ "kern": "Bilanz, GuV und Buchen. Aufgabe 1 der alten Teilprüfung brachte 10 von 40 Punkten. Du musst sagen können, welche Position sich wie verändert.",
  "lernziele": [
   {
-   "titel": "Entscheiden mit Teilkosten",
-   "liste": "C.3 bis C.6",
+   "titel": "Aufbau von Bilanz und GuV",
+   "liste": "A.4, A.5 und 6.1",
    "verstehen": {
-    "text": "<p>Soll ein Produkt raus, das laut Rechnung Verlust macht? Vorsicht: In den Vollkosten steckt ein Teil der Miete. Die Miete bleibt aber, auch wenn das Produkt weg ist.</p><p>Kurzfristig zählt deshalb nur der <b>Deckungsbeitrag</b>. Ist er positiv, hilft das Produkt noch, die Fixkosten zu tragen.</p><p>Hast du zu wenig Maschinenzeit für alles, zählt der Deckungsbeitrag <b>pro Minute</b>, nicht pro Stück.</p>",
-    "denkfrage": "Produkt A bringt 30 € Deckungsbeitrag und braucht 10 Minuten. B bringt 20 € und braucht 4 Minuten. Was baust du bei knapper Zeit zuerst?",
-    "antwort": "B. Es bringt 5 € pro Minute, A nur 3 €. Bei knapper Zeit gewinnt, wer die Minute am besten nutzt.",
-    "quelle": "MSIM Teilkosten, Folie 2–22"
+    "text": "<p>Die <b>Bilanz</b> ist ein Foto: Was gehört der Firma am Stichtag, und wem schuldet sie etwas? Die <b>GuV</b> ist ein Film: Was wurde im ganzen Jahr verdient und verbraucht?</p><p>Verbunden sind sie über das <b>Eigenkapital</b>. Der Gewinn aus der GuV erhöht es, ein Verlust senkt es.</p>",
+    "bild": "bm_bilanz",
+    "bildtext": "Links steht, was da ist, rechts, wem es zusteht",
+    "denkfrage": "Eine Firma macht Gewinn, aber das Konto ist leer. Geht das?",
+    "antwort": "Ja. Die GuV sagt nichts über das Bankkonto. Vielleicht haben die Kunden noch nicht bezahlt, oder das Geld steckt in neuen Maschinen.",
+    "quelle": "MSIM Modul 2a, Folie 7–27; MSIM Modul 2b, Folie 21–22; BPM Kap. 6, Folie 352–358"
    },
    "karten": [
     {
-     "frage": "Wann entscheidest du mit Vollkosten, wann mit Teilkosten?",
+     "frage": "Wie ist eine Bilanz aufgebaut?",
      "antwort": [
-      "<b>Langfristig:</b> Vollkosten, denn auf Dauer muss alles bezahlt werden",
-      "<b>Kurzfristig:</b> variable Kosten und Deckungsbeitrag, denn die Fixkosten laufen sowieso"
+      "<b>Aktiva</b> (links): Anlagevermögen, Umlaufvermögen",
+      "<b>Passiva</b> (rechts): Eigenkapital, Rückstellungen, Verbindlichkeiten"
      ],
-     "warum": "Frag dich: Welche Kosten ändern sich durch diese Entscheidung wirklich?",
-     "quelle": "MSIM Teilkosten, Folie 2–5",
-     "merke": "<b>Lang = alles, kurz = nur was sich bewegt.</b>"
+     "warum": "Links die Verwendung, rechts die Herkunft. Beide Summen sind immer gleich.",
+     "quelle": "MSIM Modul 2a, Folie 22; MSIM Modul 2b, Folie 22",
+     "merke": "Links von <b>lange bleibt</b> (Halle) nach <b>schnell weg</b> (Kasse). Rechts von <b>gehört uns</b> nach <b>schulden wir</b>."
     },
     {
-     "frage": "Formel: relativer Deckungsbeitrag",
+     "frage": "Sag die Stufen der GuV auf, vom Umsatz bis zum Jahresüberschuss.",
      "antwort": [
-      "<p class=\"formel\">Deckungsbeitrag je Stück / benötigte Engpasszeit je Stück</p>"
+      "Umsatz ± Bestandsveränderung − Material − Personal − Abschreibungen ± Sonstiges = <b>Betriebsergebnis (EBIT)</b>",
+      "± <b>Finanzergebnis</b> (z. B. Zinsen) = Ergebnis der gewöhnlichen Geschäftstätigkeit",
+      "± <b>außerordentliches Ergebnis</b> − <b>Steuern</b> = <b>Jahresüberschuss</b>"
      ],
-     "warum": "Der Engpass ist das Knappe. Du willst aus jeder knappen Minute das Meiste holen.",
-     "quelle": "MSIM Teilkosten, Folie 13–14",
-     "merke": "Auf der einsamen Insel zählt nicht der Preis, sondern <b>Nutzen pro Platz im Boot</b>."
+     "warum": "Erst das eigentliche Geschäft, dann die Bank, dann Ausnahmen und der Staat.",
+     "quelle": "MSIM Modul 2b, Folie 21",
+     "merke": "<b>B</b>etrieb, <b>F</b>inanzen, <b>A</b>usnahmen, <b>S</b>teuern: <b>B</b>ären <b>f</b>ressen <b>a</b>lles <b>s</b>üße."
     },
     {
-     "frage": "Wie findest du das beste Produktionsprogramm bei <b>einem</b> Engpass?",
+     "frage": "Woraus besteht der Jahresabschluss?",
      "antwort": [
-      "1. Relativen Deckungsbeitrag je Produkt ausrechnen",
-      "2. Rangfolge bilden",
-      "3. Vom besten so viel wie absetzbar, dann das nächste, bis die Zeit voll ist"
+      "Alle Kaufleute: <b>Bilanz + GuV</b>",
+      "Kapitalgesellschaften zusätzlich: <b>Anhang</b>, dazu kommt der <b>Lagebericht</b>"
      ],
-     "warum": "Ohne Engpass ist es einfacher: alles bauen, was einen positiven Deckungsbeitrag hat.",
-     "quelle": "MSIM Teilkosten, Folie 12–14"
+     "warum": "Bei einer GmbH oder AG haftet kein Mensch privat. Dafür muss sie mehr offenlegen.°",
+     "quelle": "MSIM Modul 2a, Folie 10–11"
     },
     {
-     "frage": "Make or buy: Wann kaufst du kurzfristig ein?",
+     "frage": "Wo hat der Jahresabschluss Grenzen?",
      "antwort": [
-      "Wenn der <b>Einkaufspreis unter den variablen Kosten</b> liegt",
-      "Bei Engpass: erst das kaufen, wo die Ersparnis der Eigenfertigung <b>pro Minute</b> am kleinsten ist"
+      "Er schaut <b>zurück</b>, nicht nach vorn",
+      "<b>Wahlrechte</b> bei der Bewertung",
+      "Können der Leute und Qualität der Produkte <b>fehlen</b>"
      ],
-     "warum": "Fixkosten bleiben auch beim Einkaufen. Deshalb vergleichst du nur mit den variablen Kosten.",
-     "quelle": "MSIM Teilkosten, Folie 17–21"
-    }
-   ],
-   "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "engpass",
-     "quelle": "Eigene Zahlen, Weg wie MSIM Teilkosten, Folie 13–14"
+     "warum": "Trotzdem wird er gebraucht: Oft gibt es nichts anderes, und durch das Gesetz sind Firmen vergleichbar.",
+     "quelle": "MSIM Modul 2a, Folie 28"
     },
     {
-     "typ": "auswahl",
-     "frage": "<p>Ein Produkt hat Vollkosten von 52 €, variable Kosten von 35 € und einen Preis von 45 €. Die Fabrik ist nicht ausgelastet. Was machst du kurzfristig?</p>",
-     "optionen": [
-      [
-       "Weiter produzieren",
-       "Genau. Jedes Stück bringt 10 € für die Fixkosten."
-      ],
-      [
-       "Sofort streichen",
-       "Dann fehlen 10 € pro Stück, die Fixkosten bleiben aber."
-      ],
-      [
-       "Egal, der Gewinn ändert sich nicht",
-       "Doch. Ohne das Produkt wird der Verlust größer."
-      ]
-     ],
-     "quelle": "Eigenes Beispiel, Weg wie MSIM Teilkosten, Folie 2–5"
-    }
-   ]
-  },
-  {
-   "titel": "Maschinenstundensatz",
-   "liste": "C.1 und C.2",
-   "verstehen": {
-    "text": "<p>Wenn Maschinen fast alles machen, passt ein Zuschlag auf die Löhne nicht mehr. Dann rechnest du aus, was <b>eine Stunde Maschine</b> kostet. Du sammelst alle Kosten der Maschine für ein Jahr und teilst durch die Stunden, die sie läuft.</p><p>Beispiel: 60.000 € im Jahr, 1.500 Stunden, also 40 € pro Stunde. Ein Teil, das 6 Minuten braucht, kostet 4 €.</p>",
-    "denkfrage": "Die Maschine läuft plötzlich doppelt so viele Stunden. Was passiert mit dem Stundensatz?",
-    "antwort": "Er sinkt, aber nicht auf die Hälfte. Abschreibung, Zinsen und Miete verteilen sich auf mehr Stunden. Strom steigt mit jeder Stunde.",
-    "quelle": "MSIM Maschinenstundensatz, Folie 2–21"
-   },
-   "karten": [
-    {
-     "frage": "Welche Kosten gehören in den Maschinenstundensatz?",
+     "frage": "Internes und externes Rechnungswesen: die Unterschiede",
      "antwort": [
-      "<b>Abschreibung</b>",
-      "<b>Zinsen</b>",
-      "<b>Raum</b>",
-      "<b>Energie</b> (fix und variabel)",
-      "<b>Wartung</b>",
-      "Summe pro Jahr / <b>Laufstunden pro Jahr</b>"
+      "<b>Extern:</b> für Bank, Staat und Eigentümer, Regeln per Gesetz (z. B. HGB), blickt zurück",
+      "<b>Intern:</b> für die eigene Leitung, keine Vorschriften, auch Planung"
      ],
-     "warum": "Achte darauf, dass alles auf ein Jahr bezogen ist. Monatsmieten mal zwölf!",
-     "quelle": "MSIM Maschinenstundensatz, Folie 4–18",
-     "merke": "<b>AZREW</b>: <b>A</b>lte <b>Z</b>üge <b>r</b>attern <b>e</b>wig <b>w</b>eiter."
-    },
-    {
-     "frage": "Formeln: kalkulatorische Abschreibung und Zinsen",
-     "antwort": [
-      "<p class=\"formel\">Abschreibung = (Anschaffung − Restwert) / Nutzungsdauer</p>",
-      "<p class=\"formel\">Zinsen = (Anschaffung + Restwert) / 2 · Zinssatz</p>"
-     ],
-     "warum": "Bei der Abschreibung fragst du nach dem <b>Verlust</b>, also minus. Bei den Zinsen nach dem <b>Durchschnitt</b>, also plus und durch zwei.",
-     "quelle": "MSIM Maschinenstundensatz, Folie 9–15",
-     "merke": "<b>Minus</b> für den Verlust, <b>Plus halbe</b> für den Durchschnitt."
-    }
-   ],
-   "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "maschine",
-     "quelle": "Eigene Zahlen, Weg wie MSIM Maschinenstundensatz, Folie 7–18"
-    }
-   ]
-  },
-  {
-   "titel": "Barwert, Endwert, Annuität, interner Zins",
-   "liste": "C.9 bis C.11",
-   "verstehen": {
-    "text": "<p>Drei Richtungen auf dem Zeitstrahl: Der <b>Barwert</b> holt Zahlungen nach heute, der <b>Endwert</b> schiebt sie in die Zukunft, und die <b>Annuität</b> verteilt einen Betrag in gleiche Jahresraten.</p><p>Der <b>interne Zins</b> ist der Zinssatz, bei dem der Kapitalwert genau null ist. Er sagt, wie gut sich das Geld in der Investition verzinst.</p>",
-    "denkfrage": "Dein Kalkulationszins ist 6 %, der interne Zins 9 %. Lohnt es sich?",
-    "antwort": "Ja. Das Geld verdient in der Investition 9 %, du verlangst nur 6 %. Der Kapitalwert ist dann größer als null.",
-    "quelle": "MSIM Investitionsrechnung, Folie 24–68"
-   },
-   "karten": [
-    {
-     "frage": "Barwert, Endwert, Annuität: Was macht was?",
-     "antwort": [
-      "<b>Barwert:</b> Was ist es heute wert? (abzinsen)",
-      "<b>Endwert:</b> Was ist es später wert? (aufzinsen)",
-      "<b>Annuität:</b> gleich hohe Zahlung jedes Jahr (verrenten)"
-     ],
-     "warum": "Dieselben Zahlen, nur von einem anderen Zeitpunkt aus gesehen.",
-     "quelle": "MSIM Investitionsrechnung, Folie 25–39",
-     "merke": "<b>Zurück, vor, verteilen.</b>"
-    },
-    {
-     "frage": "Formel: Annuität einer Investition",
-     "antwort": [
-      "<p class=\"formel\">Annuität = Kapitalwert · Annuitätenfaktor</p>",
-      "Größer 0: lohnt sich"
-     ],
-     "warum": "Sie sagt, wie viel du jedes Jahr zusätzlich entnehmen kannst. Das ist anschaulicher als eine einzige große Zahl.",
-     "quelle": "MSIM Investitionsrechnung, Folie 57–62"
-    },
-    {
-     "frage": "Was ist der interne Zins, und wann lohnt sich die Investition?",
-     "antwort": [
-      "Der Zins, bei dem der <b>Kapitalwert = 0</b> ist",
-      "Lohnt sich, wenn interner Zins <b>größer</b> als Kalkulationszins"
-     ],
-     "warum": "Vergleich: Was bringt das Geld hier, und was verlange ich?",
-     "quelle": "MSIM Investitionsrechnung, Folie 64–67",
-     "merke": "<b>Intern</b> = was in der Investition <b>drinsteckt</b>."
-    },
-    {
-     "frage": "Formel: Barwert einer ewigen Rente",
-     "antwort": [
-      "<p class=\"formel\">Barwert = jährliche Zahlung / i</p>"
-     ],
-     "warum": "Bei 5 % bringen 100.000 € jedes Jahr 5.000 €, für immer. Umgekehrt sind ewige 5.000 € heute 100.000 € wert.",
-     "quelle": "MSIM Investitionsrechnung, Folie 45, 54"
-    }
-   ],
-   "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "ewigerente",
-     "quelle": "Eigene Zahlen, Weg wie MSIM Investitionsrechnung, Folie 54"
-    },
-    {
-     "typ": "ordnen",
-     "frage": "<p>Was wird gesucht?</p>",
-     "gruppen": [
-      "Barwert",
-      "Endwert",
-      "Annuität"
-     ],
-     "eintraege": [
-      [
-       "Wie viel ist mein Sparplan in zehn Jahren wert?",
-       1
-      ],
-      [
-       "Wie viel ist eine Zahlung in fünf Jahren heute wert?",
-       0
-      ],
-      [
-       "Welche gleiche Rate zahle ich jedes Jahr für den Kredit?",
-       2
-      ]
-     ],
-     "loesung": "<p>Zukunft: Endwert. Heute: Barwert. Gleiche Raten: Annuität.</p>",
-     "quelle": "Eigenes Beispiel, Weg wie MSIM Investitionsrechnung, Folie 26"
-    }
-   ]
-  },
-  {
-   "titel": "Unsicherheit: drei Rechnungen",
-   "liste": "C.12 und 5.7",
-   "verstehen": {
-    "text": "<p>Alle Zahlen in der Investitionsrechnung sind geschätzt. Drei Fragen helfen:</p><ul><li><b>Dreifach-Rechnung:</b> Was passiert im besten, im wahrscheinlichen und im schlechtesten Fall?</li><li><b>Zielgrößen-Änderungsrechnung</b> (Sensitivität): Welche <b>eine</b> Zahl ist am gefährlichsten?</li><li><b>Kritische Werte:</b> Wie schlecht darf es werden, bis es sich nicht mehr lohnt?</li></ul>",
-    "denkfrage": "Woher kennst du die Idee der kritischen Werte schon?",
-    "antwort": "Vom Break-even. Auch dort setzt du den Gewinn auf null und fragst: Wie viele Stück brauche ich mindestens?",
-    "quelle": "MSIM Investitionsrechnung, Folie 70–83; BPM Kap. 5, Folie 346–348"
-   },
-   "karten": [
-    {
-     "frage": "Dreifach-Rechnung und Sensitivität: Wie viele Größen ändern sich?",
-     "antwort": [
-      "<b>Dreifach-Rechnung</b> (Szenario): <b>alle</b> gleichzeitig, günstig, wahrscheinlich, ungünstig",
-      "<b>Sensitivität</b> (Zielgrößen-Änderung): immer nur <b>eine</b>, der Rest bleibt fest"
-     ],
-     "warum": "Nur wenn du eine Zahl allein bewegst, siehst du, wie wichtig genau sie ist.",
-     "quelle": "MSIM Investitionsrechnung, Folie 72–80; BPM Kap. 5, Folie 348",
-     "merke": "Dreifach = <b>ganzes Wetter</b>. Sensitivität = <b>ein Drehknopf</b>."
-    },
-    {
-     "frage": "Wie findest du einen kritischen Wert?",
-     "antwort": [
-      "Kapitalwert <b>= 0</b> setzen",
-      "Nach der gesuchten Größe <b>auflösen</b>"
-     ],
-     "warum": "An dieser Stelle kippt die Entscheidung. Je weiter dein Schätzwert weg liegt, desto sicherer bist du.",
-     "quelle": "MSIM Investitionsrechnung, Folie 81–83"
-    },
-    {
-     "frage": "Was ist das Problem am Korrekturverfahren?",
-     "antwort": [
-      "Man rechnet Zahlungen, Zins oder Dauer <b>vorsichtiger</b>",
-      "Problem: Wie stark, ist <b>willkürlich</b>"
-     ],
-     "warum": "Wer überall einen Abschlag macht, rechnet am Ende jede gute Idee schlecht.°",
-     "quelle": "BPM Kap. 5, Folie 346"
+     "warum": "Bilanz und GuV sind extern, die Kostenrechnung ist intern.",
+     "quelle": "BPM Kap. 6, Folie 352–353"
     }
    ],
    "aufgaben": [
     {
      "typ": "ordnen",
-     "frage": "<p>Welches Verfahren?</p>",
+     "frage": "<p>In welchen Teil der Bilanz gehört der Posten?</p>",
      "gruppen": [
-      "Dreifach",
-      "Sensitivität",
-      "Kritischer Wert"
+      "Anlageverm.",
+      "Umlaufverm.",
+      "Eigenkapital",
+      "Fremdkapital"
      ],
      "eintraege": [
       [
-       "Nur der Strompreis steigt um 10 %, alles andere bleibt",
-       1
-      ],
-      [
-       "Preis, Menge und Kosten gleichzeitig im schlechtesten Fall",
+       "Fabrikhalle",
        0
       ],
       [
-       "Bei welcher Menge ist der Kapitalwert genau null?",
+       "Forderungen an Kunden",
+       1
+      ],
+      [
+       "Gewinnrücklage",
        2
+      ],
+      [
+       "Bankkredit",
+       3
+      ],
+      [
+       "Rohstoffe",
+       1
+      ],
+      [
+       "Pensionsrückstellung",
+       3
       ]
      ],
-     "loesung": "<p>Alle: Dreifach. Eine: Sensitivität. Null setzen: kritischer Wert.</p>",
-     "quelle": "Eigenes Beispiel, Weg wie MSIM Investitionsrechnung, Folie 70–83"
+     "loesung": "<p>Forderungen: Kunden schulden uns etwas, also Vermögen. Rückstellungen: Wir werden etwas schulden, also Fremdkapital.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 2b, Folie 22"
+    },
+    {
+     "typ": "reihenfolge",
+     "frage": "<p>Sortiere die GuV von oben nach unten.</p>",
+     "eintraege": [
+      "Umsatz",
+      "Betriebsergebnis",
+      "Finanzergebnis",
+      "Außerordentliches Ergebnis",
+      "Steuern",
+      "Jahresüberschuss"
+     ],
+     "loesung": "<p>Betrieb, Finanzen, Ausnahmen, Steuern.</p>",
+     "quelle": "MSIM Modul 2b, Folie 21"
+    }
+   ]
+  },
+  {
+   "titel": "Geschäftsvorfälle: vier Tausche und der Gewinn",
+   "liste": "A.6",
+   "klausur": "MSIM-Teilprüfung 2023, Aufgabe 1",
+   "verstehen": {
+    "text": "<p>Jeder Vorgang ändert <b>mindestens zwei</b> Positionen, sonst wäre die Bilanz schief. Stell dir zwei Fragen:</p><ol><li>Welche Positionen ändern sich, und in welche Richtung?</li><li>Wird die Firma dadurch reicher oder ärmer?</li></ol><p>Wird sie weder reicher noch ärmer, ist der Vorgang <b>erfolgsneutral</b>. Dann gibt es nur vier Möglichkeiten: Aktivtausch, Passivtausch, Bilanzverlängerung, Bilanzverkürzung. Sonst ist er <b>erfolgswirksam</b>, und die GuV und das Eigenkapital ändern sich mit.</p>",
+    "denkfrage": "Du tilgst einen Kredit mit 10.000 €. Sinkt dein Gewinn?",
+    "antwort": "Nein. Bank − 10.000, Verbindlichkeiten − 10.000. Das ist eine Bilanzverkürzung. Nur die <b>Zinsen</b> für den Kredit senken den Gewinn.",
+    "quelle": "MSIM Modul 2b, Folie 3–20, 27–30"
+   },
+   "karten": [
+    {
+     "frage": "Nenne die vier erfolgsneutralen Fälle mit Beispiel.",
+     "antwort": [
+      "<b>Aktivtausch:</b> Rohstoffe bar kaufen",
+      "<b>Passivtausch:</b> Lieferantenschuld wird zum Bankkredit",
+      "<b>Bilanzverlängerung:</b> Vorräte auf Rechnung kaufen (beide Seiten +)",
+      "<b>Bilanzverkürzung:</b> Kredit zurückzahlen (beide Seiten −)"
+     ],
+     "warum": "Entweder tauscht eine Seite in sich, oder beide Seiten ändern sich gleich.",
+     "quelle": "MSIM Modul 2b, Folie 10–17",
+     "merke": "Schau, welche Seiten betroffen sind: <b>eine</b> Seite = Tausch, <b>beide</b> = länger oder kürzer."
+    },
+    {
+     "frage": "Pensionsrückstellung über 30.000 €: Was ändert sich?",
+     "antwort": [
+      "GuV: Betriebsergebnis <b>−30.000</b>, Jahresüberschuss <b>−30.000</b>",
+      "Bilanz: Eigenkapital <b>−30.000</b>, Rückstellungen (Fremdkapital) <b>+30.000</b>",
+      "Aktiva: <b>nichts</b>, es fließt kein Geld"
+     ],
+     "warum": "Du versprichst heute etwas, das du später zahlst. Der Aufwand gehört trotzdem in dieses Jahr.",
+     "quelle": "MSIM Modul 2b, Folie 27–29; MSIM-Teilprüfung 2023, Aufgabe 1",
+     "merke": "Eine Rückstellung ist ein <b>Versprechen</b>, keine Zahlung."
+    },
+    {
+     "frage": "Verkauf über dem Lagerwert: Ware für 40.000 € im Lager, bar verkauft für 55.000 €.",
+     "antwort": [
+      "Kasse <b>+55.000</b>, Vorräte <b>−40.000</b>",
+      "Eigenkapital <b>+15.000</b>, Betriebsergebnis <b>+15.000</b>"
+     ],
+     "warum": "Nur der Unterschied ist Gewinn. Der Rest war schon vorher dein Vermögen, nur in anderer Form.",
+     "quelle": "MSIM Modul 2b, Folie 27–29"
+    },
+    {
+     "frage": "Wie lautet die Grundregel beim Buchen?",
+     "antwort": [
+      "<p class=\"formel\">Soll an Haben</p>",
+      "<b>Aktivkonto:</b> mehr im Soll, weniger im Haben",
+      "<b>Passivkonto:</b> mehr im Haben, weniger im Soll",
+      "Aufwand steht im Soll, Ertrag im Haben"
+     ],
+     "warum": "Beide Seiten sind immer gleich groß. So fällt ein Fehler auf.",
+     "quelle": "MSIM Modul 2b, Folie 4–9",
+     "merke": "Aktiva wohnt links und wächst <b>links</b>, Passiva wohnt rechts und wächst <b>rechts</b>."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welcher Fall ist das?</p>",
+     "gruppen": [
+      "Aktivtausch",
+      "Verlängerung",
+      "Verkürzung",
+      "mit Gewinnwirkung"
+     ],
+     "eintraege": [
+      [
+       "5.000 € vom Bankkonto in die Kasse geholt",
+       0
+      ],
+      [
+       "Regale auf Rechnung gekauft",
+       1
+      ],
+      [
+       "Darlehen über 80.000 € überwiesen und getilgt",
+       2
+      ],
+      [
+       "Rückstellung für einen Prozess gebildet",
+       3
+      ],
+      [
+       "Kunde begleicht offene Rechnung per Überweisung",
+       0
+      ],
+      [
+       "Bank schreibt Zinsen gut",
+       3
+      ]
+     ],
+     "loesung": "<p>Kundenrechnung: Aus der Forderung wird Bankguthaben, beides Aktiva. Der Gewinn war schon beim Verkauf da.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 2b, Folie 10–18"
     },
     {
      "typ": "zufall",
-     "name": "kritisch",
-     "quelle": "Eigene Zahlen, Weg wie MSIM Investitionsrechnung, Folie 81–83"
+     "name": "vorfaelle",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 2b, Folie 27–29"
+    },
+    {
+     "typ": "offen",
+     "frage": "<p>Zeige, wie die Vorfälle Bilanz und GuV verändern: a) 12.000 € werden bar von der Bank geholt. b) Ein Darlehen über 40.000 € wird per Überweisung getilgt. c) Für Pensionen werden 15.000 € zurückgestellt.</p>",
+     "punkte": 7,
+     "musterloesung": "<ul><li><b>a)</b> Kasse +12.000, Bank −12.000. Aktivtausch, keine GuV.</li><li><b>b)</b> Bank −40.000, Verbindlichkeiten −40.000. Bilanzverkürzung, keine GuV.</li><li><b>c)</b> Rückstellungen +15.000, Eigenkapital −15.000, in der GuV Betriebsergebnis −15.000.</li></ul>",
+     "raster": [
+      [
+       "a) Kasse + und Bank −, mit Betrag",
+       2
+      ],
+      [
+       "b) Bank − und Verbindlichkeiten −, mit Betrag",
+       2
+      ],
+      [
+       "c) Rückstellungen + und Eigenkapital −",
+       2
+      ],
+      [
+       "c) Betriebsergebnis −",
+       1
+      ]
+     ],
+     "quelle": "Aufbau wie MSIM-Teilprüfung 2023, Aufgabe 1, eigene Zahlen"
+    }
+   ]
+  },
+  {
+   "titel": "Von der Buchhaltung zum Jahresabschluss",
+   "liste": "A.7",
+   "verstehen": {
+    "text": "<p>Am Jahresende stimmen die Bücher nie ganz mit der Wirklichkeit überein. Deshalb räumst du erst auf: zählen, abschreiben, faule Forderungen abwerten, Beträge ins richtige Jahr schieben. Danach schließt du die Konten ab, prüfst alles in einer Übersicht, und zum Schluss genehmigen die Verantwortlichen den Abschluss.</p>",
+    "denkfrage": "Warum reicht es nicht, einfach alle Konten zusammenzuzählen?",
+    "antwort": "Weil Konten nichts von Schwund, Wertverlust oder unbezahlten Rechnungen wissen, die in dieses Jahr gehören. Das musst du erst nachtragen.",
+    "quelle": "MSIM Modul 2b, Folie 23–26"
+   },
+   "karten": [
+    {
+     "frage": "Welche Vorarbeiten kommen vor dem Jahresabschluss?",
+     "antwort": [
+      "<b>Inventur:</b> wirklich zählen",
+      "<b>Abschreibungen</b> festlegen",
+      "<b>Forderungen</b> prüfen: Zahlt der Kunde noch?",
+      "<b>Abgrenzung und Rückstellungen:</b> ins richtige Jahr",
+      "<b>Rücklagen</b> einstellen"
+     ],
+     "warum": "Alle fünf haben dasselbe Ziel: Die Zahlen sollen zur Wirklichkeit und zum richtigen Jahr passen.",
+     "quelle": "MSIM Modul 2b, Folie 25",
+     "merke": "<b>I</b>m <b>A</b>lter <b>f</b>ällt <b>R</b>echnen <b>r</b>echt schwer: <b>I</b>nventur, <b>A</b>bschreibung, <b>F</b>orderungen, <b>R</b>ückstellungen, <b>R</b>ücklagen."
+    },
+    {
+     "frage": "In welchen drei Schritten wird der Abschluss aufgestellt?",
+     "antwort": [
+      "1. <b>Konten</b> abschließen",
+      "2. <b>Abschlussübersicht</b> erstellen (Kontrolltabelle)",
+      "3. Abschluss <b>feststellen</b>"
+     ],
+     "warum": "Rechnen, kontrollieren, genehmigen.",
+     "quelle": "MSIM Modul 2b, Folie 26"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Wohin wird das Konto abgeschlossen?</p>",
+     "gruppen": [
+      "Schlussbilanz",
+      "GuV-Konto"
+     ],
+     "eintraege": [
+      [
+       "Bank",
+       0
+      ],
+      [
+       "Löhne",
+       1
+      ],
+      [
+       "Umsatzerlöse",
+       1
+      ],
+      [
+       "Vorräte",
+       0
+      ],
+      [
+       "Verbindlichkeiten",
+       0
+      ]
+     ],
+     "loesung": "<p>Bestände gehen in die Schlussbilanz, Aufwand und Ertrag ins GuV-Konto. Dessen Saldo landet im Eigenkapital.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 2b, Folie 23–26"
+    }
+   ]
+  },
+  {
+   "titel": "Leverage-Effekt",
+   "liste": "A.9",
+   "verstehen": {
+    "text": "<p>Leverage heißt Hebel. Du leihst dir Geld zu 5 % und verdienst damit 10 %. Die 5 % Unterschied gehören dir, obwohl es nicht dein Geld war. So steigt die Rendite auf dein <b>eigenes</b> Kapital.</p><p>Der Hebel wirkt aber in beide Richtungen. Verdienst du nur 3 % und zahlst 5 %, legst du bei jedem geliehenen Euro drauf.</p>",
+    "denkfrage": "Sollte man deshalb immer so viel Kredit wie möglich nehmen?",
+    "antwort": "Nein. Sinkt der Gewinn unter die Zinsen, zieht der Hebel nach unten. Und mit mehr Schulden verlangt die Bank meist auch mehr Zinsen.",
+    "quelle": "MSIM Modul 3, Folie 12–13"
+   },
+   "karten": [
+    {
+     "frage": "Formel: Leverage-Effekt",
+     "antwort": [
+      "<p class=\"formel\">r<sub>EK</sub> = r<sub>GK</sub> + (r<sub>GK</sub> − r<sub>FK</sub>) · FK / EK</p>",
+      "r<sub>EK</sub> = Eigenkapitalrendite, r<sub>GK</sub> = Gesamtkapitalrendite, r<sub>FK</sub> = Zins für Fremdkapital"
+     ],
+     "warum": "Eigene Rendite plus Gewinn aus dem geliehenen Geld. FK / EK sagt, wie lang der Hebel ist.",
+     "quelle": "MSIM Modul 3, Folie 12–13, steht <b>nicht</b> in der Formelsammlung der BPM-Übungsklausur",
+     "merke": "<b>Rendite + Abstand mal Hebel.</b>"
+    },
+    {
+     "frage": "Wann hilft Fremdkapital der Eigenkapitalrendite, wann schadet es?",
+     "antwort": [
+      "<b>Hilft:</b> Gesamtrendite <b>größer</b> als Fremdkapitalzins",
+      "<b>Schadet:</b> Gesamtrendite <b>kleiner</b> als Fremdkapitalzins"
+     ],
+     "warum": "In der Klammer steht der Abstand. Ist er negativ, wird abgezogen.",
+     "quelle": "MSIM Modul 3, Folie 12–13",
+     "merke": "Geliehenes Geld muss mehr <b>verdienen</b>, als es <b>kostet</b>."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "leverage",
+     "quelle": "Eigene Zahlen, Weg wie MSIM Modul 3, Folie 12–13"
     }
    ]
   }

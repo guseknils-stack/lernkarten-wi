@@ -136,7 +136,7 @@ function uebersicht(f) {
     ${klausurKnopf(f)}
     ${f.liste.map((v) => `<button class="feld fach paket" data-los="${f.kuerzel}/${v.nr}">
         <span class="ampel ${ampel(v.lernziele)}"></span>
-        <span class="info"><span class="leise">${f.einheit} ${v.nr}${v.zeitraum ? ` · Vorschlag: ${v.zeitraum}` : ""}</span><br><span class="titel">${W.esc(v.titel)}</span>
+        <span class="info"><span class="leise">${f.einheit} ${v.nr}${v.herkunft ? ` · ${v.herkunft}` : ""}</span><br><span class="titel">${W.esc(v.titel)}</span>
           <div class="balken"><span style="width:${prozent(v.lernziele)}%"></span></div></span>
         <span class="leise">${prozent(v.lernziele)}%</span>
       </button>`).join("")}

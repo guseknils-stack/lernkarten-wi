@@ -25,7 +25,7 @@ Ein Fach mit ganz anderem Ablauf (wie Python) braucht eine eigene JavaScript-Dat
 2. Die Datei in `data/logistik.json` unter `vorlesungen` eintragen.
 3. Die Datei in `sw.js` unter `DATEIEN` eintragen und `CACHE` hochzählen.
 
-Jedes Lernziel hat `verstehen` (Text, Bild aus `bilder.js`, Denkfrage, Antwort), `karten` und `aufgaben`. Eine Karte kann mit `merke` eine Eselsbrücke haben. Wahlweise gibt es am Lernziel `klausur` (wo es in einer alten Klausur vorkam) und `liste` (Nummer in der Lernziel-Liste), am Kapitel `zeitraum` (Vorschlag, wann man es lernt). Diese Aufgabentypen gibt es:
+Jedes Lernziel hat `verstehen` (Text, Bild aus `bilder.js`, Denkfrage, Antwort), `karten` und `aufgaben`. Eine Karte kann mit `merke` eine Eselsbrücke haben. Wahlweise gibt es am Lernziel `klausur` (wo es in einer alten Klausur vorkam) und `liste` (Nummer in der Lernziel-Liste), am Kapitel `herkunft` (Stelle in den Unterlagen, z. B. „BPM Kapitel 1“). Diese Aufgabentypen gibt es:
 
 | `typ` | Was man tut | Wichtige Felder |
 |---|---|---|

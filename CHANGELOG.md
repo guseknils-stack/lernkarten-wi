@@ -3,7 +3,7 @@
 Neueste Änderungen stehen oben.
 
 ## 2026-12-23 – BPM / MSIM: der Auswendig-Teil für die Klausur am 21.01.2027
-- Neues Fach „BPM / MSIM“ mit 7 Blöcken, 39 Lernzielen, 138 Lernkarten und 74 Aufgaben (`data/bpm-msim.json`, `data/bpm-msim-b1.json` bis `b7.json`). Es enthält nur Begriffe, Formeln und Schemata, die man auswendig können muss. Die Reihenfolge folgt dem Vorschlag für den Lernplan, der Zeitraum steht bei jedem Block.
+- Neues Fach „BPM / MSIM“ mit 9 Blöcken, 40 Lernzielen, 138 Lernkarten und 76 Aufgaben (`data/bpm-msim.json`, `data/bpm-msim-b1.json` bis `b9.json`). Es enthält nur Begriffe, Formeln und Schemata, die man auswendig können muss. Die Reihenfolge ist chronologisch wie in den Unterlagen, so wollte Nils es: BPM Kapitel 1 bis 6, dann MSIM Teil A, B und C.
 - Texte, Zahlen und Bilder sind selbst erstellt und mit den Folien abgeglichen (gleiche Wortfolgen ab 5 Wörtern). Kapitel 1 und drei MSIM-Module liegen nur als Bild vor und konnten nicht automatisch verglichen werden.
 - Neu bei den Karten: „🧠 Eselsbrücke“ (Feld `merke`). Neu bei den Lernzielen: 🎯 zeigt, wo das Thema in einer alten Klausur vorkam. Der Knopf „Nur Themen aus alten Klausuren“ sammelt diese Lernziele.
 - Neue Datei `rechnungen.js`: 24 Rechenaufgaben mit immer neuen Zahlen und Lösungsweg, z. B. Kalkulation, Break-even, Kapitalwert, Cournot, Leverage, Planspiel-Kennzahlen.

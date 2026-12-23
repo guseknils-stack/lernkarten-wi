@@ -27,7 +27,7 @@ const rechnen = (frage, felder, schritte, tipp = "") => ({
 const angaben = (zeilen) => `<table><tbody>${zeilen.map(([name, wert]) => `<tr><td>${name}</td><td class="rechts">${wert}</td></tr>`).join("")}</tbody></table>`;
 
 export const RECHNUNGEN = {
-  // ---------- Block 1: Kosten und Kalkulation ----------
+  // ---------- Kosten und Kalkulation ----------
   // Verbrauch nach FIFO und LIFO bewerten. Der Verbrauch ist immer größer als eine Lieferung, damit beide Preise vorkommen.
   fifo() {
     const m1 = wuerfeln(100, 300, 50), m2 = wuerfeln(200, 500, 50), p1 = wuerfeln(4, 9), p2 = p1 + wahl([-2, -1, 1, 2, 3]);
@@ -100,7 +100,7 @@ export const RECHNUNGEN = {
     "Das Lager zählt zu Herstellkosten, nicht zum Preis. Der Gewinn entsteht erst beim Verkauf.");
   },
 
-  // ---------- Block 2: Investition ----------
+  // ---------- Investition ----------
   // Rentabilität und Amortisation einer Maschine
   statisch() {
     const T = wahl([5, 8, 10]), rw = wuerfeln(0, 2) * 5000, aw = rw + T * wuerfeln(4, 12) * 1000, i = wahl([4, 5, 6]), rendite = wahl([8, 10, 15, 20]), gewinn = Math.round(((aw + rw) / 2) * rendite / 10000) * 100;
@@ -126,7 +126,7 @@ export const RECHNUNGEN = {
     `<b>Antwortsatz:</b> Der Kapitalwert ist ${kw > 0 ? "größer als null, die Maschine lohnt sich" : "kleiner als null, die Maschine lohnt sich nicht"}.`);
   },
 
-  // ---------- Block 3: Kennzahlen und Preise ----------
+  // ---------- Kennzahlen und Preise ----------
   // Liquidität 1. und 2. Grades, Working Capital
   liquiditaet() {
     const fk = wuerfeln(100, 400, 50) * 1000, bank = fk * wahl([0.2, 0.3, 0.4, 0.5]), ford = fk * wahl([0.5, 0.6, 0.75, 0.9]), vorrat = wuerfeln(50, 200, 10) * 1000;
@@ -172,7 +172,7 @@ export const RECHNUNGEN = {
       "Den Preis holst du aus der Preis-Absatz-Funktion, nicht aus U′.");
   },
 
-  // ---------- Block 4: Bilanz und Leverage ----------
+  // ---------- Bilanz und Leverage ----------
   // Drei Geschäftsvorfälle, gefragt ist die Wirkung auf Gewinn, Eigenkapital und Bilanzsumme
   vorfaelle() {
     const wert = wuerfeln(20, 60, 5) * 1000, plus = wuerfeln(5, 25, 5) * 1000, rueck = wuerfeln(5, 30, 5) * 1000, kredit = wuerfeln(20, 80, 10) * 1000;
@@ -195,7 +195,7 @@ export const RECHNUNGEN = {
       rgk > rfk ? "Der Hebel hilft, weil das geliehene Geld mehr verdient, als es kostet." : "Der Hebel schadet, weil das geliehene Geld mehr kostet, als es verdient.");
   },
 
-  // ---------- Block 5: Planspiel ----------
+  // ---------- Planspiel ----------
   // Lohnt sich mehr Instandhaltung? Vergleich Zusatzkosten gegen Zusatzgewinn
   instandhaltung() {
     const norm = wahl([10000, 12000, 16000, 20000]), v1 = wahl([80, 85, 90]), v2 = v1 + wahl([4, 5, 6]), k1 = wahl([0.6, 0.8, 1]), k2 = runden(k1 + wahl([0.2, 0.5, 1, 1.5]), 1), g = wahl([100, 150, 200, 400]);
@@ -244,7 +244,7 @@ export const RECHNUNGEN = {
       "Der Großabnehmer zahlt sofort alles, von ihm bleibt keine Forderung.");
   },
 
-  // ---------- Block 6: Strategie ----------
+  // ---------- Strategie ----------
   // Relativer Marktanteil und Feld in der BCG-Matrix (Grenze: 1 und 10 % Wachstum)
   marktanteil() {
     const eigen = wuerfeln(8, 40, 2), rest = wahl([11, 15, 21, 25, 31]), w = wahl([2, 3, 14, 18]), relativ = eigen / rest;
@@ -255,7 +255,7 @@ export const RECHNUNGEN = {
       "Die Grenze beim Wachstum wird in der Aufgabe vorgegeben oder von dir festgelegt. Beim Anteil ist 1 die natürliche Grenze.");
   },
 
-  // ---------- Block 7: Vertiefung ----------
+  // ---------- Vertiefung ----------
   // Produktionsprogramm mit einem Engpass und zwei Produkten
   engpass() {
     const tA = wahl([4, 5, 8]), tB = wahl([10, 12, 15]), rA = wahl([3, 4, 5]), rB = rA + wahl([-1, 1]), dA = tA * rA, dB = tB * rB, kA = wuerfeln(10, 40, 5), kB = wuerfeln(20, 50, 5), maxA = wuerfeln(200, 500, 50), maxB = wuerfeln(100, 300, 50);

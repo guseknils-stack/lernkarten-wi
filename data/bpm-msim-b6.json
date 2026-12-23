@@ -1,856 +1,739 @@
 {
  "nr": 6,
- "titel": "Strategie und Marketing",
- "zeitraum": "11.01. bis 14.01.",
- "kern": "Hier geht es um Modelle mit festen Bausteinen: Matrizen, Listen, Abkürzungen. Rechnen musst du kaum. Fang mit den drei Lernzielen an, die ein 🎯 haben.",
+ "titel": "Kosten- und Leistungsrechnung",
+ "herkunft": "BPM Kapitel 6",
+ "kern": "Hier steckt das meiste Rechnen im BPM-Teil. Die Schemata und Formeln dieses Blocks stehen <b>nicht</b> in der Formelsammlung der Übungsklausur. Ausnahme: zwei Abschreibungsformeln.",
  "lernziele": [
   {
-   "titel": "Verkäufermarkt, Käufermarkt, Marketing-Mix",
-   "liste": "4.1 bis 4.3",
-   "klausur": "BPM-Übungsklausur, Aufgabe 1c",
+   "titel": "Auszahlung, Ausgabe, Aufwand, Kosten",
+   "liste": "6.2 und A.1",
    "verstehen": {
-    "text": "<p>Früher gab es zu wenig Waren, da war Verkaufen leicht: <b>Verkäufermarkt</b>. Heute gibt es von fast allem zu viel, jetzt wählt der Kunde: <b>Käufermarkt</b>. Erst dadurch wurde Marketing wichtig.</p><p>Marketing arbeitet mit vier Hebeln, den <b>4 P</b>. Davor kommt die Frage, wen man überhaupt ansprechen will: <b>STP</b>, also aufteilen, auswählen, sich einen Platz im Kopf des Kunden suchen.</p>",
-    "denkfrage": "Karten für ein ausverkauftes Konzert: Käufer- oder Verkäufermarkt?",
-    "antwort": "Verkäufermarkt. Mehr Leute wollen Karten, als es gibt. Der Veranstalter hat die Macht.",
-    "quelle": "BPM Kap. 4, Folie 130–150"
+    "text": "<p>Die vier Wörter klingen gleich, meinen aber verschiedene Töpfe. Frag immer: <b>Welcher Topf wird kleiner?</b></p><ul><li><b>Auszahlung:</b> Kasse und Bankkonto.</li><li><b>Ausgabe:</b> Geldvermögen, also Kasse plus Forderungen minus Schulden.</li><li><b>Aufwand:</b> das ganze Reinvermögen, also auch Lager und Maschinen.</li><li><b>Kosten:</b> nur das, was der normale Betrieb verbraucht.</li></ul><p>Auf der guten Seite heißen die Partner Einzahlung, Einnahme, Ertrag und Leistung.</p>",
+    "denkfrage": "Du kaufst heute Stahl auf Rechnung. Was ist das heute: Auszahlung, Ausgabe oder Aufwand?",
+    "antwort": "Nur eine <b>Ausgabe</b>. Es fließt noch kein Geld, aber du hast neue Schulden. Aufwand ist es erst, wenn der Stahl verarbeitet wird, denn vorher liegt sein Wert noch im Lager.",
+    "quelle": "BPM Kap. 6, Folie 363–366; MSIM Modul 1, Folie 4–15"
    },
    "karten": [
     {
-     "frage": "Verkäufermarkt und Käufermarkt: Was ist der Unterschied?",
+     "frage": "Welche vier Begriffspaare gibt es, und welcher Topf gehört dazu?",
      "antwort": [
-      "<b>Verkäufermarkt:</b> Nachfrage größer als Angebot, Mangel, Engpass ist die <b>Produktion</b>",
-      "<b>Käufermarkt:</b> Angebot größer als Nachfrage, Überfluss, Engpass ist der <b>Absatz</b>"
+      "<b>Auszahlung / Einzahlung:</b> Kasse und Bank",
+      "<b>Ausgabe / Einnahme:</b> Geldvermögen (mit Forderungen und Schulden)",
+      "<b>Aufwand / Ertrag:</b> Reinvermögen (mit Lager und Anlagen)",
+      "<b>Kosten / Leistung:</b> betriebsnotwendiges Vermögen"
      ],
-     "warum": "Wer knapp ist, hat die Macht: im Mangel der Verkäufer, im Überfluss der Käufer.",
-     "quelle": "BPM Kap. 4, Folie 131",
-     "merke": "Der Name sagt, <b>wer das Sagen hat</b>."
+     "warum": "Jeder Topf enthält den vorigen und etwas dazu. Erst beim letzten wird wieder aussortiert, was nicht zum Betrieb gehört.",
+     "quelle": "BPM Kap. 6, Folie 363–364",
+     "merke": "Von der Kasse ins Lager in die Werkhalle: erst <b>zahlen</b>, dann <b>schulden</b>, dann <b>verbrauchen</b>, dann nur noch <b>was der Betrieb braucht</b>."
     },
     {
-     "frage": "Wie heißen die 4 P und was gehört dazu?",
+     "frage": "Was ist neutraler Aufwand? Nenne die drei Fälle.",
      "antwort": [
-      "<b>Product:</b> Qualität, Marke, Service",
-      "<b>Price:</b> Preis, Rabatte",
-      "<b>Place:</b> Vertriebsweg",
-      "<b>Promotion:</b> Werbung, Kommunikation"
+      "<b>betriebsfremd</b> (sachzielfremd): z. B. eine Spende",
+      "<b>periodenfremd:</b> gehört in ein anderes Jahr, z. B. eine Steuernachzahlung",
+      "<b>außerordentlich:</b> ungewöhnlich, z. B. ein Brandschaden"
      ],
-     "warum": "Alle vier müssen zueinander passen. Eine Luxusuhr beim Discounter funktioniert nicht.",
-     "quelle": "BPM Kap. 4, Folie 134–136"
+     "warum": "Neutraler Aufwand steht in der GuV, aber nicht in der Kostenrechnung. Sonst wäre dein Preis wegen einer Spende plötzlich höher.",
+     "quelle": "BPM Kap. 6, Folie 365–366; Modul 1, Folie 14",
+     "merke": "<b>FPA</b>: <b>f</b>remd, <b>p</b>eriodenfremd, <b>a</b>ußerordentlich."
     },
     {
-     "frage": "Was heißt STP?",
+     "frage": "Grundkosten, Anderskosten, Zusatzkosten: Was ist der Unterschied?",
      "antwort": [
-      "<b>S</b>egmentierung: Markt in ähnliche Gruppen teilen",
-      "<b>T</b>argeting: Gruppen auswählen",
-      "<b>P</b>ositionierung: Wofür sollen wir bei ihnen stehen?"
+      "<b>Grundkosten:</b> gleich hoch wie der Aufwand, z. B. Löhne",
+      "<b>Anderskosten:</b> Aufwand gibt es, aber in anderer Höhe, z. B. kalkulatorische Abschreibung",
+      "<b>Zusatzkosten:</b> gar kein Aufwand, z. B. kalkulatorischer Unternehmerlohn"
      ],
-     "warum": "Erst teilen, dann wählen, dann das Bild formen. Danach kommen die 4 P.",
-     "quelle": "BPM Kap. 4, Folie 135",
-     "merke": "Torte: <b>s</b>chneiden, ein Stück <b>t</b>reffen, <b>P</b>latz auf dem Teller."
-    },
-    {
-     "frage": "Nach welchen Kriterien teilt man Kunden ein?",
-     "antwort": [
-      "<b>Geografisch:</b> Wohnort",
-      "<b>Soziodemografisch:</b> Alter, Einkommen",
-      "<b>Psychografisch:</b> Lebensstil, Werte",
-      "<b>Verhalten:</b> Wie oft wird gekauft?",
-      "<b>Nutzen:</b> Was ist wichtig, z. B. Preis oder Komfort?"
-     ],
-     "warum": "Je weiter unten, desto näher am Kauf, aber desto schwerer zu messen.°",
-     "quelle": "BPM Kap. 4, Folie 138–146",
-     "merke": "<b>Wo, wer, wie denkend, wie kaufend, wozu?</b>"
+     "warum": "Die Kostenrechnung will wahre Kosten zeigen. Arbeitet die Chefin ohne Gehalt, kostet ihre Arbeit trotzdem etwas.",
+     "quelle": "BPM Kap. 6, Folie 366; Modul 1, Folie 14",
+     "merke": "Die Namen sagen es selbst: <b>anders</b> hoch oder <b>zusätzlich</b> dazu."
     }
    ],
    "aufgaben": [
     {
-     "typ": "auswahl",
-     "frage": "<p>Richtig oder falsch: „Ein Verkäufermarkt entsteht, wenn es von allem zu viel gibt.“</p>",
-     "optionen": [
-      [
-       "Falsch",
-       "Genau. Überfluss führt zum Käufermarkt, weil die Kunden wählen können."
-      ],
-      [
-       "Richtig",
-       "Nein. Der Verkäufer hat die Macht, wenn die Ware <b>knapp</b> ist."
-      ]
-     ],
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 131"
-    },
-    {
      "typ": "ordnen",
-     "frage": "<p>Welches Kriterium ist das?</p>",
+     "frage": "<p>Ordne jeden Vorfall zu. Es zählt nur, was in <b>diesem</b> Moment passiert.</p>",
      "gruppen": [
-      "Geografisch",
-      "Soziodemogr.",
-      "Psychografisch",
-      "Verhalten"
+      "nur Auszahlung",
+      "nur Ausgabe",
+      "Aufwand und Kosten",
+      "nur Kosten"
      ],
      "eintraege": [
       [
-       "Leute über 65",
+       "Schrauben auf Rechnung gekauft, sie liegen im Lager",
        1
       ],
       [
-       "Kunden, die jede Woche bestellen",
+       "Rechnung vom letzten Monat überwiesen",
+       0
+      ],
+      [
+       "Schrauben aus dem Lager verbaut",
+       2
+      ],
+      [
+       "Kalkulatorischer Lohn für den Inhaber",
        3
       ],
       [
-       "Umweltbewusste",
-       2
-      ],
-      [
-       "Alle in Baden-Württemberg",
-       0
+       "Kalkulatorische Miete für den eigenen Schuppen",
+       3
       ]
      ],
-     "loesung": "<p>Alter ist soziodemografisch, Werte sind psychografisch.</p>",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 139–146"
+     "loesung": "<p>Kauf auf Rechnung: neue Schulden, also Ausgabe. Überweisung: Geld weg, aber auch Schulden weg, das Geldvermögen bleibt gleich. Verbauen: Das Lager wird kleiner. Kalkulatorisches zahlt niemand, es zählt nur in der Kostenrechnung.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 363–373"
+    },
+    {
+     "typ": "mehrere",
+     "frage": "<p>Was ist <b>neutraler</b> Aufwand?</p>",
+     "optionen": [
+      [
+       "Löhne in der Montage",
+       false
+      ],
+      [
+       "Spende an den Sportverein",
+       true
+      ],
+      [
+       "Strom für die Maschinen",
+       false
+      ],
+      [
+       "Hochwasserschaden in der Halle",
+       true
+      ],
+      [
+       "Nachzahlung für das vorletzte Jahr",
+       true
+      ]
+     ],
+     "loesung": "<p>Spende: betriebsfremd. Hochwasser: außerordentlich. Nachzahlung: periodenfremd. Löhne und Strom gehören zum normalen Betrieb.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 366"
     }
    ]
   },
   {
-   "titel": "Variation, Differenzierung, Diversifikation",
-   "liste": "4.4 und 4.8",
-   "klausur": "BPM-Übungsklausur, Aufgaben 1d und 2b",
+   "titel": "Einzelkosten, Gemeinkosten, fix und variabel",
+   "liste": "6.3 und A.2",
+   "klausur": "BPM-Übungsklausur, Aufgabe 1a",
    "verstehen": {
-    "text": "<p>Ein Hersteller hat einen Laufschuh. Drei Möglichkeiten:</p><ul><li><b>Variation:</b> Der neue Schuh <b>ersetzt</b> den alten. Danach gibt es wieder einen.</li><li><b>Differenzierung:</b> Es kommt eine Version für Regen <b>dazu</b>. Danach gibt es zwei.</li><li><b>Diversifikation:</b> Er verkauft jetzt auch <b>etwas ganz anderes</b>, zum Beispiel Fitnessuhren.</li></ul><p>Frag immer: Bleibt das alte Produkt, und ist das neue verwandt?</p>",
-    "denkfrage": "Welche Gefahr hat die Differenzierung?",
-    "antwort": "<b>Kannibalisierung</b>: Kunden kaufen die neue Version statt der alten. Der Umsatz wandert nur, statt zu wachsen.",
-    "quelle": "BPM Kap. 4, Folie 152–160, 192–195"
+    "text": "<p>Es gibt zwei Fragen, und sie haben nichts miteinander zu tun:</p><ul><li><b>Wem gehören die Kosten?</b> Direkt einem Produkt zurechenbar: <b>Einzelkosten</b>. Nur über einen Schlüssel: <b>Gemeinkosten</b>.</li><li><b>Hängen sie von der Menge ab?</b> Ja: <b>variabel</b>. Nein: <b>fix</b>.</li></ul><p>Trotzdem gibt es eine feste Verbindung: Einzelkosten entstehen nur, wenn du das Produkt baust. Also sind sie immer variabel. Gemeinkosten können beides sein.</p>",
+    "bild": "bm_kosten",
+    "bildtext": "Fixkosten bleiben, variable Kosten wachsen mit der Menge",
+    "denkfrage": "Warum gilt der Satz nicht umgekehrt: „Variable Kosten sind immer Einzelkosten“?",
+    "antwort": "Weil es variable Gemeinkosten gibt. Der Maschinenstrom steigt mit der Menge, lässt sich aber oft keinem einzelnen Produkt direkt zurechnen.",
+    "quelle": "BPM Kap. 6, Folie 374–386; Modul 1, Folie 16–38"
    },
    "karten": [
     {
-     "frage": "Variation, Differenzierung, Diversifikation: Was passiert mit Breite und Tiefe?",
+     "frage": "Sind Einzelkosten immer variabel? Und Gemeinkosten?",
      "antwort": [
-      "<b>Variation:</b> alt wird ersetzt, Breite und Tiefe <b>gleich</b>",
-      "<b>Differenzierung:</b> Variante dazu, <b>Tiefe</b> steigt",
-      "<b>Diversifikation:</b> neue Produktart, <b>Breite</b> steigt"
+      "Einzelkosten: <b>ja, immer variabel</b>",
+      "Gemeinkosten: fix <b>oder</b> variabel"
      ],
-     "warum": "Breite zählt die Produktlinien, Tiefe die Varianten in einer Linie.",
-     "quelle": "BPM Kap. 4, Folie 156, 192–195",
-     "merke": "Varia<b>tion</b> = Rota<b>tion</b> (einer raus, einer rein). Differenzierung geht in die <b>Tiefe</b>. <b>Div</b>ersifikation macht <b>div</b>erse Dinge."
+     "warum": "Kein Produkt, keine Einzelkosten. Miete (fix) und Maschinenstrom (variabel) sind dagegen beide Gemeinkosten.",
+     "quelle": "BPM Kap. 6, Folie 375–377",
+     "merke": "<b>E</b>inzelkosten hängen am <b>E</b>inzelstück. Kein Stück, keine Kosten."
     },
     {
-     "frage": "Warum differenziert man Produkte? Nenne drei Motive.",
+     "frage": "Was sind unechte Gemeinkosten und was sind Sondereinzelkosten?",
      "antwort": [
-      "<b>Neue Kundengruppen</b> erreichen",
-      "Auf <b>geänderte Wünsche</b> reagieren",
-      "Den <b>guten Ruf</b> auf die neue Variante übertragen"
+      "<b>Unechte Gemeinkosten:</b> könnte man dem Produkt zurechnen, ist aber zu mühsam, z. B. Leim oder Schrauben",
+      "<b>Sondereinzelkosten:</b> gehören zu einem Auftrag statt zu einem Stück, z. B. Spezialwerkzeug (Fertigung) oder Zoll (Vertrieb)"
      ],
-     "warum": "Eine bekannte Marke erweitern ist billiger, als eine neue aufzubauen.",
-     "quelle": "BPM Kap. 4, Folie 193–194; BPM-Übungsklausur, Aufgabe 2b",
-     "merke": "<b>Neue Leute, neue Wünsche, alter Ruhm.</b>"
+     "warum": "Beides taucht im Kalkulationsschema wieder auf. Dort musst du wissen, in welche Zeile es kommt.",
+     "quelle": "MSIM Modul 1, Folie 22; BPM Kap. 6, Folie 449–450"
     },
     {
-     "frage": "Vertikale und horizontale Differenzierung?",
+     "frage": "Was ist Fixkostendegression?",
      "antwort": [
-      "<b>Vertikal:</b> andere Qualität und anderer Preis, z. B. Basis und Pro",
-      "<b>Horizontal:</b> andere Eigenschaft bei ähnlichem Preis, z. B. andere Farbe oder Funktion"
+      "Je mehr Stück du baust, desto <b>weniger Fixkosten</b> trägt jedes einzelne",
+      "Rechnung: Fixkosten / Menge"
      ],
-     "warum": "Vertikal wie eine Leiter: besser oder schlechter. Horizontal: einfach anders.",
-     "quelle": "BPM Kap. 4, Folie 193–194"
+     "warum": "Darum ist eine volle Fabrik pro Stück billiger als eine halb leere. Die Summe der Fixkosten bleibt dabei gleich.",
+     "quelle": "BPM Kap. 6, Folie 382–386",
+     "merke": "Pizza teilen, nur mit Kosten: Je mehr Leute, desto kleiner das Stück für jeden."
     },
     {
-     "frage": "Welche Phasen hat der Produktlebenszyklus?",
+     "frage": "Was ist Kostenremanenz?",
      "antwort": [
-      "<b>Einführung</b>",
-      "<b>Wachstum</b>",
-      "<b>Reife</b>",
-      "<b>Sättigung</b>",
-      "<b>Rückgang</b>"
+      "Die Menge sinkt, aber die Kosten <b>sinken nicht gleich mit</b>"
      ],
-     "warum": "Am Anfang kostet ein Produkt mehr, als es bringt. Am meisten verdient man in der Mitte.",
-     "quelle": "BPM Kap. 4, Folie 159",
-     "merke": "<b>E</b>in <b>W</b>al <b>r</b>eist <b>s</b>elten <b>r</b>ückwärts."
+     "warum": "Verträge, Maschinen und Personal wirst du nicht über Nacht los.",
+     "quelle": "MSIM Modul 1, Folie 36–37",
+     "merke": "Remanenz kommt von „zurückbleiben“: Die Kosten <b>bleiben zurück</b>."
     }
    ],
    "aufgaben": [
     {
      "typ": "ordnen",
-     "frage": "<p>Was macht die Firma?</p>",
+     "frage": "<p>Welcher Kostenverlauf ist gemeint? Es geht um die <b>Gesamtkosten</b>.</p>",
      "gruppen": [
-      "Variation",
-      "Differenzierung",
-      "Diversifikation"
+      "proportional",
+      "degressiv",
+      "progressiv",
+      "sprungfix"
      ],
      "eintraege": [
       [
-       "Das neue Modell löst das alte ab, das alte wird nicht mehr verkauft",
+       "Jedes Stück braucht für 3 € Holz",
        0
       ],
       [
-       "Eine Limo bekommt eine zuckerfreie Schwester",
+       "Ab großen Mengen gibt es Rabatt auf das Holz",
        1
       ],
       [
-       "Ein Motorradbauer verkauft jetzt Klaviere",
+       "Am Wochenende kosten Überstunden einen Zuschlag",
        2
       ],
       [
-       "Eine Zahnpasta gibt es jetzt auch für Kinder",
-       1
+       "Für die zweite Schicht kommt eine Meisterin dazu",
+       3
       ]
      ],
-     "loesung": "<p>Ersetzt: Variation. Dazu und verwandt: Differenzierung. Dazu und fremd: Diversifikation.</p>",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 192–195"
+     "loesung": "<p>Proportional: Verdoppelt sich die Menge, verdoppeln sich die Kosten. Degressiv: Sie steigen langsamer. Progressiv: Sie steigen schneller. Sprungfix: Sie bleiben gleich und machen dann eine Stufe.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 379–386"
     },
     {
-     "typ": "offen",
-     "frage": "<p>Was ist Produktdifferenzierung? Gib ein eigenes Beispiel und nenne zwei Motive.</p>",
-     "punkte": 5,
-     "musterloesung": "<p>Zu einem vorhandenen Produkt kommt eine weitere Variante dazu. Das ursprüngliche Produkt bleibt im Angebot, das Programm wird tiefer.</p><p>Beispiel: Ein Fahrradhersteller bietet sein Stadtrad zusätzlich mit Kindersitz-Rahmen an.</p><p>Motive: neue Kundengruppen gewinnen, auf geänderte Wünsche reagieren, das gute Image übertragen.</p>",
-     "raster": [
+     "typ": "mehrere",
+     "frage": "<p>Welche Aussagen stimmen?</p>",
+     "optionen": [
       [
-       "Variante kommt dazu",
-       1
+       "Alle variablen Kosten sind Einzelkosten",
+       false
       ],
       [
-       "Ursprüngliches Produkt bleibt",
-       1
+       "Einzelkosten sind immer variabel",
+       true
       ],
       [
-       "Passendes Beispiel",
-       1
+       "Fixkosten insgesamt sinken, wenn die Menge steigt",
+       false
       ],
       [
-       "Zwei Motive",
-       2
+       "Gemeinkosten können variabel sein",
+       true
+      ],
+      [
+       "Fixkosten pro Stück sinken, wenn die Menge steigt",
+       true
       ]
      ],
-     "quelle": "Aufbau wie BPM-Übungsklausur, Aufgabe 2b, eigene Musterlösung"
-    },
-    {
-     "typ": "reihenfolge",
-     "frage": "<p>Bring die Phasen des Lebenszyklus in die Reihenfolge.</p>",
-     "eintraege": [
-      "Einführung",
-      "Wachstum",
-      "Reife",
-      "Sättigung",
-      "Rückgang"
-     ],
-     "loesung": "<p>Ein Wal reist selten rückwärts.</p>",
-     "quelle": "BPM Kap. 4, Folie 159"
+     "loesung": "<p>Achte auf „pro Stück“ und „insgesamt“. Genau damit werden Richtig-Falsch-Fragen gebaut.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 374–386"
     }
    ]
   },
   {
-   "titel": "BCG-Matrix",
-   "liste": "3.9",
-   "klausur": "BPM-Übungsklausur, Aufgabe 2a",
+   "titel": "Die drei Schritte der Kostenrechnung",
+   "liste": "6.4 und 6.7",
    "verstehen": {
-    "text": "<p>Du hast zehn Produkte und zu wenig Geld für alle. Die BCG-Matrix sortiert sie nach zwei Fragen: <b>Wächst der Markt?</b> Und: <b>Sind wir dort stark?</b></p><p>Dahinter stecken zwei Ideen. Das Marktwachstum kommt aus dem Lebenszyklus. Der Marktanteil kommt aus der Erfahrungskurve: Wer viel verkauft, baut billiger.</p><p>Der Trick ist die Mischung: Die <b>Cash Cows</b> verdienen das Geld, das du in <b>Stars</b> und <b>Question Marks</b> steckst.</p>",
-    "bild": "bm_bcg",
-    "bildtext": "Geld fließt von der Kuh zu Stern und Fragezeichen",
-    "denkfrage": "Eine Firma hat nur Cash Cows. Ist das gut?",
-    "antwort": "Heute ja, morgen nein. Die Kühe geben Milch, aber sie werden älter, und kein Nachwuchs wächst heran.",
-    "quelle": "BPM Kap. 3, Folie 120–121"
+    "text": "<p>Die Kostenrechnung beantwortet drei Fragen nacheinander:</p><ol><li><b>Artenrechnung:</b> Welche Kosten sind angefallen?</li><li><b>Stellenrechnung:</b> Wo im Betrieb sind sie angefallen?</li><li><b>Trägerrechnung:</b> Wofür, also für welches Produkt?</li></ol><p>Einzelkosten überspringen Schritt 2, denn sie kennen ihr Produkt schon. Nur Gemeinkosten brauchen den Umweg über die Kostenstellen.</p>",
+    "denkfrage": "Warum braucht man die Kostenstellen überhaupt?",
+    "antwort": "Weil Gemeinkosten kein Produkt kennen. In der Kostenstelle sieht man, wer sie verursacht hat. Daraus entsteht der Zuschlagssatz, mit dem sie am Ende beim Produkt landen.",
+    "quelle": "BPM Kap. 6, Folie 388–392, 416–429"
    },
    "karten": [
     {
-     "frage": "Was steht an den Achsen der BCG-Matrix?",
+     "frage": "Wie heißen die drei Schritte der Kostenrechnung und ihre Fragen?",
      "antwort": [
-      "Senkrecht: <b>Marktwachstum</b>",
-      "Waagerecht: <b>relativer Marktanteil</b>",
-      "<p class=\"formel\">relativer Marktanteil = eigener Anteil / Anteil des stärksten Konkurrenten</p>"
+      "Kosten<b>arten</b>rechnung: <b>Welche?</b>",
+      "Kosten<b>stellen</b>rechnung: <b>Wo?</b>",
+      "Kosten<b>träger</b>rechnung: <b>Wofür?</b>"
      ],
-     "warum": "Über 1 bist du Marktführer. Unter 1 ist jemand größer als du.",
-     "quelle": "BPM Kap. 3, Folie 120–121",
-     "merke": "Hoch steht, was in die <b>Höhe wächst</b>."
+     "warum": "Erst sammeln, dann im Betrieb verteilen, dann aufs Produkt rechnen.",
+     "quelle": "BPM Kap. 6, Folie 388–391",
+     "merke": "<b>AST</b>: <b>A</b>rten, <b>S</b>tellen, <b>T</b>räger. Und jeder Ast hat drei W: <b>Welche, Wo, Wofür</b>."
     },
     {
-     "frage": "Nenne die vier Felder und was du mit ihnen machst.",
+     "frage": "Was ist der Unterschied zwischen Vor- und Endkostenstelle?",
      "antwort": [
-      "<b>Question Mark</b> (Wachstum hoch, Anteil klein): entscheiden, investieren oder raus",
-      "<b>Star</b> (beides hoch): investieren",
-      "<b>Cash Cow</b> (Wachstum klein, Anteil hoch): melken",
-      "<b>Poor Dog</b> (beides klein): abstoßen, wenn er Verlust macht"
+      "<b>Vorkostenstelle</b> (Hilfskostenstelle): arbeitet für andere Stellen, z. B. Kantine, Reparatur, Strom",
+      "<b>Endkostenstelle</b> (Hauptkostenstelle): ihre Kosten gehen direkt aufs Produkt, z. B. Material, Fertigung, Verwaltung, Vertrieb"
      ],
-     "warum": "Wo der Markt nicht mehr wächst, lohnt es kaum noch, Geld hineinzustecken.",
-     "quelle": "BPM Kap. 3, Folie 120–121",
-     "merke": "Lebenslauf: <b>Fragezeichen</b> wird <b>Stern</b>, wird <b>Kuh</b>, wird <b>Hund</b>."
+     "warum": "Die Kantine baut kein Produkt. Ihre Kosten müssen zuerst zu den Stellen, die dort essen.",
+     "quelle": "BPM Kap. 6, Folie 418–420"
     },
     {
-     "frage": "Welche zwei Konzepte stecken hinter den Achsen?",
+     "frage": "In welchen drei Schritten läuft die Kostenstellenrechnung?",
      "antwort": [
-      "Marktwachstum: <b>Lebenszyklus</b>",
-      "Relativer Marktanteil: <b>Erfahrungskurve</b> (mehr Menge, kleinere Stückkosten)"
+      "1. <b>Primäre</b> Gemeinkosten auf alle Stellen verteilen",
+      "2. <b>Innerbetriebliche Leistungen</b> verrechnen, dann sind die Vorkostenstellen leer",
+      "3. <b>Zuschlagssätze</b> für die Endkostenstellen bilden"
      ],
-     "warum": "Danach wird oft mit „Idee“ oder „Konzept“ gefragt, nicht nur nach den Tieren.",
-     "quelle": "BPM Kap. 3, Folie 120–121; BPM-Übungsklausur, Aufgabe 2a"
+     "warum": "Erst alles hinlegen, dann die Helfer leerräumen, dann den Satz ausrechnen.",
+     "quelle": "BPM Kap. 6, Folie 421–429"
+    },
+    {
+     "frage": "Welche Verfahren der innerbetrieblichen Verrechnung gibt es?",
+     "antwort": [
+      "<b>Einseitig:</b> Block- und Treppenumlage (ungenauer)",
+      "<b>Gegenseitig:</b> Gleichungsverfahren, iteratives Verfahren, Gutschrift-Lastschrift-Verfahren"
+     ],
+     "warum": "Beliefern sich zwei Hilfsstellen gegenseitig, ist nur das Gleichungsverfahren exakt.",
+     "quelle": "BPM Kap. 6, Folie 429",
+     "merke": "Block und Treppe gehen nur <b>in eine Richtung</b>, wie Stufen nach unten."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welcher Schritt der Kostenrechnung ist das?</p>",
+     "gruppen": [
+      "Arten",
+      "Stellen",
+      "Träger"
+     ],
+     "eintraege": [
+      [
+       "Alle Löhne und Mieten des Monats erfassen",
+       0
+      ],
+      [
+       "Die Miete nach Quadratmetern auf Abteilungen verteilen",
+       1
+      ],
+      [
+       "Ausrechnen, was ein Fahrrad kostet",
+       2
+      ],
+      [
+       "Die Kosten der Werkstatt auf Montage und Lager umlegen",
+       1
+      ],
+      [
+       "Den Materialverbrauch bewerten",
+       0
+      ]
+     ],
+     "loesung": "<p>Arten: sammeln. Stellen: im Betrieb verteilen. Träger: aufs Produkt rechnen.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 388–392"
+    }
+   ]
+  },
+  {
+   "titel": "Material bewerten: FIFO, LIFO, Durchschnitt",
+   "liste": "6.5 und B.3",
+   "klausur": "BPM-Übungsklausur, Aufgabe 5, und MSIM-Teilprüfung 2023, Aufgabe 5",
+   "verstehen": {
+    "text": "<p>Du kaufst dasselbe Material zu verschiedenen Preisen. Welcher Preis gilt für das, was du verbrauchst?</p><ul><li><b>FIFO</b> (first in, first out): Das <b>älteste</b> geht zuerst raus.</li><li><b>LIFO</b> (last in, first out): Das <b>neueste</b> geht zuerst raus.</li><li><b>Durchschnitt:</b> Alles wird gemischt, ein Preis für alles. So rechnet das Planspiel TOPSIM.</li></ul><p>Beispiel: 10 kg zu 4 €, danach 10 kg zu 6 €. Du verbrauchst 10 kg. FIFO: 40 €, LIFO: 60 €, Durchschnitt: 50 €.</p>",
+    "bild": "bm_fifo",
+    "bildtext": "FIFO nimmt das Alte zuerst, LIFO das Neue",
+    "denkfrage": "Die Preise steigen. Mit welchem Verfahren sieht dein Gewinn höher aus?",
+    "antwort": "Mit <b>FIFO</b>. Du rechnest den alten, billigen Einkauf ab. Der Verbrauch wirkt günstig, der Gewinn höher. Im Lager liegt das teure Material, also ist auch der Bestand höher bewertet.",
+    "quelle": "BPM Kap. 6, Folie 395–404; TOPSIM-Handbuch, S. 17"
+   },
+   "karten": [
+    {
+     "frage": "FIFO bei <b>steigenden</b> Preisen: Was passiert mit Kosten, Gewinn und Lagerwert?",
+     "antwort": [
+      "Kosten: <b>niedriger</b>",
+      "Gewinn: <b>höher</b>",
+      "Lagerwert: <b>höher</b>",
+      "Bei fallenden Preisen alles umgekehrt"
+     ],
+     "warum": "Das Alte war billig und geht zuerst raus. Das Teure bleibt liegen.",
+     "quelle": "BPM Kap. 6, Folie 402–404",
+     "merke": "Merk dir nur <b>einen</b> Fall und dreh den Rest um: Preise hoch, FIFO, Gewinn hoch."
+    },
+    {
+     "frage": "Mit welchen drei Methoden ermittelt man die verbrauchte Menge?",
+     "antwort": [
+      "<b>Inventur:</b> Anfangsbestand + Zugang − Endbestand",
+      "<b>Fortschreibung:</b> Entnahmescheine zusammenzählen",
+      "<b>Rückrechnung:</b> gebaute Stück × Material je Stück laut Stückliste"
+     ],
+     "warum": "Die Inventur sagt dir nicht, ob etwas gestohlen wurde. Bei der Fortschreibung fällt es auf, wenn du danach nachzählst.",
+     "quelle": "BPM Kap. 6, Folie 395–400",
+     "merke": "Dreimal hinschauen: ins <b>Regal</b>, auf den <b>Zettel</b>, ins <b>Produkt</b>."
+    },
+    {
+     "frage": "Wie rechnet TOPSIM den Lagerwert je Stück?",
+     "antwort": [
+      "(Wert Anfangsbestand + Wert Zugang) / (Menge Anfangsbestand + Menge Zugang)"
+     ],
+     "warum": "Alles in einen Topf, dann teilen. Du brauchst also immer Werte <b>und</b> Mengen.",
+     "quelle": "TOPSIM-Handbuch, S. 17; MSIM-Teilprüfung 2023, Aufgabe 5",
+     "merke": "Nicht die zwei Preise mitteln! Erst <b>Euro</b> zusammenzählen, dann <b>Stück</b>, dann teilen."
     }
    ],
    "aufgaben": [
     {
      "typ": "zufall",
-     "name": "marktanteil",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 120–121"
+     "name": "fifo",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 402–404"
+    },
+    {
+     "typ": "zufall",
+     "name": "lager",
+     "quelle": "Eigene Zahlen, Weg wie TOPSIM-Handbuch, S. 17"
+    }
+   ]
+  },
+  {
+   "titel": "Abschreibungen: vier Verfahren",
+   "liste": "6.6",
+   "klausur": "Formelsammlung der BPM-Übungsklausur",
+   "verstehen": {
+    "text": "<p>Eine Maschine verliert jedes Jahr an Wert. Die Abschreibung verteilt diesen Verlust auf die Jahre. <b>AW</b> ist der Anschaffungswert, <b>RW</b> der Restwert, <b>T</b> die Nutzungsdauer.</p><ul><li><b>Linear:</b> jedes Jahr gleich viel.</li><li><b>Geometrisch-degressiv:</b> immer derselbe <b>Prozentsatz</b> vom Rest. Am Anfang viel, später wenig.</li><li><b>Arithmetisch-degressiv:</b> jedes Jahr derselbe <b>Euro-Betrag weniger</b>.</li><li><b>Nach Leistung:</b> nach Kilometern oder Stunden.</li></ul><p>Linear und geometrisch stehen in der Formelsammlung der Übungsklausur, <b>arithmetisch nicht</b>.</p>",
+    "denkfrage": "Warum schreibt man manche Dinge am Anfang stärker ab?",
+    "antwort": "Weil sie am Anfang am meisten verlieren, zum Beispiel ein neues Auto. Außerdem steigen die Reparaturen mit dem Alter. Zusammen bleiben die Kosten dann über die Jahre ähnlich hoch.",
+    "quelle": "BPM Kap. 6, Folie 405–414"
+   },
+   "karten": [
+    {
+     "frage": "Formel: lineare Abschreibung",
+     "antwort": [
+      "<p class=\"formel\">Abschreibung = (AW − RW) / T</p>"
+     ],
+     "warum": "Verteilt wird nur, was wirklich verloren geht. Deshalb zuerst den Restwert abziehen.",
+     "quelle": "BPM Kap. 6, Folie 410, steht in der Formelsammlung der Übungsklausur"
+    },
+    {
+     "frage": "Formel: arithmetisch-degressive Abschreibung",
+     "antwort": [
+      "<p class=\"formel\">d = 2 · (AW − RW) / (T · (T + 1))</p>",
+      "Abschreibung im ersten Jahr: <b>T · d</b>",
+      "Danach jedes Jahr um d weniger, im letzten Jahr noch 1 · d"
+     ],
+     "warum": "Bei 4 Jahren gibt es 4 + 3 + 2 + 1 = 10 Teile. T · (T + 1) / 2 zählt genau diese Teile.",
+     "quelle": "BPM Kap. 6, Folie 412–413, steht <b>nicht</b> in der Formelsammlung der Übungsklausur",
+     "merke": "Zähl die Jahre rückwärts wie einen Countdown: <b>4, 3, 2, 1</b>. Ein Teil ist d."
+    },
+    {
+     "frage": "Formel: geometrisch-degressive Abschreibung",
+     "antwort": [
+      "<p class=\"formel\">p = 1 − (RW / AW)<sup>1/T</sup></p>",
+      "Abschreibung im Jahr = p · <b>Buchwert vom Jahresanfang</b>"
+     ],
+     "warum": "Der Prozentsatz bleibt gleich, aber der Buchwert schrumpft. Also schrumpft auch der Betrag. Ohne Restwert klappt es nicht, man käme nie auf null.",
+     "quelle": "BPM Kap. 6, Folie 411, steht in der Formelsammlung der Übungsklausur"
+    },
+    {
+     "frage": "Welche vier Fragen klärst du vor jeder Abschreibung?",
+     "antwort": [
+      "Von welchem Wert gehe ich aus?",
+      "Wie lange wird genutzt?",
+      "Was ist es am Ende noch wert?",
+      "Wie verläuft der Wertverlust?"
+     ],
+     "warum": "Fehlt eine Antwort, kannst du nicht rechnen. In der Aufgabe suchst du genau diese vier Angaben.",
+     "quelle": "BPM Kap. 6, Folie 407–409"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "abschreibung",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 410–413"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Woran erkennst du das Verfahren?</p>",
+     "gruppen": [
+      "linear",
+      "geometrisch",
+      "arithmetisch",
+      "Leistung"
+     ],
+     "eintraege": [
+      [
+       "4.000 €, 4.000 €, 4.000 €",
+       0
+      ],
+      [
+       "5.000 €, 4.000 €, 3.200 €",
+       1
+      ],
+      [
+       "6.000 €, 4.500 €, 3.000 €",
+       2
+      ],
+      [
+       "Im Jahr mit vielen Fahrten ist sie höher",
+       3
+      ]
+     ],
+     "loesung": "<p>Gleiche Beträge: linear. Immer mal 0,8: geometrisch. Immer minus 1.500 €: arithmetisch. Nach Nutzung: Leistung.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 410–414"
+    }
+   ]
+  },
+  {
+   "titel": "Zuschlagskalkulation: vom Material zum Preis",
+   "liste": "6.9",
+   "klausur": "BPM-Übungsklausur, Aufgaben 1b, 6 und 7",
+   "verstehen": {
+    "text": "<p>Du baust den Preis wie einen Turm von unten nach oben. Es gibt zwei Säulen, <b>Material</b> und <b>Fertigung</b>. Jede besteht aus Einzelkosten plus Gemeinkosten. Zusammen sind sie die <b>Herstellkosten</b>. Darauf kommen Verwaltung und Vertrieb: Das sind die <b>Selbstkosten</b>. Zum Schluss der Gewinn.</p><p>Der Prozentsatz bezieht sich immer auf etwas Bestimmtes. Das ist die häufigste Fehlerquelle.</p>",
+    "denkfrage": "Warum schlägt man Verwaltung und Vertrieb auf die Herstellkosten auf und nicht auf das Material?",
+    "antwort": "Weil die Verwaltung nichts mit einem bestimmten Material zu tun hat. Die Herstellkosten sind das beste Maß dafür, wie groß ein Auftrag insgesamt ist.",
+    "quelle": "BPM Kap. 6, Folie 445–455"
+   },
+   "karten": [
+    {
+     "frage": "Sag das Kalkulationsschema auf, von oben nach unten.",
+     "antwort": [
+      "Fertigungsmaterial + Materialgemeinkosten (MGK) = <b>Materialkosten</b>",
+      "Fertigungslöhne + Fertigungsgemeinkosten (FGK) + Sondereinzelkosten der Fertigung = <b>Fertigungskosten</b>",
+      "Materialkosten + Fertigungskosten = <b>Herstellkosten</b>",
+      "+ Verwaltung + Vertrieb + Sondereinzelkosten des Vertriebs = <b>Selbstkosten</b>",
+      "+ Gewinn = <b>Preis</b>"
+     ],
+     "warum": "Erst was in der Halle passiert, dann das Büro, dann der Gewinn.",
+     "quelle": "BPM Kap. 6, Folie 450, steht <b>nicht</b> in der Formelsammlung der Übungsklausur",
+     "merke": "<b>M</b>ama <b>F</b>ährt <b>H</b>eute <b>S</b>elbst <b>P</b>izza holen: <b>M</b>aterial, <b>F</b>ertigung, <b>H</b>erstellkosten, <b>S</b>elbstkosten, <b>P</b>reis."
+    },
+    {
+     "frage": "Worauf bezieht sich welcher Zuschlagssatz?",
+     "antwort": [
+      "Materialgemeinkosten: auf das <b>Fertigungsmaterial</b>",
+      "Fertigungsgemeinkosten: auf die <b>Fertigungslöhne</b>",
+      "Verwaltung und Vertrieb: auf die <b>Herstellkosten</b>",
+      "Zuschlagssatz = Gemeinkosten / Bezugsgröße · 100"
+     ],
+     "warum": "Jede Gemeinkostenart hängt sich an das, was sie am ehesten verursacht.",
+     "quelle": "BPM Kap. 6, Folie 449",
+     "merke": "Halle zu Halle, Büro auf <b>alles aus der Halle</b>."
+    },
+    {
+     "frage": "Gehören Sondereinzelkosten des Vertriebs zu den Herstellkosten?",
+     "antwort": [
+      "<b>Nein.</b> Sie kommen erst bei den Selbstkosten dazu",
+      "Sondereinzelkosten der <b>Fertigung</b> gehören dagegen zu den Herstellkosten"
+     ],
+     "warum": "Beim Verpacken und Verzollen ist das Produkt schon hergestellt.",
+     "quelle": "BPM Kap. 6, Folie 449–450",
+     "merke": "Der Zoll kommt, wenn der Laster schon fährt."
+    },
+    {
+     "frage": "Was kritisiert man an der Zuschlagskalkulation?",
+     "antwort": [
+      "Sie tut so, als würden Einzelkosten die Gemeinkosten <b>verursachen</b>",
+      "Teures Material bekommt viele Gemeinkosten, auch wenn es kaum Arbeit macht",
+      "Bei viel Automatisierung werden Lohnzuschläge riesig und ungenau°"
+     ],
+     "warum": "Ein goldener Griff ist nicht mühsamer einzulagern als ein eiserner. Er bekommt aber viel mehr Lagerkosten ab.",
+     "quelle": "BPM Kap. 6, Folie 449–455; BPM-Übungsklausur, Aufgabe 7"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "kalkulation",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 450"
+    },
+    {
+     "typ": "reihenfolge",
+     "frage": "<p>Bring die Zwischensummen in die richtige Reihenfolge.</p>",
+     "eintraege": [
+      "Materialkosten",
+      "Fertigungskosten",
+      "Herstellkosten",
+      "Selbstkosten",
+      "Preis"
+     ],
+     "loesung": "<p>Halle (Material und Fertigung), Summe der Halle, dann mit Büro, dann mit Gewinn.</p>",
+     "quelle": "BPM Kap. 6, Folie 450"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>In welchem Baustein taucht der Posten zuerst auf?</p>",
+     "gruppen": [
+      "Materialkosten",
+      "Fertigungskosten",
+      "erst Selbstkosten"
+     ],
+     "eintraege": [
+      [
+       "Lohn der Schweißerin",
+       1
+      ],
+      [
+       "Gehalt der Buchhalterin",
+       2
+      ],
+      [
+       "Miete für das Rohstofflager",
+       0
+      ],
+      [
+       "Spezialform für einen Auftrag",
+       1
+      ],
+      [
+       "Provision für den Verkäufer",
+       2
+      ],
+      [
+       "Stahlblech",
+       0
+      ]
+     ],
+     "loesung": "<p>Rohstofflager: Materialgemeinkosten. Spezialform: Sondereinzelkosten der Fertigung. Provision: Sondereinzelkosten des Vertriebs.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 449–450"
+    }
+   ]
+  },
+  {
+   "titel": "Betriebsergebnis: Gesamt- und Umsatzkostenverfahren",
+   "liste": "6.10",
+   "verstehen": {
+    "text": "<p>Du baust 100 Stühle, verkaufst aber nur 80. Umsatz gibt es für 80, Kosten für 100. Das passt nicht zusammen. Es gibt zwei Wege, das zu reparieren:</p><ul><li><b>Gesamtkostenverfahren (GKV):</b> alle Kosten lassen, dafür die 20 Stühle im Lager als Leistung dazuzählen.</li><li><b>Umsatzkostenverfahren (UKV):</b> nur die Kosten der 80 verkauften Stühle nehmen.</li></ul><p>Beide Wege liefern <b>dasselbe Ergebnis</b>.</p>",
+    "denkfrage": "Welches Verfahren zeigt dir, welches Produkt den Gewinn bringt?",
+    "antwort": "Das Umsatzkostenverfahren. Dort stehen die Kosten nach Produkten. Beim GKV stehen sie nach Arten, zum Beispiel Material und Löhne.",
+    "quelle": "BPM Kap. 6, Folie 456–465"
+   },
+   "karten": [
+    {
+     "frage": "Formel: Gesamtkostenverfahren",
+     "antwort": [
+      "<p class=\"formel\">Ergebnis = Umsatz + Bestandsmehrung − Bestandsminderung − Gesamtkosten</p>"
+     ],
+     "warum": "Was du ins Lager baust, ist auch eine Leistung. Was du aus dem Lager verkaufst, hast du früher bezahlt.",
+     "quelle": "BPM Kap. 6, Folie 457–461",
+     "merke": "<b>G</b>KV: <b>G</b>anz viele Kosten, also Lager ausgleichen."
+    },
+    {
+     "frage": "Formel: Umsatzkostenverfahren",
+     "antwort": [
+      "<p class=\"formel\">Ergebnis = Umsatz − Selbstkosten der verkauften Produkte</p>"
+     ],
+     "warum": "Das Lager stört hier nicht, weil nur Verkauftes zählt.",
+     "quelle": "BPM Kap. 6, Folie 462–465",
+     "merke": "<b>U</b>KV: nur Kosten vom <b>U</b>msatz."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "gkv",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 457–465"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Zu welchem Verfahren gehört das Merkmal?</p>",
+     "gruppen": [
+      "GKV",
+      "UKV"
+     ],
+     "eintraege": [
+      [
+       "Kosten sind nach Arten gegliedert",
+       0
+      ],
+      [
+       "Bestandsänderungen musst du kennen",
+       0
+      ],
+      [
+       "Zeigt den Erfolg einzelner Produkte",
+       1
+      ],
+      [
+       "Braucht eine Kalkulation je Stück",
+       1
+      ]
+     ],
+     "loesung": "<p>GKV: einfach aus der Buchhaltung, aber ohne Blick auf Produkte. UKV: mehr Vorarbeit, dafür aussagekräftiger.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 457–465"
+    }
+   ]
+  },
+  {
+   "titel": "Deckungsbeitrag und Break-even",
+   "liste": "6.11 und 6.12",
+   "klausur": "BPM-Übungsklausur, Aufgabe 8",
+   "verstehen": {
+    "text": "<p>Von jedem verkauften Stück bleibt nach Abzug der variablen Kosten etwas übrig. Das ist der <b>Deckungsbeitrag</b> je Stück. Er hilft, die Fixkosten zu decken.</p><p>Sind alle Fixkosten gedeckt, bist du am <b>Break-even-Punkt</b>: Gewinn genau null. Ab dem nächsten Stück verdienst du Geld.</p><p>Beispiel: Preis 10 €, variable Kosten 6 €, Fixkosten 2.000 €. Jedes Stück bringt 4 €. Du brauchst 2.000 / 4 = 500 Stück.</p>",
+    "bild": "bm_breakeven",
+    "bildtext": "Wo Umsatz und Kosten sich treffen, ist der Gewinn null",
+    "denkfrage": "Der Preis sinkt von 10 € auf 9 €, also um 10 %. Steigt die Break-even-Menge auch um 10 %?",
+    "antwort": "Nein, viel stärker. Der Deckungsbeitrag fällt von 4 € auf 3 €. Du brauchst 2.000 / 3 = 667 Stück, das sind ein Drittel mehr.",
+    "quelle": "BPM Kap. 6, Folie 466–488"
+   },
+   "karten": [
+    {
+     "frage": "Formel: Deckungsbeitrag je Stück",
+     "antwort": [
+      "<p class=\"formel\">db = p − k<sub>v</sub></p>",
+      "p = Preis, k<sub>v</sub> = variable Kosten je Stück"
+     ],
+     "warum": "Fixkosten kommen hier bewusst nicht vor. Sie fallen sowieso an.",
+     "quelle": "BPM Kap. 6, Folie 467–470"
+    },
+    {
+     "frage": "Formel: Break-even-Menge und Break-even-Umsatz",
+     "antwort": [
+      "<p class=\"formel\">x<sub>b</sub> = K<sub>f</sub> / db</p>",
+      "<p class=\"formel\">U<sub>b</sub> = p · x<sub>b</sub></p>"
+     ],
+     "warum": "Wie oft passt ein Deckungsbeitrag in die Fixkosten? So viele Stück brauchst du.",
+     "quelle": "BPM Kap. 6, Folie 475–480, steht <b>nicht</b> in der Formelsammlung der Übungsklausur",
+     "merke": "Wie beim Sparen: <b>Loch geteilt durch Sparbetrag</b>. Das Loch sind die Fixkosten."
+    },
+    {
+     "frage": "Wie rechnest du mit einem Zielgewinn?",
+     "antwort": [
+      "<p class=\"formel\">x = (K<sub>f</sub> + Zielgewinn) / db</p>"
+     ],
+     "warum": "Der Gewinn wird behandelt wie weitere Fixkosten: Er soll am Ende auch gedeckt sein.",
+     "quelle": "BPM Kap. 6, Folie 481",
+     "merke": "Das Loch wird einfach <b>größer</b>."
+    },
+    {
+     "frage": "Was sind die kurzfristige und die langfristige Preisuntergrenze?",
+     "antwort": [
+      "<b>Kurzfristig:</b> variable Stückkosten",
+      "<b>Langfristig:</b> volle Selbstkosten je Stück"
+     ],
+     "warum": "Kurz hilft jeder Euro über den variablen Kosten, weil die Miete eh läuft. Auf Dauer muss auch die Miete bezahlt werden.",
+     "quelle": "BPM Kap. 6, Folie 455, 469, 475",
+     "merke": "<b>K</b>urz reicht <b>k</b><sub>v</sub>, lang braucht alles."
+    },
+    {
+     "frage": "Welche Annahmen stecken im einfachen Break-even-Modell?",
+     "antwort": [
+      "Nur <b>ein Produkt</b>",
+      "Preis und Kosten sind <b>sicher bekannt</b>",
+      "Alles verläuft <b>als gerade Linie</b>"
+     ],
+     "warum": "Stimmt eine Annahme nicht, ist die Menge nur eine grobe Schätzung. Gut für eine Kritikfrage.",
+     "quelle": "BPM Kap. 6, Folie 474"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "breakeven",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 475–482"
     },
     {
      "typ": "offen",
-     "frage": "<p>Erkläre die BCG-Matrix: Aufbau, Idee und wie man sie anwendet.</p>",
-     "punkte": 6,
-     "musterloesung": "<p><b>Aufbau:</b> Senkrecht steht das Marktwachstum, waagerecht der eigene Marktanteil im Verhältnis zum stärksten Konkurrenten. Es entstehen vier Felder: Question Marks, Stars, Cash Cows, Poor Dogs.</p><p><b>Idee:</b> Produkte haben einen Lebenszyklus, und ein großer Anteil senkt über die Erfahrung die Stückkosten. Das Programm soll ausgewogen sein.</p><p><b>Anwendung:</b> Produkte einordnen und daraus ableiten, wohin das Geld fließt. Cash Cows liefern es, Stars und ausgewählte Question Marks bekommen es, Poor Dogs werden abgestoßen.</p>",
+     "frage": "<p>Erkläre den Begriff Break-even-Punkt. Nenne zwei Fragen, die man damit beantworten kann, und beschreibe, wo er in der Zeichnung liegt.</p>",
+     "punkte": 5,
+     "musterloesung": "<p>Am Break-even-Punkt decken die Erlöse genau alle Kosten, der Gewinn ist null. Vorher macht man Verlust, danach Gewinn.</p><p>Fragen: Wie viel muss ich mindestens verkaufen? Wie viel brauche ich für einen bestimmten Gewinn? Was passiert, wenn der Preis sinkt?</p><p>In der Zeichnung ist er der Schnittpunkt von Umsatzgerade und Gesamtkostengerade. Die Umsatzgerade startet bei null, die Kostengerade bei den Fixkosten.</p>",
      "raster": [
       [
-       "Beide Achsen richtig",
-       2
-      ],
-      [
-       "Vier Felder genannt",
+       "Erlöse = Kosten, Gewinn null",
        1
       ],
       [
-       "Idee: Lebenszyklus, Erfahrung oder Ausgleich",
+       "Zwei sinnvolle Fragen",
+       2
+      ],
+      [
+       "Schnittpunkt von Umsatz und Gesamtkosten",
        1
       ],
       [
-       "Passende Handlung je Feld",
-       2
-      ]
-     ],
-     "quelle": "Aufbau wie BPM-Übungsklausur, Aufgabe 2a, eigene Musterlösung"
-    }
-   ]
-  },
-  {
-   "titel": "Porter und Ansoff",
-   "liste": "3.3 und 3.4",
-   "verstehen": {
-    "text": "<p><b>Porter</b> fragt: <b>Wie gewinnen wir</b> gegen die Konkurrenz? Entweder sind wir die Billigsten, oder wir sind besonders. Und das entweder für alle oder nur für eine Nische.</p><p><b>Ansoff</b> fragt: <b>Wie wachsen wir?</b> Mit altem oder neuem Produkt, auf altem oder neuem Markt. Je mehr neu ist, desto riskanter.</p>",
-    "denkfrage": "Warum ist „billig und besonders zugleich“ schwer?",
-    "antwort": "Besonderes kostet Geld, billig sein heißt sparen. Wer beides halb macht, ist weder die beste noch die günstigste Wahl. Hybride Strategien versuchen es trotzdem, nacheinander oder gleichzeitig.",
-    "quelle": "BPM Kap. 3, Folie 81–93"
-   },
-   "karten": [
-    {
-     "frage": "Welche Wettbewerbsstrategien nennt Porter?",
-     "antwort": [
-      "<b>Kostenführerschaft:</b> für alle, über den Preis",
-      "<b>Qualitätsführerschaft</b> (Differenzierung): für alle, über die Leistung",
-      "<b>Nische:</b> nur ein Teilmarkt, dort mit Kosten- oder Qualitätsfokus"
-     ],
-     "warum": "Zwei Fragen reichen: Preis oder Leistung? Ganzer Markt oder ein Stück?",
-     "quelle": "BPM Kap. 3, Folie 81–87",
-     "merke": "<b>Billig, besonders oder klein und fein.</b>"
-    },
-    {
-     "frage": "Nenne die vier Felder der Ansoff-Matrix.",
-     "antwort": [
-      "altes Produkt, alter Markt: <b>Marktdurchdringung</b>",
-      "neues Produkt, alter Markt: <b>Produktentwicklung</b>",
-      "altes Produkt, neuer Markt: <b>Marktentwicklung</b>",
-      "beides neu: <b>Diversifikation</b>"
-     ],
-     "warum": "Entwickelt wird immer das, was neu ist: Produkt oder Markt.",
-     "quelle": "BPM Kap. 3, Folie 88–93",
-     "merke": "Der Name verrät das <b>Neue</b>: <b>Produkt</b>entwicklung, <b>Markt</b>entwicklung. Alles neu heißt Diversifikation."
-    },
-    {
-     "frage": "Welche drei Arten der Diversifikation gibt es?",
-     "antwort": [
-      "<b>Horizontal:</b> verwandt, gleiche Stufe (Saft zu Limonade)",
-      "<b>Vertikal:</b> Stufe davor oder danach (Bäcker kauft eine Mühle)",
-      "<b>Lateral:</b> kein Zusammenhang (Bäcker verkauft Handys)"
-     ],
-     "warum": "Lateral streut das Risiko am stärksten, aber man kennt sich dort nicht aus.",
-     "quelle": "BPM Kap. 3, Folie 91–93",
-     "merke": "Horizontal = <b>neben</b>an, vertikal = <b>rauf oder runter</b> in der Kette, lateral = <b>ganz woanders</b>."
-    }
-   ],
-   "aufgaben": [
-    {
-     "typ": "ordnen",
-     "frage": "<p>Welches Ansoff-Feld?</p>",
-     "gruppen": [
-      "Durchdringung",
-      "Produktentw.",
-      "Marktentw.",
-      "Diversifik."
-     ],
-     "eintraege": [
-      [
-       "Müslihersteller startet mit dem alten Müsli in Polen",
-       2
-      ],
-      [
-       "Müslihersteller bringt für seine Kunden einen Riegel",
-       1
-      ],
-      [
-       "Müslihersteller macht mehr Werbung für das alte Müsli",
-       0
-      ],
-      [
-       "Müslihersteller eröffnet Hotels für Geschäftsreisende",
-       3
-      ]
-     ],
-     "loesung": "<p>Prüfe zwei Dinge: Ist das Produkt neu? Ist der Markt neu?</p>",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 88–93"
-    },
-    {
-     "typ": "ordnen",
-     "frage": "<p>Welche Strategie nach Porter?</p>",
-     "gruppen": [
-      "Kosten",
-      "Qualität",
-      "Nische"
-     ],
-     "eintraege": [
-      [
-       "Billigflieger mit nur einem Flugzeugtyp",
-       0
-      ],
-      [
-       "Hersteller von Schuhen nur für Kletterer",
-       2
-      ],
-      [
-       "Bekannte Designmarke mit weltweitem Verkauf",
+       "Kostengerade startet bei den Fixkosten",
        1
       ]
      ],
-     "loesung": "<p>Kletterschuhe: nur ein kleiner Teilmarkt, also Nische.</p>",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 81–87"
-    }
-   ]
-  },
-  {
-   "titel": "Umfeld und Firma analysieren: PESTEL, Five Forces, VRIO, SWOT",
-   "liste": "3.6, 3.8 und 3.10",
-   "verstehen": {
-    "text": "<p>Du schaust von außen nach innen:</p><ol><li><b>PESTEL:</b> die große Welt, zum Beispiel Gesetze und Technik.</li><li><b>Five Forces:</b> deine Branche. Wer drückt auf deinen Gewinn?</li><li><b>VRIO:</b> deine eigenen Stärken. Kann man sie nachmachen?</li><li><b>SWOT:</b> alles zusammen auf einer Seite.</li></ol>",
-    "denkfrage": "Ist ein neues Gesetz eine Schwäche oder ein Risiko?",
-    "antwort": "Ein <b>Risiko</b> (Threat) oder eine Chance, denn es kommt von außen. Schwächen sind immer innen, zum Beispiel alte Maschinen.",
-    "quelle": "BPM Kap. 3, Folie 103–125"
-   },
-   "karten": [
-    {
-     "frage": "Wofür steht PESTEL?",
-     "antwort": [
-      "<b>P</b>olitical: Politik",
-      "<b>E</b>conomic: Wirtschaft",
-      "<b>S</b>ocial: Gesellschaft",
-      "<b>T</b>echnical: Technik",
-      "<b>E</b>nvironmental: Umwelt",
-      "<b>L</b>egal: Recht"
-     ],
-     "warum": "Sechs Fächer, damit du beim Blick nach draußen nichts vergisst. Ändern kannst du diese Dinge nicht, nur darauf reagieren.",
-     "quelle": "BPM Kap. 3, Folie 108",
-     "merke": "<b>P</b>eter <b>e</b>rzählt <b>S</b>usi <b>t</b>äglich <b>e</b>inen <b>L</b>acher."
-    },
-    {
-     "frage": "Nenne die fünf Kräfte nach Porter.",
-     "antwort": [
-      "<b>Rivalität</b> in der Branche",
-      "<b>Neue</b> Wettbewerber",
-      "Macht der <b>Kunden</b>",
-      "Macht der <b>Lieferanten</b>",
-      "<b>Ersatzprodukte</b>"
-     ],
-     "warum": "Je stärker die Kräfte, desto weniger Gewinn bleibt in der Branche.",
-     "quelle": "BPM Kap. 3, Folie 109–114",
-     "merke": "Du stehst in der <b>Mitte</b> (Rivalen). Links Lieferanten, rechts Kunden, oben Neue, unten Ersatz."
-    },
-    {
-     "frage": "Wofür steht VRIO?",
-     "antwort": [
-      "<b>V</b>alue: Bringt es etwas?",
-      "<b>R</b>arity: Ist es selten?",
-      "<b>I</b>mitability: Ist es schwer nachzumachen?",
-      "<b>O</b>rganization: Kann die Firma es nutzen?"
-     ],
-     "warum": "Nur vier Mal Ja gibt einen dauerhaften Vorteil. Fehlt etwas, ist der Vorsprung bald weg.",
-     "quelle": "BPM Kap. 3, Folie 117–119",
-     "merke": "<b>Wertvoll, rar, unkopierbar, organisiert.</b>"
-    },
-    {
-     "frage": "SWOT: Was ist innen, was ist außen?",
-     "antwort": [
-      "<b>Innen:</b> Strengths (Stärken), Weaknesses (Schwächen)",
-      "<b>Außen:</b> Opportunities (Chancen), Threats (Risiken)",
-      "Danach <b>kombinieren</b>, z. B. Stärken nutzen, um Chancen zu ergreifen"
-     ],
-     "warum": "Die Liste allein bringt nichts. Erst aus der Kombination entsteht eine Strategie.",
-     "quelle": "BPM Kap. 3, Folie 103–104, 122–125",
-     "merke": "<b>SW</b> = <b>s</b>elbst <b>w</b>irken können. <b>OT</b> = <b>o</b>hne unser <b>T</b>un."
-    }
-   ],
-   "aufgaben": [
-    {
-     "typ": "ordnen",
-     "frage": "<p>SWOT: Wohin gehört der Punkt?</p>",
-     "gruppen": [
-      "Stärke",
-      "Schwäche",
-      "Chance",
-      "Risiko"
-     ],
-     "eintraege": [
-      [
-       "Eigene Patente",
-       0
-      ],
-      [
-       "Neuer Konkurrent aus Asien",
-       3
-      ],
-      [
-       "Alte Software im Lager",
-       1
-      ],
-      [
-       "Nachfrage nach Radwegen wächst",
-       2
-      ],
-      [
-       "Rohstoffpreise steigen weltweit",
-       3
-      ]
-     ],
-     "loesung": "<p>Erst fragen: innen oder außen? Dann: gut oder schlecht?</p>",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 103–104"
-    },
-    {
-     "typ": "ordnen",
-     "frage": "<p>Welche der fünf Kräfte?</p>",
-     "gruppen": [
-      "Rivalität",
-      "Neue",
-      "Kunden",
-      "Lieferanten",
-      "Ersatz"
-     ],
-     "eintraege": [
-      [
-       "Streaming nimmt dem Kino Besucher weg",
-       4
-      ],
-      [
-       "Nur eine Firma verkauft den nötigen Chip",
-       3
-      ],
-      [
-       "Zwei Supermärkte kaufen 80 % der Ware",
-       2
-      ],
-      [
-       "Discounter unterbieten sich jede Woche",
-       0
-      ],
-      [
-       "Ein Onlineriese steigt in die Branche ein",
-       1
-      ]
-     ],
-     "loesung": "<p>Streaming ist kein Kino, erfüllt aber denselben Wunsch: Ersatzprodukt.</p>",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 109–114"
-    }
-   ]
-  },
-  {
-   "titel": "Leitbild, Ziele und Geschäftsmodell",
-   "liste": "2.1 bis 2.4, 3.1 und 3.5",
-   "verstehen": {
-    "text": "<p>Oben steht der Sinn, unten das konkrete Tun: <b>Purpose</b> (warum gibt es uns?), <b>Vision</b> (wo wollen wir hin?), <b>Mission</b> (was tun wir dafür?), <b>Strategie</b> (wie kommen wir dorthin?).</p><p>Ein <b>Geschäftsmodell</b> beantwortet vier W: <b>Wer</b> ist der Kunde, <b>Was</b> bekommt er, <b>Wie</b> stellen wir es her, wie entsteht <b>Wert</b> für uns, also Geld?</p>",
-    "denkfrage": "Was ist ein gutes Beispiel für ein SMARTes Ziel?",
-    "antwort": "„Bis 30. Juni senken wir die Lieferzeit von fünf auf drei Tage.“ Genau, messbar, erreichbar und mit Datum. „Wir wollen schneller werden“ ist es nicht.",
-    "quelle": "BPM Kap. 2, Folie 49–67; BPM Kap. 3, Folie 71–102"
-   },
-   "karten": [
-    {
-     "frage": "Welche vier Fragen beschreiben ein Geschäftsmodell?",
-     "antwort": [
-      "<b>Wer?</b> Zielkunden",
-      "<b>Was?</b> Nutzenversprechen",
-      "<b>Wie?</b> Wertschöpfung",
-      "<b>Wert?</b> Ertragsmechanik, also womit verdienen wir?"
-     ],
-     "warum": "Wer an zwei der vier Stellen etwas ändert, hat meist schon ein neues Geschäftsmodell.°",
-     "quelle": "BPM Kap. 2, Folie 51–58",
-     "merke": "<b>Vier W.</b> Test an einem Beispiel, das du kennst: Wer, was, wie, Wert bei Netflix?"
-    },
-    {
-     "frage": "Nenne die neun Felder des Business Model Canvas.",
-     "antwort": [
-      "Mitte: <b>Nutzenversprechen</b>",
-      "Rechts: <b>Kundengruppen, Kundenbeziehungen, Kanäle</b>",
-      "Links: <b>Partner, Aktivitäten, Ressourcen</b>",
-      "Unten: <b>Kosten, Einnahmen</b>"
-     ],
-     "warum": "Rechts steht der Kunde, links die eigene Werkstatt, unten das Geld.",
-     "quelle": "BPM Kap. 2, Folie 65–67",
-     "merke": "<b>1 + 3 + 3 + 2 = 9.</b> Versprechen, Kunde, Werkstatt, Geld."
-    },
-    {
-     "frage": "Wofür steht SMART?",
-     "antwort": [
-      "<b>S</b>pecific: genau",
-      "<b>M</b>easurable: messbar",
-      "<b>A</b>ttainable: erreichbar",
-      "<b>R</b>ealistic: realistisch",
-      "<b>T</b>imed: mit Datum"
-     ],
-     "warum": "Ohne Zahl und Datum weiß am Ende niemand, ob das Ziel erreicht ist.",
-     "quelle": "BPM Kap. 3, Folie 95"
-    },
-    {
-     "frage": "Purpose, Vision, Mission, Strategie: Welche Frage gehört wozu?",
-     "antwort": [
-      "<b>Purpose:</b> Warum gibt es uns?",
-      "<b>Vision:</b> Wo wollen wir hin?",
-      "<b>Mission:</b> Was tun wir dafür?",
-      "<b>Strategie:</b> Auf welchem Weg?"
-     ],
-     "warum": "Von oben nach unten wird es konkreter.",
-     "quelle": "BPM Kap. 3, Folie 74",
-     "merke": "Reise: <b>Grund, Ziel, Auftrag, Route.</b>"
-    }
-   ],
-   "aufgaben": [
-    {
-     "typ": "ordnen",
-     "frage": "<p>Welche der vier Fragen beantwortet der Satz?</p>",
-     "gruppen": [
-      "Wer",
-      "Was",
-      "Wie",
-      "Wert"
-     ],
-     "eintraege": [
-      [
-       "Familien mit kleinen Kindern",
-       0
-      ],
-      [
-       "Monatliches Abo für 9 €",
-       3
-      ],
-      [
-       "Eigene Lagerhallen und Kuriere",
-       2
-      ],
-      [
-       "Frische Windeln, bevor sie ausgehen",
-       1
-      ]
-     ],
-     "loesung": "<p>Kunde, Versprechen, Herstellung, Einnahmen.</p>",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 2, Folie 51–58"
-    },
-    {
-     "typ": "ordnen",
-     "frage": "<p>Welche Seite im Canvas?</p>",
-     "gruppen": [
-      "Kunde (rechts)",
-      "Werkstatt (links)",
-      "Geld (unten)"
-     ],
-     "eintraege": [
-      [
-       "Vertriebskanäle",
-       0
-      ],
-      [
-       "Schlüsselpartner",
-       1
-      ],
-      [
-       "Einnahmequellen",
-       2
-      ],
-      [
-       "Schlüsselressourcen",
-       1
-      ],
-      [
-       "Kundenbeziehungen",
-       0
-      ],
-      [
-       "Kostenstruktur",
-       2
-      ]
-     ],
-     "loesung": "<p>Das Nutzenversprechen steht in der Mitte und verbindet alles.</p>",
-     "quelle": "BPM Kap. 2, Folie 65"
-    }
-   ]
-  },
-  {
-   "titel": "Innovation und Einführung",
-   "liste": "4.6 und 4.7",
-   "verstehen": {
-    "text": "<p>Neu ist nicht gleich neu. <b>Inkrementell</b> heißt, etwas Bekanntes wird Schritt für Schritt besser. <b>Radikal</b> heißt, es ist wirklich etwas Neues. <b>Disruptiv</b> heißt, das Neue verdrängt nach und nach das Alte, oft aus einer einfachen Ecke heraus.</p><p>Beim Kaufen sind die Menschen verschieden schnell. Rogers teilt sie in fünf Gruppen, von den Mutigen bis zu den Nachzüglern.</p>",
-    "denkfrage": "Warum sollte man bei einem neuen Produkt nicht gleich die breite Masse ansprechen?",
-    "antwort": "Die Mehrheit wartet, bis andere es ausprobiert haben. Erst die Innovatoren und frühen Übernehmer machen es bekannt.",
-    "quelle": "BPM Kap. 4, Folie 174–191"
-   },
-   "karten": [
-    {
-     "frage": "Welche fünf Käufergruppen nennt Rogers, mit Prozenten?",
-     "antwort": [
-      "Innovatoren <b>2,5 %</b>",
-      "Frühe Adopter <b>13,5 %</b>",
-      "Frühe Mehrheit <b>34 %</b>",
-      "Späte Mehrheit <b>34 %</b>",
-      "Nachzügler <b>16 %</b>"
-     ],
-     "warum": "Die Zahlen folgen einer Glockenkurve: außen wenige, in der Mitte viele.",
-     "quelle": "BPM Kap. 4, Folie 183",
-     "merke": "Merk dir <b>34 + 34</b> in der Mitte. Links und rechts bleiben je 16. Links teilst du auf: 2,5 + 13,5."
-    },
-    {
-     "frage": "Pionier oder Folger: Was spricht für was?",
-     "antwort": [
-      "<b>Pionier:</b> Vorsprung, Ruf als Erster, anfangs keine Konkurrenz. Aber hohes Risiko und hohe Kosten",
-      "<b>Folger:</b> lernt aus fremden Fehlern, spart Entwicklung. Aber der beste Platz ist schon weg"
-     ],
-     "warum": "Zwischen den beiden gibt es den schnellen Folger (Fast Follower), der kurz nach dem Pionier startet.",
-     "quelle": "BPM Kap. 4, Folie 186–188"
-    },
-    {
-     "frage": "Was zeigt die S-Kurve einer Technologie?",
-     "antwort": [
-      "Am Anfang <b>langsamer</b> Fortschritt",
-      "Dann geht es <b>steil</b> bergauf",
-      "Am Ende ist sie <b>ausgereizt</b>, dann lohnt der Sprung auf eine neue Technik"
-     ],
-     "warum": "Mehr Geld in eine alte Technik bringt irgendwann kaum noch etwas.",
-     "quelle": "BPM Kap. 4, Folie 174–181",
-     "merke": "Wie Vokabeln lernen: zäh, dann rasant, dann kennst du fast alle."
-    }
-   ],
-   "aufgaben": [
-    {
-     "typ": "reihenfolge",
-     "frage": "<p>Wer kauft zuerst? Sortiere.</p>",
-     "eintraege": [
-      "Innovatoren",
-      "Frühe Adopter",
-      "Frühe Mehrheit",
-      "Späte Mehrheit",
-      "Nachzügler"
-     ],
-     "loesung": "<p>Von mutig nach vorsichtig.</p>",
-     "quelle": "BPM Kap. 4, Folie 183"
-    },
-    {
-     "typ": "ordnen",
-     "frage": "<p>Welche Art von Innovation?</p>",
-     "gruppen": [
-      "inkrementell",
-      "radikal",
-      "disruptiv"
-     ],
-     "eintraege": [
-      [
-       "Der Akku hält eine Stunde länger",
-       0
-      ],
-      [
-       "Das erste Flugzeug",
-       1
-      ],
-      [
-       "Einfache Digitalkameras verdrängen nach und nach den Film",
-       2
-      ]
-     ],
-     "loesung": "<p>Besser: inkrementell. Ganz neu: radikal. Verdrängt das Alte: disruptiv.</p>",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 174–178"
-    }
-   ]
-  },
-  {
-   "titel": "Kommunikation: AIDA, Push und Pull",
-   "liste": "4.16 und 4.17",
-   "verstehen": {
-    "text": "<p>Werbung soll etwas auslösen, und zwar der Reihe nach: erst hinschauen, dann neugierig werden, dann haben wollen, dann kaufen. Das ist <b>AIDA</b>.</p><p><b>Push</b> drückt die Ware über den Händler zum Kunden. <b>Pull</b> spricht den Kunden direkt an, und der verlangt die Ware dann beim Händler.</p>",
-    "denkfrage": "Ein Getränkehersteller zahlt Supermärkten Geld für den Platz an der Kasse. Push oder Pull?",
-    "antwort": "Push. Er überzeugt den Händler, nicht den Kunden.",
-    "quelle": "BPM Kap. 4, Folie 257–280"
-   },
-   "karten": [
-    {
-     "frage": "Wofür steht AIDA?",
-     "antwort": [
-      "<b>A</b>ttention: Aufmerksamkeit",
-      "<b>I</b>nterest: Interesse",
-      "<b>D</b>esire: Verlangen",
-      "<b>A</b>ction: Handlung"
-     ],
-     "warum": "Die Reihenfolge ist fest. Was niemand sieht, kann niemand wollen.",
-     "quelle": "BPM Kap. 4, Folie 266–267",
-     "merke": "Denk an die Oper <b>Aida</b>: Vorhang auf, zuhören, begeistert sein, Karte kaufen."
-    },
-    {
-     "frage": "Push und Pull: Wen spricht der Hersteller an?",
-     "antwort": [
-      "<b>Push:</b> den <b>Handel</b>, z. B. mit Rabatten",
-      "<b>Pull:</b> den <b>Endkunden</b>, z. B. mit Fernsehwerbung"
-     ],
-     "warum": "Meistens macht man beides, damit die Ware auch im Regal steht, wenn der Kunde danach fragt.",
-     "quelle": "BPM Kap. 4, Folie 265",
-     "merke": "Push <b>schiebt</b> ins Regal, Pull <b>zieht</b> aus dem Regal."
-    },
-    {
-     "frage": "In welchen Schritten plant man eine Kampagne?",
-     "antwort": [
-      "1. Ziele und Zielgruppen",
-      "2. Maßnahmen",
-      "3. Kanäle planen",
-      "4. Targeting",
-      "5. Durchführen",
-      "6. Kontrollieren"
-     ],
-     "warum": "Erst wissen, wen man erreichen will, dann Geld ausgeben, dann prüfen.",
-     "quelle": "BPM Kap. 4, Folie 269",
-     "merke": "<b>Wen, was, wo, genau wer, los, hat’s geklappt?</b>"
-    }
-   ],
-   "aufgaben": [
-    {
-     "typ": "reihenfolge",
-     "frage": "<p>Bring AIDA in die richtige Reihenfolge.</p>",
-     "eintraege": [
-      "Aufmerksamkeit",
-      "Interesse",
-      "Verlangen",
-      "Handlung"
-     ],
-     "loesung": "<p>Attention, Interest, Desire, Action.</p>",
-     "quelle": "BPM Kap. 4, Folie 266–267"
-    },
-    {
-     "typ": "ordnen",
-     "frage": "<p>Push oder Pull?</p>",
-     "gruppen": [
-      "Push",
-      "Pull"
-     ],
-     "eintraege": [
-      [
-       "TV-Spot für Schokolade",
-       1
-      ],
-      [
-       "Rabatt für Händler ab 100 Kartons",
-       0
-      ],
-      [
-       "Influencer zeigt den neuen Drink",
-       1
-      ],
-      [
-       "Schulung für das Personal im Elektromarkt",
-       0
-      ]
-     ],
-     "loesung": "<p>Frag: Wer hört die Botschaft, der Händler oder der Kunde?</p>",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 265"
+     "quelle": "Eigene Musterlösung nach BPM Kap. 6, Folie 472–479"
     }
    ]
   }

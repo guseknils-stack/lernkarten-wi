@@ -7,6 +7,7 @@ const DATEIEN = [
   "data/logistik-vl01.json", "data/logistik-vl02.json", "data/logistik-vl03.json", "data/logistik-vl04.json", "data/logistik-vl05.json",
   "data/bpm-msim.json",
   "data/bpm-msim-b1.json", "data/bpm-msim-b2.json", "data/bpm-msim-b3.json", "data/bpm-msim-b4.json", "data/bpm-msim-b5.json", "data/bpm-msim-b6.json", "data/bpm-msim-b7.json",
+  "data/bpm-msim-b8.json", "data/bpm-msim-b9.json",
   "icons/icon-180.png", "icons/icon-192.png", "icons/icon-512.png",
 ];
 
