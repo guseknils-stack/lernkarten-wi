@@ -1,0 +1,405 @@
+{
+ "nr": 3,
+ "titel": "Strategisches Management",
+ "herkunft": "BPM Kapitel 3",
+ "kern": "Hier geht es um Modelle mit festen Bausteinen: Matrizen, Listen, Abkürzungen.",
+ "lernziele": [
+  {
+   "titel": "Leitbild und SMARTe Ziele",
+   "liste": "3.1 und 3.5",
+   "verstehen": {
+    "text": "<p>Oben steht der Sinn, unten das konkrete Tun: <b>Purpose</b> (warum gibt es uns?), <b>Vision</b> (wo wollen wir hin?), <b>Mission</b> (was tun wir dafür?), <b>Strategie</b> (wie kommen wir dorthin?).</p><p>Damit daraus etwas wird, braucht es Ziele, die man nachprüfen kann. Dafür gibt es die Regel <b>SMART</b>.</p>",
+    "denkfrage": "Was ist ein gutes Beispiel für ein SMARTes Ziel?",
+    "antwort": "„Bis 30. Juni senken wir die Lieferzeit von fünf auf drei Tage.“ Genau, messbar, erreichbar und mit Datum. „Wir wollen schneller werden“ ist es nicht.",
+    "quelle": "BPM Kap. 3, Folie 71–102"
+   },
+   "karten": [
+    {
+     "frage": "Purpose, Vision, Mission, Strategie: Welche Frage gehört wozu?",
+     "antwort": [
+      "<b>Purpose:</b> Warum gibt es uns?",
+      "<b>Vision:</b> Wo wollen wir hin?",
+      "<b>Mission:</b> Was tun wir dafür?",
+      "<b>Strategie:</b> Auf welchem Weg?"
+     ],
+     "warum": "Von oben nach unten wird es konkreter.",
+     "quelle": "BPM Kap. 3, Folie 74",
+     "merke": "Reise: <b>Grund, Ziel, Auftrag, Route.</b>"
+    },
+    {
+     "frage": "Wofür steht SMART?",
+     "antwort": [
+      "<b>S</b>pecific: genau",
+      "<b>M</b>easurable: messbar",
+      "<b>A</b>ttainable: erreichbar",
+      "<b>R</b>ealistic: realistisch",
+      "<b>T</b>imed: mit Datum"
+     ],
+     "warum": "Ohne Zahl und Datum weiß am Ende niemand, ob das Ziel erreicht ist.",
+     "quelle": "BPM Kap. 3, Folie 95"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Eine Fahrradwerkstatt schreibt ihr Leitbild. Was ist was?</p>",
+     "gruppen": [
+      "Purpose",
+      "Vision",
+      "Mission",
+      "Strategie"
+     ],
+     "eintraege": [
+      [
+       "In zehn Jahren fährt die halbe Stadt Rad",
+       1
+      ],
+      [
+       "Wir reparieren jedes Rad innerhalb eines Tages",
+       2
+      ],
+      [
+       "Weil saubere Luft allen guttut",
+       0
+      ],
+      [
+       "Wir wachsen über Verträge mit Firmen, die Diensträder haben",
+       3
+      ]
+     ],
+     "loesung": "<p>Grund, Ziel, Auftrag, Route.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 74"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Welches Ziel ist SMART?</p>",
+     "optionen": [
+      [
+       "Bis 31. März gewinnen wir 50 neue Stammkunden.",
+       "Genau. Die Zahl macht es messbar, das Datum legt das Ende fest."
+      ],
+      [
+       "Wir wollen bald viel mehr Kunden haben.",
+       "Nein. Es fehlen eine Zahl und ein Datum."
+      ],
+      [
+       "Bis morgen verdoppeln wir unseren Umsatz.",
+       "Nein. Zahl und Datum sind da, aber es ist nicht realistisch."
+      ]
+     ],
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 95"
+    }
+   ]
+  },
+  {
+   "titel": "Porter und Ansoff",
+   "liste": "3.3 und 3.4",
+   "verstehen": {
+    "text": "<p><b>Porter</b> fragt: <b>Wie gewinnen wir</b> gegen die Konkurrenz? Entweder sind wir die Billigsten, oder wir sind besonders. Und das entweder für alle oder nur für eine Nische.</p><p><b>Ansoff</b> fragt: <b>Wie wachsen wir?</b> Mit altem oder neuem Produkt, auf altem oder neuem Markt. Je mehr neu ist, desto riskanter.</p>",
+    "denkfrage": "Warum ist „billig und besonders zugleich“ schwer?",
+    "antwort": "Besonderes kostet Geld, billig sein heißt sparen. Wer beides halb macht, ist weder die beste noch die günstigste Wahl. Hybride Strategien versuchen es trotzdem, nacheinander oder gleichzeitig.",
+    "quelle": "BPM Kap. 3, Folie 81–93"
+   },
+   "karten": [
+    {
+     "frage": "Welche Wettbewerbsstrategien nennt Porter?",
+     "antwort": [
+      "<b>Kostenführerschaft:</b> für alle, über den Preis",
+      "<b>Qualitätsführerschaft</b> (Differenzierung): für alle, über die Leistung",
+      "<b>Nische:</b> nur ein Teilmarkt, dort mit Kosten- oder Qualitätsfokus"
+     ],
+     "warum": "Zwei Fragen reichen: Preis oder Leistung? Ganzer Markt oder ein Stück?",
+     "quelle": "BPM Kap. 3, Folie 81–87",
+     "merke": "<b>Billig, besonders oder klein und fein.</b>"
+    },
+    {
+     "frage": "Nenne die vier Felder der Ansoff-Matrix.",
+     "antwort": [
+      "altes Produkt, alter Markt: <b>Marktdurchdringung</b>",
+      "neues Produkt, alter Markt: <b>Produktentwicklung</b>",
+      "altes Produkt, neuer Markt: <b>Marktentwicklung</b>",
+      "beides neu: <b>Diversifikation</b>"
+     ],
+     "warum": "Entwickelt wird immer das, was neu ist: Produkt oder Markt.",
+     "quelle": "BPM Kap. 3, Folie 88–93",
+     "merke": "Der Name verrät das <b>Neue</b>: <b>Produkt</b>entwicklung, <b>Markt</b>entwicklung. Alles neu heißt Diversifikation."
+    },
+    {
+     "frage": "Welche drei Arten der Diversifikation gibt es?",
+     "antwort": [
+      "<b>Horizontal:</b> verwandt, gleiche Stufe (Saft zu Limonade)",
+      "<b>Vertikal:</b> Stufe davor oder danach (Bäcker kauft eine Mühle)",
+      "<b>Lateral:</b> kein Zusammenhang (Bäcker verkauft Handys)"
+     ],
+     "warum": "Lateral streut das Risiko am stärksten, aber man kennt sich dort nicht aus.",
+     "quelle": "BPM Kap. 3, Folie 91–93",
+     "merke": "Horizontal = <b>neben</b>an, vertikal = <b>rauf oder runter</b> in der Kette, lateral = <b>ganz woanders</b>."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welches Ansoff-Feld?</p>",
+     "gruppen": [
+      "Durchdringung",
+      "Produktentw.",
+      "Marktentw.",
+      "Diversifik."
+     ],
+     "eintraege": [
+      [
+       "Müslihersteller startet mit dem alten Müsli in Polen",
+       2
+      ],
+      [
+       "Müslihersteller bringt für seine Kunden einen Riegel",
+       1
+      ],
+      [
+       "Müslihersteller macht mehr Werbung für das alte Müsli",
+       0
+      ],
+      [
+       "Müslihersteller eröffnet Hotels für Geschäftsreisende",
+       3
+      ]
+     ],
+     "loesung": "<p>Prüfe zwei Dinge: Ist das Produkt neu? Ist der Markt neu?</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 88–93"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche Strategie nach Porter?</p>",
+     "gruppen": [
+      "Kosten",
+      "Qualität",
+      "Nische"
+     ],
+     "eintraege": [
+      [
+       "Billigflieger mit nur einem Flugzeugtyp",
+       0
+      ],
+      [
+       "Hersteller von Schuhen nur für Kletterer",
+       2
+      ],
+      [
+       "Bekannte Designmarke mit weltweitem Verkauf",
+       1
+      ]
+     ],
+     "loesung": "<p>Kletterschuhe: nur ein kleiner Teilmarkt, also Nische.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 81–87"
+    }
+   ]
+  },
+  {
+   "titel": "Umfeld und Firma analysieren: PESTEL, Five Forces, VRIO, SWOT",
+   "liste": "3.6, 3.8 und 3.10",
+   "verstehen": {
+    "text": "<p>Du schaust von außen nach innen:</p><ol><li><b>PESTEL:</b> die große Welt, zum Beispiel Gesetze und Technik.</li><li><b>Five Forces:</b> deine Branche. Wer drückt auf deinen Gewinn?</li><li><b>VRIO:</b> deine eigenen Stärken. Kann man sie nachmachen?</li><li><b>SWOT:</b> alles zusammen auf einer Seite.</li></ol>",
+    "denkfrage": "Ist ein neues Gesetz eine Schwäche oder ein Risiko?",
+    "antwort": "Ein <b>Risiko</b> (Threat) oder eine Chance, denn es kommt von außen. Schwächen sind immer innen, zum Beispiel alte Maschinen.",
+    "quelle": "BPM Kap. 3, Folie 103–125"
+   },
+   "karten": [
+    {
+     "frage": "Wofür steht PESTEL?",
+     "antwort": [
+      "<b>P</b>olitical: Politik",
+      "<b>E</b>conomic: Wirtschaft",
+      "<b>S</b>ocial: Gesellschaft",
+      "<b>T</b>echnical: Technik",
+      "<b>E</b>nvironmental: Umwelt",
+      "<b>L</b>egal: Recht"
+     ],
+     "warum": "Sechs Fächer, damit du beim Blick nach draußen nichts vergisst. Ändern kannst du diese Dinge nicht, nur darauf reagieren.",
+     "quelle": "BPM Kap. 3, Folie 108",
+     "merke": "<b>P</b>eter <b>e</b>rzählt <b>S</b>usi <b>t</b>äglich <b>e</b>inen <b>L</b>acher."
+    },
+    {
+     "frage": "Nenne die fünf Kräfte nach Porter.",
+     "antwort": [
+      "<b>Rivalität</b> in der Branche",
+      "<b>Neue</b> Wettbewerber",
+      "Macht der <b>Kunden</b>",
+      "Macht der <b>Lieferanten</b>",
+      "<b>Ersatzprodukte</b>"
+     ],
+     "warum": "Je stärker die Kräfte, desto weniger Gewinn bleibt in der Branche.",
+     "quelle": "BPM Kap. 3, Folie 109–114",
+     "merke": "Du stehst in der <b>Mitte</b> (Rivalen). Links Lieferanten, rechts Kunden, oben Neue, unten Ersatz."
+    },
+    {
+     "frage": "Wofür steht VRIO?",
+     "antwort": [
+      "<b>V</b>alue: Bringt es etwas?",
+      "<b>R</b>arity: Ist es selten?",
+      "<b>I</b>mitability: Ist es schwer nachzumachen?",
+      "<b>O</b>rganization: Kann die Firma es nutzen?"
+     ],
+     "warum": "Nur vier Mal Ja gibt einen dauerhaften Vorteil. Fehlt etwas, ist der Vorsprung bald weg.",
+     "quelle": "BPM Kap. 3, Folie 117–119",
+     "merke": "<b>Wertvoll, rar, unkopierbar, organisiert.</b>"
+    },
+    {
+     "frage": "SWOT: Was ist innen, was ist außen?",
+     "antwort": [
+      "<b>Innen:</b> Strengths (Stärken), Weaknesses (Schwächen)",
+      "<b>Außen:</b> Opportunities (Chancen), Threats (Risiken)",
+      "Danach <b>kombinieren</b>, z. B. Stärken nutzen, um Chancen zu ergreifen"
+     ],
+     "warum": "Die Liste allein bringt nichts. Erst aus der Kombination entsteht eine Strategie.",
+     "quelle": "BPM Kap. 3, Folie 103–104, 122–125",
+     "merke": "<b>SW</b> = <b>s</b>elbst <b>w</b>irken können. <b>OT</b> = <b>o</b>hne unser <b>T</b>un."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>SWOT: Wohin gehört der Punkt?</p>",
+     "gruppen": [
+      "Stärke",
+      "Schwäche",
+      "Chance",
+      "Risiko"
+     ],
+     "eintraege": [
+      [
+       "Eigene Patente",
+       0
+      ],
+      [
+       "Neuer Konkurrent aus Asien",
+       3
+      ],
+      [
+       "Alte Software im Lager",
+       1
+      ],
+      [
+       "Nachfrage nach Radwegen wächst",
+       2
+      ],
+      [
+       "Rohstoffpreise steigen weltweit",
+       3
+      ]
+     ],
+     "loesung": "<p>Erst fragen: innen oder außen? Dann: gut oder schlecht?</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 103–104"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche der fünf Kräfte?</p>",
+     "gruppen": [
+      "Rivalität",
+      "Neue",
+      "Kunden",
+      "Lieferanten",
+      "Ersatz"
+     ],
+     "eintraege": [
+      [
+       "Streaming nimmt dem Kino Besucher weg",
+       4
+      ],
+      [
+       "Nur eine Firma verkauft den nötigen Chip",
+       3
+      ],
+      [
+       "Zwei Supermärkte kaufen 80 % der Ware",
+       2
+      ],
+      [
+       "Discounter unterbieten sich jede Woche",
+       0
+      ],
+      [
+       "Ein Onlineriese steigt in die Branche ein",
+       1
+      ]
+     ],
+     "loesung": "<p>Streaming ist kein Kino, erfüllt aber denselben Wunsch: Ersatzprodukt.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 109–114"
+    }
+   ]
+  },
+  {
+   "titel": "BCG-Matrix",
+   "liste": "3.9",
+   "klausur": "BPM-Übungsklausur, Aufgabe 2a",
+   "verstehen": {
+    "text": "<p>Du hast zehn Produkte und zu wenig Geld für alle. Die BCG-Matrix sortiert sie nach zwei Fragen: <b>Wächst der Markt?</b> Und: <b>Sind wir dort stark?</b></p><p>Dahinter stecken zwei Ideen. Das Marktwachstum kommt aus dem Lebenszyklus: Ein Produkt wächst erst und altert dann (genauer in Block 4). Der Marktanteil kommt aus der Erfahrungskurve: Wer viel verkauft, baut billiger.</p><p>Der Trick ist die Mischung: Die <b>Cash Cows</b> verdienen das Geld, das du in <b>Stars</b> und <b>Question Marks</b> steckst.</p>",
+    "bild": "bm_bcg",
+    "bildtext": "Geld fließt von der Kuh zu Stern und Fragezeichen",
+    "denkfrage": "Eine Firma hat nur Cash Cows. Ist das gut?",
+    "antwort": "Heute ja, morgen nein. Die Kühe geben Milch, aber sie werden älter, und kein Nachwuchs wächst heran.",
+    "quelle": "BPM Kap. 3, Folie 120–121"
+   },
+   "karten": [
+    {
+     "frage": "Was steht an den Achsen der BCG-Matrix?",
+     "antwort": [
+      "Senkrecht: <b>Marktwachstum</b>",
+      "Waagerecht: <b>relativer Marktanteil</b>",
+      "<p class=\"formel\">relativer Marktanteil = eigener Anteil / Anteil des stärksten Konkurrenten</p>"
+     ],
+     "warum": "Über 1 bist du Marktführer. Unter 1 ist jemand größer als du.",
+     "quelle": "BPM Kap. 3, Folie 120–121",
+     "merke": "Hoch steht, was in die <b>Höhe wächst</b>."
+    },
+    {
+     "frage": "Nenne die vier Felder und was du mit ihnen machst.",
+     "antwort": [
+      "<b>Question Mark</b> (Wachstum hoch, Anteil klein): entscheiden, investieren oder raus",
+      "<b>Star</b> (beides hoch): investieren",
+      "<b>Cash Cow</b> (Wachstum klein, Anteil hoch): melken",
+      "<b>Poor Dog</b> (beides klein): abstoßen, wenn er Verlust macht"
+     ],
+     "warum": "Wo der Markt nicht mehr wächst, lohnt es kaum noch, Geld hineinzustecken.",
+     "quelle": "BPM Kap. 3, Folie 120–121",
+     "merke": "Lebenslauf: <b>Fragezeichen</b> wird <b>Stern</b>, wird <b>Kuh</b>, wird <b>Hund</b>."
+    },
+    {
+     "frage": "Welche zwei Konzepte stecken hinter den Achsen?",
+     "antwort": [
+      "Marktwachstum: <b>Lebenszyklus</b>",
+      "Relativer Marktanteil: <b>Erfahrungskurve</b> (mehr Menge, kleinere Stückkosten)"
+     ],
+     "warum": "Danach wird oft mit „Idee“ oder „Konzept“ gefragt, nicht nur nach den Tieren.",
+     "quelle": "BPM Kap. 3, Folie 120–121; BPM-Übungsklausur, Aufgabe 2a"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "offen",
+     "frage": "<p>Erkläre die BCG-Matrix: Aufbau, Idee und wie man sie anwendet.</p>",
+     "punkte": 6,
+     "musterloesung": "<p><b>Aufbau:</b> Senkrecht steht das Marktwachstum, waagerecht der eigene Marktanteil im Verhältnis zum stärksten Konkurrenten. Es entstehen vier Felder: Question Marks, Stars, Cash Cows, Poor Dogs.</p><p><b>Idee:</b> Produkte haben einen Lebenszyklus, und ein großer Anteil senkt über die Erfahrung die Stückkosten. Das Programm soll ausgewogen sein.</p><p><b>Anwendung:</b> Produkte einordnen und daraus ableiten, wohin das Geld fließt. Cash Cows liefern es, Stars und ausgewählte Question Marks bekommen es, Poor Dogs werden abgestoßen.</p>",
+     "raster": [
+      [
+       "Beide Achsen richtig",
+       2
+      ],
+      [
+       "Vier Felder genannt",
+       1
+      ],
+      [
+       "Idee: Lebenszyklus, Erfahrung oder Ausgleich",
+       1
+      ],
+      [
+       "Passende Handlung je Feld",
+       2
+      ]
+     ],
+     "quelle": "Aufbau wie BPM-Übungsklausur, Aufgabe 2a, eigene Musterlösung"
+    }
+   ]
+  }
+ ]
+}

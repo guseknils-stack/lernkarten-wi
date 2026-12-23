@@ -1,7 +1,7 @@
 // PaukBär – Aufgabentypen für die Vorlesungen: zuordnen, mehrere richtige, eine richtige, Reihenfolge,
 // rechnen, offene Frage mit Punkten und Tourenplanung.
 // aufgabeZeigen() zeichnet eine Aufgabe in ein Feld der Seite, prüft die Antwort und zeigt die Lösung.
-// Die Texte kommen aus data/logistik-vlNN.json und dürfen HTML enthalten (z. B. <b>), deshalb hier kein esc().
+// Die Texte kommen aus den Dateien unter data/ (z. B. data/logistik-vl01.json) und dürfen HTML enthalten (z. B. <b>), deshalb hier kein esc().
 
 import { zahl, entfernung, tourLaenge, entfernungsTabelle } from "./touren.js";
 

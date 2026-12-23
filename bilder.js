@@ -1,4 +1,4 @@
-// PaukBär – einfache, selbst gezeichnete Bilder (SVG) zu den Logistik-Begriffen.
+// PaukBär – einfache, selbst gezeichnete Bilder (SVG) zu den Begriffen und Lernzielen.
 // Jedes Bild zeigt nur die wichtigsten Merkmale, an denen man den Gegenstand erkennt
 // (z. B. Gitterwände bei der GiBo, Schiebeplane beim Curtainsider). Keine Fotos: keine Bildrechte-Probleme
 // und sehr wenig Rechenleistung. In den Kartendaten steht im Feld "bild" der Name aus BILDER.
@@ -33,6 +33,9 @@ const fahrerhaus = (x, y) => `<path d="M${x} ${y + 40} V${y + 8} Q${x} ${y} ${x 
 // Behälter (KLT) von vorne, mit Griffmulde
 const kltVorne = (x, y, b = 40, h = 22, farbe = BLAU) => `<rect x="${x}" y="${y}" width="${b}" height="${h}" rx="2" fill="${farbe}" stroke="${LINIE}"/>
   <rect x="${x + b / 2 - 7}" y="${y + 4}" width="14" height="4" rx="2" fill="#1d4f8c"/>`;
+
+// Achsenkreuz für Diagramme, unten links bei (32, 92)
+const achsen = (hoch, rechts) => `<path d="M32 8 V92 H188" fill="none" stroke="${LINIE}" stroke-width="2"/>${text(20, 16, hoch, 10)}${text(172, 106, rechts, 9)}`;
 
 // ---------- Die Bilder ----------
 export const BILDER = {
@@ -359,6 +362,50 @@ export const BILDER = {
     return `${pfeil(43, 74, 20, 36, BLAU)}${pfeil(28, 32, 50, 70, BLAU)}${pfeil(54, 70, 72, 32, BLAU)}${pfeil(80, 36, 59, 76, BLAU)}${punkt(50, 80, "L", ORANGE)}${punkt(22, 27, "i")}${punkt(78, 27, "j")}
       ${pfeil(144, 72, 126, 36, GRUEN)}${pfeil(132, 27, 167, 27, GRUEN)}${pfeil(175, 36, 157, 72, GRUEN)}${punkt(150, 80, "L", ORANGE)}${punkt(122, 27, "i")}${punkt(178, 27, "j")}
       <path d="M100 14 V94" stroke="${GRAU}" stroke-dasharray="3 3"/>${text(50, 106, "jeder einzeln", 9)}${text(150, 106, "zusammen: kürzer", 9)}`;
+  },
+
+  // ---------- Bilder zu BPM / MSIM, alle selbst entworfen ----------
+  // Fixkosten als Sockel, darauf die variablen Kosten
+  bm_kosten: () => `<rect x="32" y="66" width="150" height="26" fill="#cfdcec"/><path d="M32 66 L182 22 V66 Z" fill="#f6d9c2"/>${achsen("€", "Menge")}
+    <path d="M32 66 H182" stroke="${BLAU}" stroke-width="2.5"/><path d="M32 66 L182 22" stroke="${ORANGE}" stroke-width="2.5"/>
+    ${text(107, 83, "fix: immer gleich", 9, BLAU)}${text(144, 57, "variabel", 9, "#a85312")}${text(88, 34, "Gesamtkosten", 9)}`,
+
+  // FIFO und LIFO als Stapel: unten liegt das Alte
+  bm_fifo: () => {
+    const stapel = (x, dunkel) => ["alt 4 €", "alt 4 €", "neu 6 €", "neu 6 €"].map((t, i) =>
+      `<rect x="${x}" y="${80 - i * 17}" width="50" height="15" rx="2" fill="${dunkel(i) ? ORANGE : HELLGRAU}" stroke="${LINIE}"/>${text(x + 25, 91 - i * 17, t, 8.5)}`).join("");
+    return `${stapel(16, (i) => i < 2)}${pfeil(68, 80, 90, 80, ORANGE)}${text(41, 18, "FIFO", 11)}${stapel(112, (i) => i > 1)}${pfeil(164, 46, 186, 46, ORANGE)}${text(137, 18, "LIFO", 11)}
+      ${text(100, 111, "orange = wird verbraucht", 9)}`;
+  },
+
+  // Break-even: Umsatz startet bei null, Kosten starten bei den Fixkosten (Schnittpunkt bei x = 107, y = 51)
+  bm_breakeven: () => `<path d="M32 92 L107 51 L32 71.5 Z" fill="#f6cfcf"/><path d="M107 51 L180 11 L180 31 Z" fill="#cfe9d8"/>${achsen("€", "")}
+    <path d="M32 71.5 L180 31" stroke="${ROT}" stroke-width="2.5"/><path d="M32 92 L180 11" stroke="${GRUEN}" stroke-width="2.5"/><path d="M107 51 V92" stroke="${LINIE}" stroke-dasharray="3 3"/><circle cx="107" cy="51" r="4.5" fill="${LINIE}"/>
+    ${text(90, 38, "Break-even", 9.5)}${text(180, 116, "Menge", 9)}${text(74, 104, "← Verlust", 9, ROT)}${text(131, 104, "Gewinn →", 9, "#1f6e3f")}${text(140, 20, "Umsatz", 8.5, "#1f6e3f")}${text(162, 47, "Kosten", 8.5, ROT)}`,
+
+  // Zeitstrahl: Zahlungen werden auf heute abgezinst und dabei kleiner
+  bm_zins: () => {
+    const saeule = (x, h, farbe, t) => `<rect x="${x - 10}" y="${78 - h}" width="20" height="${h}" fill="${farbe}"/>${text(x, 92, t, 9)}`;
+    return `<path d="M18 78 H190" stroke="${LINIE}" stroke-width="2"/><rect x="20" y="78" width="20" height="30" fill="${ROT}"/>${text(70, 108, "Anschaffung", 8.5, ROT)}
+      ${saeule(80, 22, GRUEN, "Jahr 1")}${saeule(125, 22, GRUEN, "Jahr 2")}${saeule(170, 22, GRUEN, "Jahr 3")}<rect x="20" y="58" width="20" height="20" fill="#8ccaa3" stroke="#fff"/><rect x="20" y="40" width="20" height="18" fill="#a9d8bb" stroke="#fff"/><rect x="20" y="24" width="20" height="16" fill="#c6e6d1" stroke="#fff"/>
+      <path d="M170 52 Q105 10 46 30" fill="none" stroke="${ORANGE}" stroke-width="2"/>${pfeil(50, 28, 43, 32, ORANGE)}${text(112, 14, "abzinsen: teilen durch (1 + i) hoch t", 8, "#a85312")}${text(30, 18, "heute", 9)}`;
+  },
+
+  // Cournot: p = 100 - x, Grenzumsatz = 100 - 2x, Grenzkosten 20 -> Menge 40, Preis 60 (1 Einheit = 1,4 bzw. 0,8 Punkte)
+  bm_cournot: () => `${achsen("€", "Menge")}<path d="M32 12 L172 92" stroke="${BLAU}" stroke-width="2.5"/><path d="M32 12 L102 92" stroke="${GRUEN}" stroke-width="2.5"/><path d="M32 76 H182" stroke="${ROT}" stroke-width="2.5"/>
+    <path d="M88 76 V44 M88 76 V92 M88 44 H32" stroke="${LINIE}" stroke-dasharray="3 3"/><circle cx="88" cy="76" r="3.5" fill="${LINIE}"/><circle cx="88" cy="44" r="4.5" fill="${ORANGE}" stroke="${LINIE}"/>
+    ${text(126, 42, "Cournot-Punkt", 9)}${text(150, 67, "Preis p", 8.5, BLAU)}${text(53, 62, "U′", 10, "#1f6e3f")}${text(174, 86, "K′", 10, ROT)}${text(88, 102, "40", 9)}${text(22, 47, "60", 9)}`,
+
+  // Bilanz als Konto: links Vermögen, rechts Herkunft des Kapitals
+  bm_bilanz: () => `<path d="M10 24 H190 M100 24 V108" stroke="${LINIE}" stroke-width="2"/>${text(55, 18, "Aktiva: Verwendung", 9)}${text(145, 18, "Passiva: Herkunft", 9)}
+    <rect x="14" y="30" width="82" height="44" fill="#cfdcec"/><rect x="14" y="76" width="82" height="30" fill="#e3ecf6"/><rect x="104" y="30" width="82" height="34" fill="#cfe9d8"/><rect x="104" y="66" width="82" height="40" fill="#f6d9c2"/>
+    ${text(55, 49, "Anlagevermögen", 9)}${text(55, 62, "Halle, Maschinen", 7.5)}${text(55, 90, "Umlaufvermögen", 9)}${text(55, 101, "Lager, Kasse", 7.5)}${text(145, 46, "Eigenkapital", 9)}${text(145, 58, "wächst mit Gewinn", 7.5)}${text(145, 83, "Fremdkapital", 9)}${text(145, 96, "Kredite, Rückstellungen", 7)}`,
+
+  // BCG-Matrix mit Geldfluss von der Cash Cow weg
+  bm_bcg: () => {
+    const feld = (x, y, f, t, u) => `<rect x="${x}" y="${y}" width="74" height="40" fill="${f}" stroke="${LINIE}"/>${text(x + 37, y + 18, t, 9.5)}${text(x + 37, y + 31, u, 8)}`;
+    return `${feld(34, 8, "#fbe9b7", "Question Mark", "auswählen")}${feld(112, 8, "#cfe9d8", "Star", "investieren")}${feld(34, 56, "#f0d3d3", "Poor Dog", "abstoßen")}${feld(112, 56, "#cfdcec", "Cash Cow", "melken")}
+      ${pfeil(175, 58, 175, 42, ORANGE)}${pfeil(118, 62, 102, 45, ORANGE)}${text(110, 112, "relativer Marktanteil →", 8.5)}${text(20, 52, "Marktwachstum →", 8.5, LINIE, 'transform="rotate(-90 20 52)"')}`;
   },
 };
 

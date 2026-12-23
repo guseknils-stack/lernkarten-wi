@@ -1,0 +1,195 @@
+{
+ "nr": 1,
+ "titel": "Grundlagen der BWL",
+ "herkunft": "BPM Kapitel 1",
+ "kern": "Die Grundbegriffe und Kennzahlen, auf denen alles andere aufbaut. Die Formeln für die Renditen stehen in der Formelsammlung der Übungsklausur. Auswendig brauchst du, was EBIT heißt, und die Liquidität.",
+ "lernziele": [
+  {
+   "titel": "Grundbegriffe der BWL",
+   "liste": "1.4 bis 1.6",
+   "verstehen": {
+    "text": "<p>Drei Wortpaare werden ständig verwechselt:</p><ul><li><b>Maximumprinzip:</b> Das Budget ist fest, hol das Meiste heraus. <b>Minimumprinzip:</b> Das Ziel ist fest, nimm so wenig wie möglich.</li><li><b>Effektiv:</b> Du arbeitest am richtigen Ziel. <b>Effizient:</b> Du verschwendest dabei nichts.</li><li><b>Bedürfnis:</b> Dir fehlt etwas. <b>Bedarf:</b> Du hast auch das Geld dafür. <b>Nachfrage:</b> Du willst es wirklich kaufen.</li></ul>",
+    "denkfrage": "Eine Firma baut Faxgeräte extrem schnell und billig, aber keiner will sie. Effektiv oder effizient?",
+    "antwort": "Effizient, aber nicht effektiv. Sie macht das Falsche sehr gut.",
+    "quelle": "BPM Kap. 1, Folie 30–33"
+   },
+   "karten": [
+    {
+     "frage": "Maximumprinzip und Minimumprinzip: Was ist jeweils fest vorgegeben?",
+     "antwort": [
+      "<b>Maximum:</b> Der <b>Einsatz</b> ist fest, das Ergebnis soll möglichst groß werden",
+      "<b>Minimum:</b> Das <b>Ergebnis</b> ist fest, der Einsatz soll möglichst klein werden"
+     ],
+     "warum": "Beides gleichzeitig geht nicht. „Mit möglichst wenig möglichst viel“ ist keine lösbare Aufgabe.",
+     "quelle": "BPM Kap. 1, Folie 30",
+     "merke": "Der Name sagt, was du <b>drehst</b>: Ergebnis hoch = Maximum, Einsatz runter = Minimum."
+    },
+    {
+     "frage": "Bedürfnis, Bedarf, Nachfrage: Was kommt jeweils dazu?",
+     "antwort": [
+      "<b>Bedürfnis:</b> Gefühl, dass etwas fehlt",
+      "+ Kaufkraft = <b>Bedarf</b>",
+      "+ Kaufentschluss = <b>Nachfrage</b>"
+     ],
+     "warum": "Für eine Firma zählt erst die Nachfrage. Vom Wunsch allein verkauft sie nichts.",
+     "quelle": "BPM Kap. 1, Folie 31–32",
+     "merke": "<b>Wollen, können, tun.</b>"
+    },
+    {
+     "frage": "Effektivität oder Effizienz?",
+     "antwort": [
+      "<b>Effektivität:</b> die richtigen Dinge tun",
+      "<b>Effizienz:</b> die Dinge richtig tun"
+     ],
+     "warum": "Zuerst effektiv, dann effizient. Schnell in die falsche Richtung bringt nichts.",
+     "quelle": "BPM Kap. 1, Folie 33",
+     "merke": "Effekt<b>iv</b> hat einen Effekt = Z<b>i</b>el. Effi<b>zi</b>enz = weniger ver<b>z</b>ettelt."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Maximum- oder Minimumprinzip?</p>",
+     "gruppen": [
+      "Maximum",
+      "Minimum"
+     ],
+     "eintraege": [
+      [
+       "Mit 20 Litern Benzin möglichst weit fahren",
+       0
+      ],
+      [
+       "500 Stühle mit möglichst wenig Holz bauen",
+       1
+      ],
+      [
+       "Mit 10.000 € Werbung möglichst viele Kunden erreichen",
+       0
+      ],
+      [
+       "Die Note 2,0 mit möglichst wenigen Lernstunden schaffen",
+       1
+      ]
+     ],
+     "loesung": "<p>Frag dich: Welche Zahl steht fest? Ist es der Einsatz, gilt das Maximumprinzip.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 1, Folie 30"
+    }
+   ]
+  },
+  {
+   "titel": "Produktivität, Wirtschaftlichkeit, Liquidität",
+   "liste": "1.8 und 1.10",
+   "verstehen": {
+    "text": "<p>Drei Fragen an eine Firma:</p><ul><li><b>Produktivität:</b> Wie viel <b>Menge</b> kommt aus einer Menge Einsatz? Zum Beispiel Stück pro Stunde.</li><li><b>Wirtschaftlichkeit:</b> Lohnt es sich in <b>Euro</b>? Über 1 ist gut.</li><li><b>Liquidität:</b> Kann sie ihre Rechnungen <b>jetzt</b> bezahlen?</li></ul><p>Eine Firma kann sehr produktiv sein und trotzdem Verlust machen, wenn das Produkt zu billig ist. Und sie kann Gewinn machen und trotzdem pleitegehen, wenn das Geld zu spät kommt.</p>",
+    "denkfrage": "Welche Kennzahl ist im Notfall die wichtigste?",
+    "antwort": "Die Liquidität. Wer seine Rechnungen nicht bezahlen kann, ist zahlungsunfähig, auch wenn die Bücher Gewinn zeigen.",
+    "quelle": "BPM Kap. 1, Folie 38–45"
+   },
+   "karten": [
+    {
+     "frage": "Formeln: Produktivität und Wirtschaftlichkeit",
+     "antwort": [
+      "<p class=\"formel\">Produktivität = Menge raus / Menge rein</p>",
+      "<p class=\"formel\">Wirtschaftlichkeit = Euro raus / Euro rein</p>"
+     ],
+     "warum": "Produktivität hat Einheiten wie Stück pro Stunde. Wirtschaftlichkeit ist eine reine Zahl, über 1 ist es wirtschaftlich.",
+     "quelle": "BPM Kap. 1, Folie 38–41",
+     "merke": "Produktivität <b>zählt</b>, Wirtschaftlichkeit <b>bezahlt</b>."
+    },
+    {
+     "frage": "Formeln: Liquidität 1. Grades, 2. Grades und Working Capital",
+     "antwort": [
+      "<p class=\"formel\">1. Grad = liquide Mittel / kurzfristiges Fremdkapital</p>",
+      "<p class=\"formel\">2. Grad = (liquide Mittel + kurzfristige Forderungen) / kurzfristiges Fremdkapital</p>",
+      "<p class=\"formel\">Working Capital = Umlaufvermögen − kurzfristige Verbindlichkeiten</p>"
+     ],
+     "warum": "Der 2. Grad sollte über 100 % liegen. Dann reicht das Geld, sobald die Kunden gezahlt haben.",
+     "quelle": "BPM Kap. 1, Folie 45, steht <b>nicht</b> in der Formelsammlung der Übungsklausur",
+     "merke": "1. Grad: Was habe <b>ich</b>? 2. Grad: Was haben ich und <b>meine Kunden</b> für mich?"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "auswahl",
+     "frage": "<p>Eine Bäckerei schafft doppelt so viele Brote pro Stunde wie die Konkurrenz, verkauft sie aber unter den Kosten. Was stimmt?</p>",
+     "optionen": [
+      [
+       "Hohe Produktivität, schlechte Wirtschaftlichkeit",
+       "Genau. Die Menge stimmt, die Euro nicht."
+      ],
+      [
+       "Hohe Wirtschaftlichkeit, schlechte Produktivität",
+       "Andersherum. Wirtschaftlich wäre es nur, wenn der Erlös höher ist als die Kosten."
+      ],
+      [
+       "Beides ist gut",
+       "Nein. Unter Kosten verkaufen ergibt eine Wirtschaftlichkeit unter 1."
+      ]
+     ],
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 1, Folie 39–41"
+    }
+   ]
+  },
+  {
+   "titel": "EBIT, EBITDA und die fünf Renditen",
+   "liste": "1.9",
+   "klausur": "Formelsammlung der BPM-Übungsklausur und MSIM-Teilprüfung 2023, Aufgabe 3",
+   "verstehen": {
+    "text": "<p>Gewinn ist nicht gleich Gewinn. Du startest beim Jahresüberschuss und rechnest Schritt für Schritt Dinge wieder dazu:</p><ul><li>+ Steuern = <b>EBT</b></li><li>+ Zinsen = <b>EBIT</b></li><li>+ Abschreibungen = <b>EBITDA</b></li></ul><p>Eine Rendite teilt den Gewinn durch das, was eingesetzt wurde. <b>Oben und unten müssen zusammenpassen.</b> Das ganze Kapital gehört auch der Bank, also nimmst du den Gewinn vor Zinsen.</p>",
+    "denkfrage": "Warum steht bei der Eigenkapitalrendite der Jahresüberschuss oben, bei der Gesamtkapitalrendite aber das EBIT?",
+    "antwort": "Den Eigentümern gehört, was nach Zinsen und Steuern übrig bleibt. Das gesamte Kapital verdient dagegen auch die Zinsen für die Bank. Deshalb darf man sie dort nicht abziehen.",
+    "quelle": "BPM Kap. 1, Folie 42–46"
+   },
+   "karten": [
+    {
+     "frage": "Wie kommst du vom Jahresüberschuss zum EBITDA?",
+     "antwort": [
+      "Jahresüberschuss + Steuern = <b>EBT</b>",
+      "+ Zinsen = <b>EBIT</b>",
+      "+ Abschreibungen = <b>EBITDA</b>"
+     ],
+     "warum": "Jeder Buchstabe mehr heißt: noch etwas ist nicht abgezogen. Also wird die Zahl größer.",
+     "quelle": "BPM Kap. 1, Folie 44, steht <b>nicht</b> in der Formelsammlung der Übungsklausur",
+     "merke": "Lies es als Wort: <b>E</b>arnings <b>B</b>efore <b>I</b>nterest (Zinsen), <b>T</b>axes (Steuern), <b>D</b>epreciation und <b>A</b>mortization (Abschreibungen)."
+    },
+    {
+     "frage": "Welche Renditen gibt es, und was steht unten im Bruch?",
+     "antwort": [
+      "<b>ROE:</b> Eigenkapital",
+      "<b>ROA:</b> Gesamtkapital",
+      "<b>ROI:</b> investiertes Kapital, z. B. eines Projekts",
+      "<b>ROCE:</b> betriebsnotwendiges Kapital",
+      "<b>ROS:</b> Umsatz"
+     ],
+     "warum": "Die Formeln stehen in der Sammlung. Du musst nur wissen, welche zur Frage passt.",
+     "quelle": "BPM Kap. 1, Folie 43",
+     "merke": "Der letzte Teil verrät den Nenner: <b>E</b>quity, <b>A</b>ssets, <b>I</b>nvestment, <b>C</b>apital <b>E</b>mployed, <b>S</b>ales."
+    },
+    {
+     "frage": "Umsatzrendite: BPM und Planspiel rechnen verschieden. Wie?",
+     "antwort": [
+      "<b>BPM:</b> EBT / Umsatz (teils auch EBIT)",
+      "<b>MSIM, Planspiel:</b> Betriebsergebnis / Umsatz"
+     ],
+     "warum": "Schreib in der Klausur deine Formel immer hin. Dann sieht man, welchen Gewinn du genommen hast.",
+     "quelle": "BPM Kap. 1, Folie 43; MSIM-Teilprüfung 2023, Aufgabe 3"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "reihenfolge",
+     "frage": "<p>Sortiere von der kleinsten zur größten Zahl. Alle Posten sind positiv.</p>",
+     "eintraege": [
+      "Jahresüberschuss",
+      "EBT",
+      "EBIT",
+      "EBITDA"
+     ],
+     "loesung": "<p>Bei jedem Schritt kommt etwas wieder dazu: Steuern, Zinsen, Abschreibungen.</p>",
+     "quelle": "BPM Kap. 1, Folie 44"
+    }
+   ]
+  }
+ ]
+}

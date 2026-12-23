@@ -2,7 +2,7 @@
 // Enthält: Speicher (Lernfortschritt auf dem Gerät), Lernzeit, Bär-Zustand, allgemeine Ansichten
 // (Startseite, Trainingskalender) und die Navigation.
 // Die Fächer stehen in eigenen Dateien und bekommen die Werkzeuge von hier (siehe "anbinden" unten):
-// Logistik-Klausur in vorlesungen.js, Python in python.js.
+// Klausurfächer (Logistik, BPM / MSIM) in vorlesungen.js, Python in python.js.
 
 import { baerSVG } from "./bear.js";
 import { pythonEinrichten, pythonSeite } from "./python.js";
@@ -98,11 +98,12 @@ let FAECHER = [];
 const FACHDATEN = {};
 async function fachLaden(id) {
   if (FACHDATEN[id]) return FACHDATEN[id];
-  const f = FAECHER.find((x) => x.id === id);
-  const daten = await (await fetch(f.datei)).json();
+  const daten = await (await fetch(fachInfo(id).datei)).json();
   FACHDATEN[id] = daten;
   return daten;
 }
+// Eintrag eines Fachs aus data/faecher.json
+const fachInfo = (id) => FAECHER.find((f) => f.id === id);
 const kartenSchluessel = (fach, nr) => `${fach}:${nr}`;
 
 // Antwort verbuchen: richtig = eine Stufe höher (max. 3), falsch = eine Stufe runter
@@ -154,8 +155,9 @@ const kurztestPaketeGruen = () => KURZTEST_PAKETE.filter(([von, bis]) => {
 
 // Berechnet den Zustand des Bären: Fortschritt, Stimmung und Serie aus dem Trainingsverlauf,
 // Brille und Goldkette aus den geschafften Lernzielen der Klausur (oder früher verdient im Kurztest).
-// ziele = { geschafft, gesamt } aus vorlesungen.js
-function baerZustand(ziele) {
+// zieleJeFach = Liste aus { geschafft, gesamt }, je Klausurfach ein Eintrag (aus vorlesungen.js)
+// Brille und Kette gibt es, sobald EIN Fach weit genug ist. So geht nichts verloren, wenn ein neues Fach dazukommt.
+function baerZustand(zieleJeFach) {
   const t = heute();
   const verlauf = trainingsVerlauf();
   const fortschritt = verlauf.length ? verlauf[verlauf.length - 1].stand : 0;
@@ -169,8 +171,10 @@ function baerZustand(ziele) {
   let serie = 0;
   if (letzter && pause <= 1) { for (let d = letzter; trainiert(d); d = plusTage(d, -1)) serie++; }
   const kurztest = kurztestPaketeGruen();
-  const brille = ziele.geschafft >= ziele.gesamt / 2 || kurztest >= KURZTEST_PAKETE.length / 2;
-  const kette = ziele.geschafft === ziele.gesamt || kurztest === KURZTEST_PAKETE.length;
+  const summe = (was) => zieleJeFach.reduce((s, z) => s + z[was], 0);
+  const ziele = { geschafft: summe("geschafft"), gesamt: summe("gesamt") };
+  const brille = zieleJeFach.some((z) => z.geschafft >= z.gesamt / 2) || kurztest >= KURZTEST_PAKETE.length / 2;
+  const kette = zieleJeFach.some((z) => z.geschafft === z.gesamt) || kurztest === KURZTEST_PAKETE.length;
   // Für die Zeichnung: Fortschritt 0–22 auf Muskelstufe 0–10 umrechnen
   const muskeln = Math.max(0, fortschritt) * 10 / FORTSCHRITT_MAX;
   return { fortschritt, muskeln, stimmung, serie, pause, brille, kette, ziele, heuteTrainiert: trainiert(t) };
@@ -200,7 +204,7 @@ function countdownText(datum) {
 }
 
 async function startseite() {
-  const z = baerZustand(await lernzieleGeschafft());
+  const z = baerZustand(await lernzieleGeschafft(FAECHER.filter((f) => f.kuerzel).map((f) => f.id)));
   const ziel = Math.min(100, Math.round((lernMinuten(heute()) / TAGESZIEL_MINUTEN) * 100));
   zeige(`
     <div class="kopf"><h1>PaukBär</h1></div>
@@ -236,7 +240,7 @@ function iosHinweis() {
 
 // Jedes Fach hat seine eigene Startseite in einer eigenen Datei
 function fachSeite(id) {
-  return id === "python" ? pythonSeite() : vorlesungSeite();
+  return id === "python" ? pythonSeite() : fachInfo(id)?.kuerzel ? vorlesungSeite(id) : startseite();
 }
 
 // ---------- Trainingskalender ----------
@@ -305,14 +309,17 @@ function kalender() {
 // python.js bekommt Zugriff auf Speicher und Anzeige, damit nicht alles doppelt programmiert werden muss.
 pythonEinrichten({ S, esc, mischen, zeige, kopf, verbuchen, speichern, tageszielText });
 
-// ---------- Logistik-Vorlesungen anbinden ----------
+// ---------- Klausurfächer anbinden ----------
 // Gleiches Prinzip wie bei Python: vorlesungen.js benutzt Speicher und Anzeige von hier.
-vorlesungenEinrichten({ S, esc, mischen, zeige, kopf, verbuchen, speichern, fachLaden, heute, tageZwischen, countdownText, fachInfo: (id) => FAECHER.find((f) => f.id === id) });
+vorlesungenEinrichten({ S, esc, mischen, zeige, kopf, verbuchen, speichern, fachLaden, heute, tageZwischen, countdownText, fachInfo });
 
 // ---------- Navigation ----------
 function route() {
   const [seite, a, b, c] = (location.hash.slice(1) || "start").split("/");
-  ({ start: startseite, py: () => pythonSeite(a, b, c), vl: () => vorlesungSeite(a, b, c), fach: () => fachSeite(a), kalender }[seite] || startseite)();
+  // Klausurfächer haben ihr Kürzel als Adresse, z. B. #vl/... für Logistik und #bm/... für BPM / MSIM
+  const klausurfach = FAECHER.find((f) => f.kuerzel === seite);
+  if (klausurfach) return vorlesungSeite(klausurfach.id, a, b, c);
+  ({ start: startseite, py: () => pythonSeite(a, b, c), fach: () => fachSeite(a), kalender }[seite] || startseite)();
 }
 $app.addEventListener("click", (e) => {
   const z = e.target.closest("[data-los]");

@@ -140,6 +140,7 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 .antwort ul, .lerntext ul, .lerntext ol, .schwer ul { padding-left: 20px; margin: 8px 0; }
 .antwort li, .lerntext li, .schwer li { margin-bottom: 6px; }
 .warum { background: var(--akzent-hell); border-radius: 10px; padding: 10px 12px; margin: 10px 0; }
+.merke { border-left: 4px solid var(--gold); padding: 4px 0 4px 12px; margin: 10px 0; }
 .formel { background: var(--bg); border-radius: 10px; padding: 10px 12px; font-weight: 650; }
 .schwer[hidden], .suchgruppe[hidden] { display: none; }
 

@@ -1,0 +1,20 @@
+{
+ "id": "bpm-msim",
+ "titel": "BPM / MSIM",
+ "einheit": "Block",
+ "name": "Block",
+ "buchstaben": true,
+ "suchbeispiel": "Break-even",
+ "hinweis": "Hier ist nur der Teil, den du <b>auswendig</b> können musst: Begriffe, Formeln, Schemata. Rechnen übst du extra. Die Reihenfolge folgt den Unterlagen: erst BPM Kapitel 1 bis 6, dann MSIM Teil A bis C.",
+ "vorlesungen": [
+  "data/bpm-msim-b1.json",
+  "data/bpm-msim-b2.json",
+  "data/bpm-msim-b3.json",
+  "data/bpm-msim-b4.json",
+  "data/bpm-msim-b5.json",
+  "data/bpm-msim-b6.json",
+  "data/bpm-msim-b7.json",
+  "data/bpm-msim-b8.json",
+  "data/bpm-msim-b9.json"
+ ]
+}

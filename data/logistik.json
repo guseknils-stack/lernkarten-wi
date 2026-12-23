@@ -1,6 +1,9 @@
 {
  "id": "logistik",
  "titel": "Logistik",
+ "einheit": "VL",
+ "name": "Vorlesung",
+ "suchbeispiel": "Incoterms",
  "vorlesungen": [
   "data/logistik-vl01.json",
   "data/logistik-vl02.json",

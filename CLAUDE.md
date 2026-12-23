@@ -19,16 +19,17 @@ Nils ist Programmier-Einsteiger. Der Code muss für ihn und für andere nachvoll
 - `index.html`: Grundgerüst der Seite
 - `app.js`: Grundlogik (Speicher, Lernzeit, Bär-Zustand, Startseite, Trainingskalender, Navigation)
 - `python.js`: Python-Bereich (Module, Üben, Tests, Tagesmix, Nachschlagen)
-- `vorlesungen.js`: Fach Logistik mit den Vorlesungen für die Klausur (Startseite des Fachs, Lernziele, Lernrunde, Wiederholen, Nachschlagen)
+- `vorlesungen.js`: alle Klausurfächer, zurzeit Logistik und BPM / MSIM (Startseite des Fachs, Lernziele, Lernrunde, Wiederholen, Nachschlagen)
 - `aufgaben.js`: Aufgabentypen der Vorlesungen (zuordnen, rechnen, offene Frage, Tour …)
-- `touren.js`: Rechenaufgaben mit Zufallszahlen und Tourenverfahren
+- `touren.js`: Rechenaufgaben mit Zufallszahlen und Tourenverfahren (Logistik)
 - `bear.js`: zeichnet den Bären als SVG
 - `bilder.js`: gezeichnete Bilder zu den Begriffen (SVG)
 - `style.css`: Design
 - `sw.js`: Offline-Funktion (Service Worker)
-- `data/faecher.json`: Liste der Fächer; `data/python.json`: Python-Fragen; `data/logistik.json`: Liste der Vorlesungen; `data/logistik-vlNN.json`: eine Vorlesung
+- `data/faecher.json`: Liste der Fächer; `data/python.json`: Python-Fragen; `data/logistik.json`: Liste der Vorlesungen; `data/logistik-vlNN.json`: eine Vorlesung; `data/bpm-msim.json` und `data/bpm-msim-bN.json`: dasselbe für BPM / MSIM
 - `werkzeuge/python_fragen.py`: erzeugt `data/python.json` aus `werkzeuge/inhalte_*.py` und prüft jede Code-Frage durch Ausführen. Python-Fragen nie direkt in der JSON ändern, sondern in `inhalte_*.py` und das Skript neu laufen lassen.
 
-## Vorlesungen (Logistik-Klausur)
-- Die Seite ist öffentlich. In `data/logistik-vlNN.json` kommen nur selbst formulierte Texte, eigene Zahlen und eigene Bilder, keine Foliengrafiken und kein wörtlicher Folientext.
-- Neue Karten und Aufgaben immer hinten an die Liste anhängen, nie dazwischen und nichts umsortieren. Der gespeicherte Lernfortschritt hängt an der Position.
+## Klausurfächer (Logistik, BPM / MSIM)
+- BPM / MSIM enthält nur Stoff zum Auswendiglernen, keine Rechenaufgaben. Die macht Nils getrennt.
+- Die Seite ist öffentlich. In `data/logistik-vlNN.json` und `data/bpm-msim-bN.json` kommen nur selbst formulierte Texte, eigene Zahlen und eigene Bilder, keine Foliengrafiken und kein wörtlicher Folientext.
+- Neue Karten und Aufgaben immer hinten an die Liste anhängen, nie dazwischen und nichts umsortieren. Der gespeicherte Lernfortschritt hängt an der Position. Aus demselben Grund das `kuerzel` in `data/faecher.json` nie ändern.

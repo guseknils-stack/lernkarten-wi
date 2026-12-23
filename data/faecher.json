@@ -1,5 +1,6 @@
 [
- {"id": "logistik", "titel": "Logistik", "symbol": "🚛", "pruefung": "Klausur", "testdatum": "2027-01-29", "datei": "data/logistik.json"},
+ {"id": "bpm-msim", "kuerzel": "bm", "titel": "BPM / MSIM", "symbol": "📊", "pruefung": "Klausur", "testdatum": "2027-01-21", "datei": "data/bpm-msim.json"},
+ {"id": "logistik", "kuerzel": "vl", "titel": "Logistik", "symbol": "🚛", "pruefung": "Klausur", "testdatum": "2027-01-29", "datei": "data/logistik.json"},
  {"id": "python", "titel": "Python-Grundlagen", "symbol": "🐍", "hinweis": "Fit bleiben: Code lesen, Fehler finden", "datei": "data/python.json"},
  {"id": "frei", "titel": "Weiteres Fach", "symbol": "➕", "bald": true, "hinweis": "Platz für dein nächstes Fach"}
 ]

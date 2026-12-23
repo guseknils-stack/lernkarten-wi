@@ -1,0 +1,113 @@
+{
+ "nr": 2,
+ "titel": "Geschäftsmodelle",
+ "herkunft": "BPM Kapitel 2",
+ "kern": "Ein kurzer Block mit zwei Modellen: vier Fragen und neun Felder.",
+ "lernziele": [
+  {
+   "titel": "Geschäftsmodell und Canvas",
+   "liste": "2.1 bis 2.4",
+   "verstehen": {
+    "text": "<p>Ein <b>Geschäftsmodell</b> beantwortet vier W: <b>Wer</b> ist der Kunde, <b>Was</b> bekommt er, <b>Wie</b> stellen wir es her, wie entsteht <b>Wert</b> für uns, also Geld?</p><p>Der <b>Canvas</b> ist dieselbe Idee auf einem Blatt, nur genauer: neun Felder statt vier Fragen.</p>",
+    "denkfrage": "Eine Bäckerei liefert ihre Brötchen jetzt im Abo nach Hause. Welche der vier Fragen beantwortet sie neu?",
+    "antwort": "Vor allem <b>Wie</b> (Lieferung statt Theke) und <b>Wert</b> (monatlicher Betrag statt Einzelkauf). Das Brötchen selbst ist gleich geblieben.",
+    "quelle": "BPM Kap. 2, Folie 49–67"
+   },
+   "karten": [
+    {
+     "frage": "Welche vier Fragen beschreiben ein Geschäftsmodell?",
+     "antwort": [
+      "<b>Wer?</b> Zielkunden",
+      "<b>Was?</b> Nutzenversprechen",
+      "<b>Wie?</b> Wertschöpfung",
+      "<b>Wert?</b> Ertragsmechanik, also womit verdienen wir?"
+     ],
+     "warum": "Wer an zwei der vier Stellen etwas ändert, hat meist schon ein neues Geschäftsmodell.°",
+     "quelle": "BPM Kap. 2, Folie 51–58",
+     "merke": "<b>Vier W.</b> Test an einem Beispiel, das du kennst: Wer, was, wie, Wert bei Netflix?"
+    },
+    {
+     "frage": "Nenne die neun Felder des Business Model Canvas.",
+     "antwort": [
+      "Mitte: <b>Nutzenversprechen</b>",
+      "Rechts: <b>Kundengruppen, Kundenbeziehungen, Kanäle</b>",
+      "Links: <b>Partner, Aktivitäten, Ressourcen</b>",
+      "Unten: <b>Kosten, Einnahmen</b>"
+     ],
+     "warum": "Rechts steht der Kunde, links die eigene Werkstatt, unten das Geld.",
+     "quelle": "BPM Kap. 2, Folie 65–67",
+     "merke": "<b>1 + 3 + 3 + 2 = 9.</b> Versprechen, Kunde, Werkstatt, Geld."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche der vier Fragen beantwortet der Satz?</p>",
+     "gruppen": [
+      "Wer",
+      "Was",
+      "Wie",
+      "Wert"
+     ],
+     "eintraege": [
+      [
+       "Familien mit kleinen Kindern",
+       0
+      ],
+      [
+       "Monatliches Abo für 9 €",
+       3
+      ],
+      [
+       "Eigene Lagerhallen und Kuriere",
+       2
+      ],
+      [
+       "Frische Windeln, bevor sie ausgehen",
+       1
+      ]
+     ],
+     "loesung": "<p>Kunde, Versprechen, Herstellung, Einnahmen.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 2, Folie 51–58"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche Seite im Canvas?</p>",
+     "gruppen": [
+      "Kunde (rechts)",
+      "Werkstatt (links)",
+      "Geld (unten)"
+     ],
+     "eintraege": [
+      [
+       "Vertriebskanäle",
+       0
+      ],
+      [
+       "Schlüsselpartner",
+       1
+      ],
+      [
+       "Einnahmequellen",
+       2
+      ],
+      [
+       "Schlüsselressourcen",
+       1
+      ],
+      [
+       "Kundenbeziehungen",
+       0
+      ],
+      [
+       "Kostenstruktur",
+       2
+      ]
+     ],
+     "loesung": "<p>Das Nutzenversprechen steht in der Mitte und verbindet alles.</p>",
+     "quelle": "BPM Kap. 2, Folie 65"
+    }
+   ]
+  }
+ ]
+}
