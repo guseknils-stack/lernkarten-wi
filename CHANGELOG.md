@@ -6,7 +6,7 @@ Neueste Änderungen stehen oben.
 - Neue Datei `python.js`: eigener Python-Bereich mit 9 Modulen wie eine Vorlesung (Modulziele, Lernkarten, Üben mit Erklärung, Modultest, „Sie wissen jetzt …“). Das nächste Modul wird erst freigeschaltet, wenn der Modultest bestanden ist (8 von 10). Danach Abschlusstest mit 30 Fragen.
 - Zum Fitbleiben: „Tagesmix“ (10 Fragen, unsichere zuerst) und „Fehler-Training“. Jede richtige Python-Antwort zählt fürs tägliche Trainingsziel des Bären.
 - Fragearten: Was gibt der Code aus?, Was passiert? (welcher Fehler), Finde den Fehler, Fehlermeldung verstehen, Welcher Code passt?, Wissen und „Schreib den Code“-Karten. Fragen aus Nils' Kurs sind mit „aus deinem Kurs“ markiert.
-- Neue Datei `data/python.json` (199 Fragen, 54 Lernkarten, 75 Vokabeln). Sie wird mit `werkzeuge/python_fragen.py` aus `werkzeuge/inhalte_1-3.py` und `werkzeuge/vokabeln.py` erzeugt. Das Skript führt jede Code-Frage in Python aus und nimmt die echte Ausgabe als richtige Antwort, damit keine falsche Lösung in die App kommt.
+- Neue Datei `data/python.json` (199 Fragen, 54 Lernkarten, 77 Vokabeln). Sie wird mit `werkzeuge/python_fragen.py` aus `werkzeuge/inhalte_1-3.py` und `werkzeuge/vokabeln.py` erzeugt. Das Skript führt jede Code-Frage in Python aus und nimmt die echte Ausgabe als richtige Antwort, damit keine falsche Lösung in die App kommt.
 - Neue Seite „Nachschlagen“: Python-Vokabelliste mit Suche und Filter.
 - `app.js`: Python-Bereich angebunden (`pythonEinrichten`, Adressen `#py/...`), Fächer ohne Testdatum zeigen ihren Hinweis statt „Test am …“. `data/faecher.json`: Python ist kein Platzhalter mehr.
 - `style.css`: Code-Blöcke, Code-Antworten, Filter-Knöpfe. `sw.js`: `python.js` und `data/python.json` offline speichern, Cache-Version auf v15.
