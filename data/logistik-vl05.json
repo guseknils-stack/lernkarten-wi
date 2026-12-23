@@ -1,0 +1,294 @@
+{
+ "nr": 5,
+ "titel": "Planung von Distributionsnetzen",
+ "kern": "Lange Tabellen mit Strecken und Mengen kann niemand im Kopf auswerten. VL 5 gibt dir zwei Bilder, um Probleme zu sehen, und drei Verfahren, um eine gute Rundfahrt zu finden. Hier zählt nur das Können: Nimm Papier und Taschenrechner dazu.",
+ "lernziele": [
+  {
+   "titel": "Sankey-Diagramm",
+   "stufe": "Anwendung",
+   "verstehen": {
+    "text": "<p>Ein Sankey-Diagramm zeigt, was in einen Knoten hinein- und wieder hinausfließt. <b>Je breiter der Pfeil, desto größer der Fluss.</b></p><ol><li>Höhe des Knotens wählen, z. B. 10 cm.</li><li>Alle Zuflüsse sortieren und addieren.</li><li>Maßstab bilden: Wie viele Paletten sind 1 cm?</li><li>Jede Menge durch den Maßstab teilen, das ist die Pfeilbreite.</li><li>Mit den Abflüssen genauso.</li></ol>",
+    "bild": "vl_sankey",
+    "bildtext": "Je breiter der Pfeil, desto größer die Menge",
+    "denkfrage": "Zuflüsse und Abflüsse müssen am Knoten gleich hoch sein. Was hast du falsch gemacht, wenn sie es nicht sind?",
+    "antwort": "Du hast dich verrechnet, einen Fluss vergessen oder zwei Maßstäbe benutzt. Diese Kontrolle kostet dich in der Klausur nur Sekunden.°",
+    "quelle": "VL 5, Folie 8, 9, 12, 13"
+   },
+   "karten": [
+    {
+     "frage": "Was zeigt die Pfeilbreite im Sankey-Diagramm, und was zeigt das Diagramm nicht?",
+     "antwort": ["Breite proportional zu <b>Menge, Wert oder Anzahl der Transporte</b>", "Die <b>räumliche Anordnung</b> wird vernachlässigt"],
+     "warum": "Es ist ein Bild vom Fluss, keine Landkarte. Entfernungen siehst du erst im D-I-Diagramm.",
+     "quelle": "VL 5, Folie 8"
+    },
+    {
+     "frage": "Wie rechnest du eine Menge in eine Pfeilbreite um?",
+     "antwort": [
+      "Maßstab = Gesamtmenge / Höhe des Knotens",
+      "Pfeilbreite = Menge / Maßstab",
+      "Beispiel: 30.000 Paletten auf 10 cm, also 1 cm = 3.000 Paletten"
+     ],
+     "warum": "Der ganze Knoten steht für 100 %. Jeder Pfeil bekommt seinen Anteil.",
+     "quelle": "VL 5, Folie 9; Formel selbst abgeleitet°"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "sankey",
+     "quelle": "Eigene Aufgabe mit Zufallszahlen, Rechenweg nach VL 5, Folie 8, 9"
+    },
+    {
+     "typ": "offen",
+     "punkte": 6,
+     "frage": "<p>Zeichne auf Papier das Sankey-Diagramm nach <b>Wert</b>. Der Knoten ist das Zentrallager Kassel, 10 cm hoch.</p><div class=\"zwei\"><div><h4>Zuflüsse in T€</h4><p>Adler 2.400, Brandt 400, Conrad 1.600, Dietz 2.000, Ebert 1.200, Falk 400</p></div><div><h4>Abflüsse in T€</h4><p>Leipzig 1.200, Hamburg 2.800, Kiel 400, Köln 1.600, München 2.000</p></div></div>",
+     "musterloesung": "<p>Beide Seiten ergeben <b>8.000 T€</b>. Maßstab: 1 cm = 800 T€.</p><div class=\"zwei\"><div><h4>Zuflüsse, sortiert</h4><p>Adler 3,0 cm<br>Dietz 2,5 cm<br>Conrad 2,0 cm<br>Ebert 1,5 cm<br>Brandt 0,5 cm<br>Falk 0,5 cm</p></div><div><h4>Abflüsse, sortiert</h4><p>Hamburg 3,5 cm<br>München 2,5 cm<br>Köln 2,0 cm<br>Leipzig 1,5 cm<br>Kiel 0,5 cm</p></div></div><p>Kontrolle: Beide Seiten ergeben zusammen 10 cm. Nach Menge statt nach Wert kann das Bild ganz anders aussehen. Lies deshalb genau, welche Größe verlangt ist.</p>",
+     "raster": [
+      ["Summe 8.000 T€ auf beiden Seiten", 1],
+      ["Maßstab 1 cm = 800 T€", 1],
+      ["Breiten der Zuflüsse richtig", 1],
+      ["Breiten der Abflüsse richtig", 1],
+      ["Der Größe nach sortiert", 1],
+      ["Alle Pfeile mit Name und Wert beschriftet", 1]
+     ],
+     "quelle": "Eigene Aufgabe, Vorgehen nach VL 5, Folie 8, 9"
+    }
+   ]
+  },
+  {
+   "titel": "D-I-Diagramm",
+   "stufe": "Anwendung",
+   "verstehen": {
+    "text": "<p>D steht für Distanz, I für Intensität (Menge). Die Idee: <b>Viel Ware auf langen Wegen kostet viel Geld.</b> Das Diagramm zeigt dir, wo das passiert.</p><ol><li>x-Achse = Menge, y-Achse = Entfernung.</li><li>Jede Verbindung als Punkt eintragen und beschriften.</li><li>In vier Felder teilen und auswerten.</li></ol>",
+    "bild": "vl_di",
+    "bildtext": "Rechts oben fängst du an",
+    "denkfrage": "Ein Punkt liegt links oben: weit weg, aber kleine Menge. Warum ist er weniger dringend?",
+    "antwort": "Die Strecke ist lang, wird aber selten gefahren. Erst wenn <b>beides</b> groß ist, wird es richtig teuer. Solche Punkte schaust du nur bei extremen Werten an.",
+    "quelle": "VL 5, Folie 14, 15, 19"
+   },
+   "karten": [
+    {
+     "frage": "Was steht im D-I-Diagramm auf welcher Achse?",
+     "antwort": ["x-Achse: <b>Menge</b> (Intensität)", "y-Achse: <b>Entfernung</b> (Distanz)"],
+     "warum": "Entfernung geht nach oben, wie ein Berg, den du hochmusst. Vertauschte Achsen sind der häufigste Fehler.°",
+     "quelle": "VL 5, Folie 15"
+    },
+    {
+     "frage": "Was bedeuten die vier Felder?",
+     "antwort": [
+      "<b>Rechts oben:</b> viel und weit, sehr relevant",
+      "<b>Links unten:</b> wenig und nah, weniger relevant",
+      "<b>Die anderen zwei:</b> nur wichtig, wenn ein Wert ungewöhnlich groß ist"
+     ],
+     "warum": "Menge mal Entfernung ist die Transportleistung aus VL 2. Rechts oben ist sie am größten.°",
+     "quelle": "VL 5, Folie 15"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "di",
+     "quelle": "Eigene Aufgabe mit Zufallszahlen, Rechenweg nach VL 5, Folie 14, 15"
+    },
+    {
+     "typ": "offen",
+     "punkte": 4,
+     "frage": "<p>Ein Zentrallager beliefert sechs Verteillager (Paletten pro Jahr, Entfernung): A 4.800, 620 km. B 3.600, 540 km. C 1.200, 580 km. D 4.200, 120 km. E 900, 90 km. F 2.100, 210 km. Welche Empfehlung geben Sie zum Standort des Zentrallagers, und was muss vorher noch geprüft werden?</p>",
+     "musterloesung": "<p>Lager <b>A</b> ist am weitesten entfernt und bekommt trotzdem die größte Menge. Auch <b>B</b> liegt im kritischen Feld rechts oben. C ist zwar weit weg, bekommt aber wenig. D bekommt viel, liegt aber nah.</p><p><b>Empfehlung:</b> prüfen, ob das Zentrallager näher an A und B liegen sollte.</p><p><b>Vorbehalt:</b> Das Diagramm zeigt nur die Abflüsse. Die Wege der Lieferanten und die Kosten eines Umzugs fehlen.°</p>",
+     "raster": [
+      ["A erkannt: größte Menge und größte Entfernung", 1],
+      ["B ebenfalls als kritisch erkannt", 1],
+      ["Empfehlung: Standort näher an A und B prüfen", 1],
+      ["Einschränkung genannt, z. B. Zuflüsse oder Umzugskosten", 1]
+     ],
+     "quelle": "Eigene Aufgabe, Vorgehen nach VL 5, Folie 14, 15, 19"
+    }
+   ]
+  },
+  {
+   "titel": "Tour planen: Nächster Nachfolger",
+   "stufe": "Anwendung",
+   "verstehen": {
+    "text": "<p>Die einfachste Regel der Welt: <b>Fahr immer zum nächsten Kunden, bei dem du noch nicht warst.</b> Am Ende zurück zum Lager.</p><p>Im Beispiel startest du am Lager L. Am nächsten liegt A (4 km), von dort B (7), dann C (10). Übrig bleibt D, und das ist weit weg (21). Dann zurück zu L (10). <b>Länge: 4 + 7 + 10 + 21 + 10 = 52 km.</b></p>",
+    "bild": "vl_nachfolger",
+    "bildtext": "Die Entfernungen stehen an den Pfeilen",
+    "denkfrage": "Schau auf die Strecke von C nach D mit 21 km. Warum passiert so etwas bei diesem Verfahren fast zwangsläufig?",
+    "antwort": "Das Verfahren ist <b>kurzsichtig</b>. Es nimmt am Anfang die kurzen Wege. Am Ende bleiben die Kunden übrig, die weit weg liegen.° Hier wäre L – A – C – B – D – L mit 44 km kürzer. Deshalb ist es nur eine Heuristik.",
+    "quelle": "VL 5, Folie 25, 28, 29"
+   },
+   "karten": [
+    {
+     "frage": "Wie geht das Verfahren „Nächster Nachfolger“?",
+     "antwort": [
+      "Start am Lager",
+      "Immer zum nächstgelegenen, noch nicht besuchten Kunden",
+      "Wenn alle besucht sind: zurück zum Lager",
+      "Reihenfolge aufschreiben, Strecken addieren"
+     ],
+     "warum": "Der Name ist die Regel. Vergiss nur den Rückweg nicht.",
+     "quelle": "VL 5, Folie 28"
+    },
+    {
+     "frage": "Was ist eine Heuristik, im Gegensatz zu Enumeration und exakten Verfahren?",
+     "antwort": ["<b>Heuristik:</b> erfahrungsbasiert, schnell, gute Lösung, aber nicht garantiert die beste", "<b>Enumeration / exakt:</b> findet das globale Optimum, aber hoher Aufwand, teils nicht berechenbar"],
+     "warum": "Faustregel gegen Durchprobieren. Alle drei Tourenverfahren der Vorlesung sind Faustregeln.",
+     "quelle": "VL 5, Folie 25"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "netz",
+     "netz": "sueden",
+     "verfahren": "nachfolger",
+     "lager": "Stuttgart",
+     "frage": "<p>Ein Fahrradhändler beliefert ab <b>Stuttgart</b> fünf Filialen. Plane die Tour mit <b>Nächster Nachfolger</b>. Du brauchst nur die Tabelle, die Karte hilft beim Vorstellen.</p>",
+     "quelle": "Eigene Aufgabe, Entfernungen sind Luftlinie. Verfahren nach VL 5, Folie 28"
+    },
+    {
+     "typ": "zufall",
+     "name": "nachfolger",
+     "quelle": "Neues Netz bei jeder Runde, selbst erstellt"
+    }
+   ]
+  },
+  {
+   "titel": "Tour planen: Sweep",
+   "stufe": "Anwendung",
+   "verstehen": {
+    "text": "<p>Stell dir einen <b>Radarstrahl</b> vor. Er sitzt am Lager und dreht sich <b>gegen den Uhrzeigersinn</b>. Wen er zuerst trifft, der wird zuerst angefahren.</p><p>Dahinter steckt die Annahme: Eine Rundfahrt in eine Richtung ist kürzer als Zickzack. Für die Reihenfolge brauchst du nur die <b>Karte</b>. Die Entfernungen brauchst du erst für die Länge.</p>",
+    "bild": "vl_sweep",
+    "bildtext": "Der Strahl dreht sich um das Lager",
+    "denkfrage": "Zwei Kunden liegen fast in der gleichen Richtung, einer nah, einer weit weg. Was könnte beim Sweep schiefgehen?",
+    "antwort": "Das Verfahren schaut <b>nur auf die Richtung, nicht auf die Entfernung</b>. Es kann dich also erst weit hinausschicken und dann wieder zurück, obwohl es anders kürzer wäre.°",
+    "quelle": "VL 5, Folie 30–32"
+   },
+   "karten": [
+    {
+     "frage": "Wie geht das Sweep-Verfahren?",
+     "antwort": [
+      "Gerade durch das <b>Lager</b> und den ersten Kunden legen",
+      "<b>Gegen den Uhrzeigersinn</b> drehen",
+      "Kunden in der Reihenfolge anfahren, in der die Gerade sie überstreicht",
+      "Zurück zum Lager, Strecken addieren"
+     ],
+     "warum": "Radarstrahl. Drehpunkt ist immer das Lager, nicht die Mitte der Karte.",
+     "quelle": "VL 5, Folie 30"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "netz",
+     "netz": "sueden",
+     "verfahren": "sweep",
+     "lager": "Stuttgart",
+     "erster": "Ulm",
+     "frage": "<p>Gleiche Karte, anderes Verfahren: Plane die Tour ab <b>Stuttgart</b> mit dem <b>Sweep-Verfahren</b>, gegen den Uhrzeigersinn. Erstes Ziel ist <b>Ulm</b>.</p>",
+     "quelle": "Eigene Aufgabe, Entfernungen sind Luftlinie. Verfahren nach VL 5, Folie 30–32"
+    },
+    {
+     "typ": "netz",
+     "netz": "sueden",
+     "verfahren": "sweep",
+     "lager": "Stuttgart",
+     "erster": "Mannheim",
+     "frage": "<p>Jetzt ist <b>Mannheim</b> dein erstes Ziel, sonst bleibt alles gleich. Überlege vorher: Wird die Tour genauso lang wie mit Ulm als erstem Ziel (805 km)?</p>",
+     "quelle": "Eigene Aufgabe, Entfernungen sind Luftlinie. Verfahren nach VL 5, Folie 30–32"
+    },
+    {
+     "typ": "zufall",
+     "name": "sweep",
+     "quelle": "Neues Netz bei jeder Runde, selbst erstellt"
+    }
+   ]
+  },
+  {
+   "titel": "Tour planen: Savings",
+   "stufe": "Anwendung",
+   "verstehen": {
+    "text": "<p>Am Anfang fährt für jeden Kunden ein eigener LKW hin und zurück. Dann fragst du: <b>Wie viel spare ich, wenn ich zwei Kunden zusammenlege?</b></p><p class=\"formel\">s(i,j) = Lager–i + Lager–j − (i–j)</p><p>Du sparst eine Rückfahrt und eine Hinfahrt. Dafür kommt der Weg zwischen den beiden dazu.</p><ol><li>Ersparnis für alle Paare berechnen.</li><li>Absteigend sortieren.</li><li>Mit dem größten Paar starten.</li><li>Liste von oben durchgehen: Ein Kunde muss <b>am Ende</b> der Route stehen, der andere noch fehlen. Dann anhängen und wieder oben anfangen.</li></ol>",
+    "bild": "vl_savings",
+    "bildtext": "Eine Rückfahrt und eine Hinfahrt fallen weg",
+    "denkfrage": "Warum darfst du neue Kunden nur an den Enden anhängen und nicht in der Mitte einfügen?",
+    "antwort": "Die Ersparnis rechnet damit, dass eine Fahrt <b>zum Lager</b> wegfällt. Nur die beiden Enden der Route haben noch eine Fahrt zum Lager. Ein Kunde in der Mitte hat keine mehr, da gibt es nichts zu sparen.°",
+    "quelle": "VL 5, Folie 33–37"
+   },
+   "karten": [
+    {
+     "frage": "Wie lautet die Savings-Formel, und was bedeutet sie?",
+     "antwort": ["s(i,j) = Lager–i + Lager–j − (i–j)", "Weg, den du sparst, wenn i und j in <b>einer</b> Tour liegen"],
+     "warum": "Zwei Fahrten zum Lager fallen weg, eine Fahrt zwischen den Kunden kommt dazu. Also plus, plus, minus.",
+     "quelle": "VL 5, Folie 33"
+    },
+    {
+     "frage": "Du gehst die sortierte Savings-Liste durch. Wann darfst du ein Paar verwenden?",
+     "antwort": [
+      "Genau <b>ein</b> Kunde ist schon in der Route",
+      "Er steht an einem <b>Ende</b>",
+      "Der andere fehlt noch",
+      "Nach jedem Anhängen wieder <b>oben</b> in der Liste anfangen"
+     ],
+     "warum": "Nur die Enden haben noch eine Verbindung zum Lager, die wegfallen kann.",
+     "quelle": "VL 5, Folie 34–36"
+    },
+    {
+     "frage": "Wann wird eine Savings-Tour abgebrochen und eine neue begonnen?",
+     "antwort": [
+      "Wenn eine <b>Restriktion</b> erreicht ist",
+      "z. B. maximale Fahrzeit, LKW-Kapazität, Zusammenladeverbot, Kundenwunsch",
+      "Man protokolliert sie bei jedem Schritt mit"
+     ],
+     "warum": "Ein voller LKW kann keinen weiteren Kunden aufnehmen, egal wie groß die Ersparnis wäre.",
+     "quelle": "VL 5, Folie 37"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "rechnen",
+     "frage": "<p>Vom Lager nach i sind es <b>12 km</b>, vom Lager nach j <b>9 km</b>, von i nach j <b>5 km</b>.</p>",
+     "felder": [
+      {
+       "name": "Direktbelieferung, beide einzeln",
+       "einheit": "km",
+       "ergebnis": 42
+      },
+      {
+       "name": "Gemeinsame Tour Lager – i – j – Lager",
+       "einheit": "km",
+       "ergebnis": 26
+      },
+      {
+       "name": "Ersparnis",
+       "einheit": "km",
+       "ergebnis": 16
+      }
+     ],
+     "loesung": "<ol><li>Einzeln: 2 · 12 + 2 · 9 = <b>42 km</b></li><li>Gemeinsam: 12 + 5 + 9 = <b>26 km</b></li><li>Ersparnis: 42 − 26 = <b>16 km</b></li></ol><p>Mit der Formel geht es schneller: 12 + 9 − 5 = 16.</p>",
+     "quelle": "Nach VL 5, Folie 33; Zahlen selbst gewählt"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Deine Route ist Lager – <b>A – B – C</b> – Lager. Das nächste Paar in der Liste ist <b>B–E</b>. Was machst du?</p>",
+     "optionen": [
+      ["Überspringen und das nächste Paar prüfen", "B liegt innen. Von dort gibt es keine Fahrt zum Lager mehr, die du sparen könntest."],
+      ["E zwischen B und C einfügen", "Beim Savings-Verfahren hängst du nur an den Enden an, hier also an A oder C."],
+      ["Mit E eine neue Route beginnen", "Eine neue Route beginnst du erst, wenn nichts mehr passt oder eine Grenze erreicht ist. Vielleicht passt gleich C–E."]
+     ],
+     "quelle": "Nach VL 5, Folie 34–37"
+    },
+    {
+     "typ": "zufall",
+     "name": "savings",
+     "quelle": "Selbst erstellt, neue Zahlen bei jeder Runde. Verfahren nach VL 5, Folie 33–37"
+    },
+    {
+     "typ": "netz",
+     "netz": "sueden",
+     "verfahren": "savings",
+     "lager": "Stuttgart",
+     "frage": "<p>Die Königsdisziplin mit fünf Kunden: Plane die Tour ab <b>Stuttgart</b> mit dem <b>Savings-Verfahren</b>. Berechne zuerst auf Papier alle zehn Ersparnisse und sortiere sie.</p>",
+     "quelle": "Eigene Aufgabe, Entfernungen sind Luftlinie. Verfahren nach VL 5, Folie 33–37"
+    }
+   ]
+  }
+ ]
+}

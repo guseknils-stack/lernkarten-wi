@@ -36,6 +36,7 @@ a { color: var(--akzent); }
 
 .kopf { display: flex; align-items: center; gap: 10px; min-height: 48px; margin-bottom: 8px; }
 .kopf h1, .kopf h2 { flex: 1; }
+.kopf .lernzeit { font-size: 14px; font-weight: 600; color: var(--leise); white-space: nowrap; }
 .zurueck { border: 0; background: none; font-size: 26px; color: var(--akzent); padding: 4px 8px 4px 0; cursor: pointer; }
 
 .feld { background: var(--karte); border-radius: var(--radius); box-shadow: var(--schatten); padding: 16px; margin-bottom: 14px; }
@@ -70,10 +71,8 @@ a { color: var(--akzent); }
 .abstand { height: 10px; }
 
 .karteikarte { min-height: 300px; display: flex; flex-direction: column; justify-content: center; text-align: center; }
-.karteikarte .gross { font-size: 56px; }
 .karteikarte .begriff { font-size: 28px; font-weight: 700; margin: 8px 0; }
 .antwort { text-align: left; border-top: 1px solid var(--linie); margin-top: 14px; padding-top: 14px; }
-.antwort .kurz { font-weight: 650; font-size: 19px; margin-bottom: 8px; }
 .quelle { font-size: 13px; color: var(--leise); margin-top: 10px; }
 .badge { display: inline-block; font-size: 12px; padding: 2px 8px; border-radius: 99px; background: #fbe9c6; color: #7a5300; margin-top: 8px; }
 .fortschritt { font-size: 14px; color: var(--leise); text-align: center; margin-bottom: 8px; }
@@ -82,7 +81,6 @@ a { color: var(--akzent); }
 .option.richtig { border-color: var(--gruen); background: rgba(47,158,91,.12); }
 .option.falsch { border-color: var(--rot); background: rgba(214,69,69,.1); }
 .option.gewaehlt { border-color: var(--akzent); }
-.timer { font-variant-numeric: tabular-nums; font-weight: 700; }
 .ergebnis { text-align: center; font-size: 44px; font-weight: 800; }
 ul.fehler { padding-left: 18px; } ul.fehler li { margin-bottom: 10px; }
 .hinweis-ios { font-size: 14px; }
@@ -90,8 +88,6 @@ ul.fehler { padding-left: 18px; } ul.fehler li { margin-bottom: 10px; }
 /* Tipp-Modus bei den Karteikarten */
 .eingabe { width: 100%; padding: 14px; font: inherit; border-radius: 12px; border: 2px solid var(--linie); background: var(--karte); color: var(--text); }
 .eingabe:focus { outline: none; border-color: var(--akzent); }
-.urteil { font-weight: 700; font-size: 19px; margin: 6px 0; text-align: center; }
-.urteil.ok { color: var(--gruen); } .urteil.nok { color: var(--rot); }
 
 /* Trainingskalender */
 .kalender { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; margin-top: 10px; text-align: center; }
@@ -115,7 +111,6 @@ ul.fehler { padding-left: 18px; } ul.fehler li { margin-bottom: 10px; }
 .schwer summary { display: flex; align-items: center; gap: 10px; cursor: pointer; list-style: none; }
 .schwer summary::-webkit-details-marker { display: none; }
 .schwer summary .leise { margin-left: auto; white-space: nowrap; }
-.schwer .kurz { font-weight: 650; margin: 8px 0 4px; }
 
 /* Python-Bereich (python.js): Code-Blöcke, Code-Antworten, Vokabel-Filter */
 .code { background: #0f0e0c; border: 1px solid var(--linie); border-radius: 10px; padding: 10px 12px; margin: 8px 0;
@@ -131,3 +126,73 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 .vok-wort { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 700; font-size: 18px; color: var(--akzent); }
 .vokabel .code { margin-bottom: 0; }
 .py-art { font-weight: 650; color: var(--leise); }
+
+/* Vorlesungen (vorlesungen.js): Überschrift auf der Fachseite, Lernrunde, Lernkarten */
+.feld h3 { margin-bottom: 8px; }
+.fach.schlicht { background: none; padding: 0; }
+.fach.schlicht + .chips { margin-bottom: 0; }
+.mitte { text-align: center; margin: 0; }
+.lerntext > :first-child { margin-top: 0; }
+.schritte { display: flex; gap: 4px; margin-bottom: 8px; }
+.schritte span { flex: 1; height: 6px; border-radius: 99px; background: var(--linie); }
+.schritte .war { background: var(--gruen); } .schritte .ist { background: var(--akzent); }
+.karteikarte .begriff.lang { font-size: 23px; line-height: 1.3; }
+.antwort ul, .lerntext ul, .lerntext ol, .schwer ul { padding-left: 20px; margin: 8px 0; }
+.antwort li, .lerntext li, .schwer li { margin-bottom: 6px; }
+.warum { background: var(--akzent-hell); border-radius: 10px; padding: 10px 12px; margin: 10px 0; }
+.formel { background: var(--bg); border-radius: 10px; padding: 10px 12px; font-weight: 650; }
+.schwer[hidden], .suchgruppe[hidden] { display: none; }
+
+/* Aufgabentypen (aufgaben.js) */
+.loesen { margin-bottom: 10px; }
+.frage > :first-child { margin-top: 0; } .frage > :last-child { margin-bottom: 0; }
+.frage ul, .ergebnisfeld ul, .ergebnisfeld ol, .loesen ul, .loesen ol { padding-left: 20px; }
+.zuordnen { border-top: 1px solid var(--linie); padding: 12px 0; }
+.zuordnen:first-child { border-top: 0; padding-top: 0; }
+.wahl { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.wahl button { min-height: 44px; padding: 8px 14px; border-radius: 12px; border: 2px solid var(--linie); background: var(--karte); color: var(--text); font: inherit; font-size: 16px; cursor: pointer; }
+.wahl button[aria-pressed="true"], .option[aria-pressed="true"] { border-color: var(--akzent); background: var(--akzent-hell); }
+.wahl button.richtig, .option.richtig { border-color: var(--gruen); background: rgba(47,158,91,.18); }
+.wahl button.falsch, .option.falsch { border-color: var(--rot); background: rgba(214,69,69,.16); }
+.option small { display: block; margin-top: 4px; color: var(--leise); font-size: 14px; }
+.hinweis { font-size: 15px; margin: 4px 0 8px; } .hinweis:empty { margin: 0; }
+.hinweis.nok { color: #f08a8a; }
+.zahlfeld { display: grid; grid-template-columns: 1fr 120px 62px; gap: 10px; align-items: center; margin: 8px 0; }
+.zahlfeld .eingabe { padding: 10px; text-align: right; }
+.eingabe.richtig { border-color: var(--gruen); } .eingabe.falsch { border-color: var(--rot); }
+.paare { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); column-gap: 18px; }
+.paare .zahlfeld { grid-template-columns: 1fr 90px; } .paare .zahlfeld .leise { display: none; }
+textarea.eingabe { display: block; margin: 6px 0 12px; resize: vertical; }
+.punkt { display: flex; align-items: flex-start; gap: 12px; padding: 12px 0; border-top: 1px solid var(--linie); cursor: pointer; }
+.punkt input { width: 24px; height: 24px; margin: 0; flex-shrink: 0; accent-color: var(--akzent); }
+.punkt span { flex: 1; } .punkt b { white-space: nowrap; }
+.weg { font-weight: 650; min-height: 25px; margin: 10px 0; }
+.knopf.klein { width: auto; padding: 10px 14px; font-size: 15px; margin-bottom: 14px; }
+.zwei { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.zwei > div { background: var(--bg); border-radius: 10px; padding: 10px 12px; }
+.zwei h4, .zwei p { margin: 0; }
+.breit { overflow-x: auto; margin: 0 0 12px; }
+#app table { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; }
+#app th, #app td { text-align: left; vertical-align: top; padding: 6px; border-bottom: 1px solid var(--linie); }
+#app .matrix th, #app .matrix td { padding: 6px 4px; }
+#app .rechts, #app .matrix th + th, #app .matrix td { text-align: right; }
+.loesen .feld { overflow-x: auto; }
+.loesen td { hyphens: auto; }
+#app tr.ja td { background: var(--akzent-hell); }
+
+/* Karte für die Tourenplanung */
+.tourplan { display: block; width: 100%; background: var(--karte); border-radius: var(--radius); margin: 12px 0; touch-action: manipulation; }
+.tourplan text { fill: var(--text); font-size: 25px; font-weight: 650; text-anchor: middle; pointer-events: none; }
+.tourplan .ort { cursor: pointer; }
+.tourplan .ort circle { fill: var(--karte); stroke: var(--text); stroke-width: 3; }
+.tourplan .ort.besucht circle { fill: var(--akzent-hell); stroke: var(--akzent); }
+.tourplan .ort.lager circle { fill: var(--gold); stroke: var(--gold); }
+.tourplan .ort.lager.gross text { fill: #161513; }
+.tourplan .ort circle.tippfeld { fill: transparent; stroke: none; }
+.tourplan .ort:not(.gross) text { paint-order: stroke; stroke: var(--karte); stroke-width: 7px; stroke-linejoin: round; }
+.tourplan .strecke { stroke: var(--linie); stroke-width: 3; }
+.tourplan .grund { fill: var(--karte); }
+.tourplan .strahl { stroke: var(--gelb); stroke-width: 3; stroke-dasharray: 4 8; }
+/* eigene Tour blau, richtige Tour grün gestrichelt: so sieht man den Unterschied */
+.tourplan .meine { stroke: #7cb3f2; stroke-width: 5; } .tourplan .meine-spitze { fill: #7cb3f2; }
+.tourplan .soll { stroke: #7fe0a8; stroke-width: 5; stroke-dasharray: 11 8; } .tourplan .soll-spitze { fill: #7fe0a8; }

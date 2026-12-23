@@ -2,6 +2,35 @@
 
 Neueste Änderungen stehen oben.
 
+## 2026-12-23 – Vokabeltest entfernt, Logistik ist jetzt nur noch Klausur
+- `app.js`: Der Kurztest vom 27.11.2026 ist weg: Pakete, Karteikarten mit Tippen, Quiz, Probetest, Schwerpunkte und Fehler-Test. Die Datei ist dadurch weniger als halb so lang.
+- `data/logistik.json`: Die 92 Begriffe sind entfernt, übrig ist die Liste der Vorlesungen. Wer die Begriffe wieder braucht, findet sie in Git im Commit `f21588d`.
+- `vorlesungen.js`: Neue Startseite für Logistik mit Tagen bis zur Klausur, „Wiederholen“ und „Weiter“ oben und allen Vorlesungen darunter (`weiterKasten`, `uebersicht`).
+- Bär: Statt „Pakete grün“ zeigt die Startseite geschaffte Lernziele. Brille gibt es für die Hälfte der Lernziele, Goldkette für alle. Was im Kurztest schon verdient war, bleibt (`KURZTEST_PAKETE`). Ist das Tagesziel geschafft, sagt der Bär das jetzt immer.
+- Lernfortschritt: Auf dem Gerät wird nichts gelöscht, Serie und Trainingstage bleiben.
+- `bilder.js`: Die alten Zeichnungen bleiben, sie passen zu späteren Vorlesungen (z. B. Lager). `style.css`: nicht mehr benutzte Stile entfernt. `sw.js`: Cache-Version auf v18. `README.md` und `CLAUDE.md` angepasst.
+- Warum: Der Vokabeltest ist vorbei, Nils bereitet sich jetzt auf die Logistik-Klausur vor.
+
+## 2026-12-23 – Tagesziel: 15 Minuten lernen, egal in welchem Fach
+- `app.js`: Neuer Abschnitt „Lernzeit“. Die App misst die Lernzeit pro Tag über alle Fächer zusammen. Ab `TAGESZIEL_MINUTEN` = 15 zählt der Tag als Trainingstag. Das ersetzt die alte Regel „10 richtige Karten“.
+- Gezählt wird auf allen Lernseiten (auch auf neuen, ohne Zusatzcode). Nicht gezählt wird auf den Übersichten (`OHNE_LERNZEIT`), wenn die App im Hintergrund oder das Handy gesperrt ist und wenn `PAUSE_NACH_MINUTEN` = 5 lang nichts getippt oder gescrollt wurde. Die Grenze ist großzügig, damit Rechnen auf Papier zählt.
+- Früherer Fortschritt bleibt: Tage bis zur Umstellung zählen weiter auch mit 10 richtigen Karten (`TAGESZIEL_ALT`, Datum steht in `umstellung`).
+- Die Lernzeit liegt in einem eigenen Speicherplatz (`paukbaer-lernzeit`), damit das ständige Speichern keinen Kartenfortschritt aus einem anderen offenen Fenster überschreibt.
+- Anzeige: oben rechts beim Lernen (z. B. „🎯 7/15 min“), auf der Startseite und im Trainingskalender in Minuten.
+- `python.js`: Texte auf Lernzeit umgestellt. `style.css`: Stil `.lernzeit`. `README.md` angepasst. `sw.js`: Cache-Version auf v16.
+- Warum: Nils möchte, dass 15 Minuten Lernen als Tagesziel zählen, egal mit welchem Thema.
+
+## 2026-12-23 – Logistik: Vorlesung 1 bis 5 für die Klausur
+- Neue Datei `vorlesungen.js`: Im Fach Logistik steht oben jetzt „Klausur: Vorlesung 1 bis 5“ mit 25 Lernzielen. Jedes Lernziel geht in drei Schritten: Verstehen (Erklärung und Denkfrage), Lernkarten mit „Warum?“, Aufgaben. Dazu „Wiederholen“, „Gemischt üben“ und „Nachschlagen“ mit Suche. Adressen: `#vl/...`.
+- Neue Datei `aufgaben.js`: sieben Aufgabentypen (zuordnen, mehrere richtige, eine richtige, Reihenfolge, rechnen, offene Frage mit Punkteraster wie in der Klausur, Tour auf der Karte planen).
+- Neue Datei `touren.js`: Rechenaufgaben mit immer neuen Zahlen und die Verfahren Nächster Nachfolger, Sweep und Savings mit Lösungsweg.
+- Neue Dateien `data/logistik-vl01.json` bis `vl05.json`: 55 Lernkarten und 56 Aufgaben. Texte selbst formuliert, Übungen und Zahlen selbst erstellt, weil die Seite öffentlich ist. Mit den Folien abgeglichen: Zu ähnliche Sätze sind umformuliert, nur Fachbegriffe stehen gleich da.
+- `bilder.js`: 12 neue, selbst entworfene Bilder zu den Lernzielen (Namen beginnen mit `vl_`).
+- `app.js`: Vorlesungen angebunden, Fachseite zeigt sie über den Paketen. `data/faecher.json`: Logistik zählt jetzt bis zur Klausur am 29.01.2027. Der Kurztest mit allen 92 Begriffen bleibt unverändert darunter.
+- Lernfortschritt: Alte Daten bleiben, wie sie sind. Neue Karten stehen unter `logistik:vl…` im selben Speicher, dazu kommt ein eigener Teil `vorlesung` (gelesen, Datum der letzten Antwort, eigene Texte).
+- `sw.js`: neue Dateien offline gespeichert, Cache-Version auf v17 (v16 gehört zur Lernzeit). `README.md`: Anleitung, wie man eine neue Vorlesung ergänzt.
+- Warum: Nils will den Klausurstoff der Reihe nach in PaukBär lernen, erst verstehen, dann üben.
+
 ## 2026-12-23 – Python-Grundlagen als neues Fach
 - Neue Datei `python.js`: eigener Python-Bereich mit 9 Modulen wie eine Vorlesung (Modulziele, Lernkarten, Üben mit Erklärung, Modultest, „Sie wissen jetzt …“). Das nächste Modul wird erst freigeschaltet, wenn der Modultest bestanden ist (8 von 10). Danach Abschlusstest mit 30 Fragen.
 - Zum Fitbleiben: „Tagesmix“ (10 Fragen, unsichere zuerst) und „Fehler-Training“. Jede richtige Python-Antwort zählt fürs tägliche Trainingsziel des Bären.

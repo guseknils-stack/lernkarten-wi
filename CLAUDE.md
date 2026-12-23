@@ -3,7 +3,7 @@
 Nils ist Programmier-Einsteiger. Der Code muss für ihn und für andere nachvollziehbar sein.
 
 ## Code-Stil
-- **Sprache:** Kommentare, Variablen- und Funktionsnamen auf **Deutsch** (z. B. `verbuchen`, `paketKarten`). JavaScript-Befehle selbst bleiben englisch, das geht nicht anders.
+- **Sprache:** Kommentare, Variablen- und Funktionsnamen auf **Deutsch** (z. B. `verbuchen`, `lernMinuten`). JavaScript-Befehle selbst bleiben englisch, das geht nicht anders.
 - **Jede Datei** beginnt mit einem Kommentar: Wofür ist die Datei da?
 - **Abschnitte** werden mit `// ---------- Name ----------` getrennt.
 - **Jede Funktion** bekommt einen Kommentar darüber, der in einem Satz sagt, was sie tut. Nicht kommentieren, was offensichtlich ist, sondern *warum* etwas so gemacht ist.
@@ -17,11 +17,18 @@ Nils ist Programmier-Einsteiger. Der Code muss für ihn und für andere nachvoll
 
 ## Aufbau
 - `index.html`: Grundgerüst der Seite
-- `app.js`: gesamte Logik (Speicher, Bär-Zustand, Ansichten, Navigation)
+- `app.js`: Grundlogik (Speicher, Lernzeit, Bär-Zustand, Startseite, Trainingskalender, Navigation)
 - `python.js`: Python-Bereich (Module, Üben, Tests, Tagesmix, Nachschlagen)
+- `vorlesungen.js`: Fach Logistik mit den Vorlesungen für die Klausur (Startseite des Fachs, Lernziele, Lernrunde, Wiederholen, Nachschlagen)
+- `aufgaben.js`: Aufgabentypen der Vorlesungen (zuordnen, rechnen, offene Frage, Tour …)
+- `touren.js`: Rechenaufgaben mit Zufallszahlen und Tourenverfahren
 - `bear.js`: zeichnet den Bären als SVG
 - `bilder.js`: gezeichnete Bilder zu den Begriffen (SVG)
 - `style.css`: Design
 - `sw.js`: Offline-Funktion (Service Worker)
-- `data/faecher.json`: Liste der Fächer; `data/<fach>.json`: Karten eines Fachs
+- `data/faecher.json`: Liste der Fächer; `data/python.json`: Python-Fragen; `data/logistik.json`: Liste der Vorlesungen; `data/logistik-vlNN.json`: eine Vorlesung
 - `werkzeuge/python_fragen.py`: erzeugt `data/python.json` aus `werkzeuge/inhalte_*.py` und prüft jede Code-Frage durch Ausführen. Python-Fragen nie direkt in der JSON ändern, sondern in `inhalte_*.py` und das Skript neu laufen lassen.
+
+## Vorlesungen (Logistik-Klausur)
+- Die Seite ist öffentlich. In `data/logistik-vlNN.json` kommen nur selbst formulierte Texte, eigene Zahlen und eigene Bilder, keine Foliengrafiken und kein wörtlicher Folientext.
+- Neue Karten und Aufgaben immer hinten an die Liste anhängen, nie dazwischen und nichts umsortieren. Der gespeicherte Lernfortschritt hängt an der Position.
