@@ -161,8 +161,6 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 .zahlfeld { display: grid; grid-template-columns: 1fr 120px 62px; gap: 10px; align-items: center; margin: 8px 0; }
 .zahlfeld .eingabe { padding: 10px; text-align: right; }
 .eingabe.richtig { border-color: var(--gruen); } .eingabe.falsch { border-color: var(--rot); }
-.paare { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); column-gap: 18px; }
-.paare .zahlfeld { grid-template-columns: 1fr 90px; } .paare .zahlfeld .leise { display: none; }
 textarea.eingabe { display: block; margin: 6px 0 12px; resize: vertical; }
 .punkt { display: flex; align-items: flex-start; gap: 12px; padding: 12px 0; border-top: 1px solid var(--linie); cursor: pointer; }
 .punkt input { width: 24px; height: 24px; margin: 0; flex-shrink: 0; accent-color: var(--akzent); }
@@ -172,28 +170,7 @@ textarea.eingabe { display: block; margin: 6px 0 12px; resize: vertical; }
 .zwei { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
 .zwei > div { background: var(--bg); border-radius: 10px; padding: 10px 12px; }
 .zwei h4, .zwei p { margin: 0; }
-.breit { overflow-x: auto; margin: 0 0 12px; }
 #app table { border-collapse: collapse; width: 100%; font-size: 14px; font-variant-numeric: tabular-nums; }
 #app th, #app td { text-align: left; vertical-align: top; padding: 6px; border-bottom: 1px solid var(--linie); }
-#app .matrix th, #app .matrix td { padding: 6px 4px; }
-#app .rechts, #app .matrix th + th, #app .matrix td { text-align: right; }
 .loesen .feld { overflow-x: auto; }
 .loesen td { hyphens: auto; }
-#app tr.ja td { background: var(--akzent-hell); }
-
-/* Karte für die Tourenplanung */
-.tourplan { display: block; width: 100%; background: var(--karte); border-radius: var(--radius); margin: 12px 0; touch-action: manipulation; }
-.tourplan text { fill: var(--text); font-size: 25px; font-weight: 650; text-anchor: middle; pointer-events: none; }
-.tourplan .ort { cursor: pointer; }
-.tourplan .ort circle { fill: var(--karte); stroke: var(--text); stroke-width: 3; }
-.tourplan .ort.besucht circle { fill: var(--akzent-hell); stroke: var(--akzent); }
-.tourplan .ort.lager circle { fill: var(--gold); stroke: var(--gold); }
-.tourplan .ort.lager.gross text { fill: #161513; }
-.tourplan .ort circle.tippfeld { fill: transparent; stroke: none; }
-.tourplan .ort:not(.gross) text { paint-order: stroke; stroke: var(--karte); stroke-width: 7px; stroke-linejoin: round; }
-.tourplan .strecke { stroke: var(--linie); stroke-width: 3; }
-.tourplan .grund { fill: var(--karte); }
-.tourplan .strahl { stroke: var(--gelb); stroke-width: 3; stroke-dasharray: 4 8; }
-/* eigene Tour blau, richtige Tour grün gestrichelt: so sieht man den Unterschied */
-.tourplan .meine { stroke: #7cb3f2; stroke-width: 5; } .tourplan .meine-spitze { fill: #7cb3f2; }
-.tourplan .soll { stroke: #7fe0a8; stroke-width: 5; stroke-dasharray: 11 8; } .tourplan .soll-spitze { fill: #7fe0a8; }

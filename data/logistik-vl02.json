@@ -31,11 +31,7 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "tkm",
-     "quelle": "Eigene Aufgabe mit Zufallszahlen, Rechenweg nach VL 2, Folie 8, 9"
-    },
+    { "typ": "entfernt" },
     {
      "typ": "ordnen",
      "frage": "<p>Verkehrsmittel, Verkehrsträger oder beides?</p>",
@@ -52,6 +48,26 @@
       ["Fluss", 1]
      ],
      "quelle": "VL 2, Folie 28"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Kopfrechnen: <b>20 t</b> Ware fahren <b>300 km</b>. Wie groß ist die Transportleistung?</p>",
+     "optionen": [
+      ["6.000 tkm", "Gewicht mal Entfernung: 20 · 300 = 6.000 Tonnenkilometer."],
+      ["320 tkm", "Hier wurde addiert. Gewicht und Entfernung werden malgenommen."],
+      ["15 tkm", "Hier wurde geteilt. Die Einheit tkm verrät es: Tonnen mal Kilometer."]
+     ],
+     "quelle": "Eigene Aufgabe, Zahlen selbst gewählt. Zu VL 2, Folie 8, 9"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Ware reist im Container bis ins Verteillager. Dort wird sie ausgepackt und fährt ohne Container weiter. Wie gehst du bei der Transportleistung vor?</p>",
+     "optionen": [
+      ["Jeden Abschnitt einzeln rechnen, dann addieren", "Ohne Container ist die Ladung leichter. Sobald sich das Gewicht ändert, beginnt ein neuer Abschnitt."],
+      ["Gesamte Strecke mal Gewicht mit Container", "Auf dem letzten Stück fährt der Container nicht mehr mit. Das Ergebnis wäre zu hoch."],
+      ["Gesamte Strecke mal Gewicht der Ware", "Bis zum Verteillager zählt der Container mit, er wird ja auch bewegt."]
+     ],
+     "quelle": "Eigene Aufgabe zu VL 2, Folie 8, 9"
     }
    ]
   },
