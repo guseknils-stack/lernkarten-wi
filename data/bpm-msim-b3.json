@@ -1,0 +1,505 @@
+{
+ "nr": 3,
+ "titel": "Kennzahlen und Preise",
+ "zeitraum": "03.01. bis 06.01.",
+ "kern": "Die Formeln für die Renditen und die Preiselastizität stehen in der Formelsammlung der Übungsklausur. Auswendig brauchst du: was EBIT heißt, die Liquidität, die Deutung der Elastizität und die Cournot-Bedingung.",
+ "lernziele": [
+  {
+   "titel": "Grundbegriffe der BWL",
+   "liste": "1.4 bis 1.6",
+   "verstehen": {
+    "text": "<p>Drei Wortpaare werden ständig verwechselt:</p><ul><li><b>Maximumprinzip:</b> Das Budget ist fest, hol das Meiste heraus. <b>Minimumprinzip:</b> Das Ziel ist fest, nimm so wenig wie möglich.</li><li><b>Effektiv:</b> Du arbeitest am richtigen Ziel. <b>Effizient:</b> Du verschwendest dabei nichts.</li><li><b>Bedürfnis:</b> Dir fehlt etwas. <b>Bedarf:</b> Du hast auch das Geld dafür. <b>Nachfrage:</b> Du willst es wirklich kaufen.</li></ul>",
+    "denkfrage": "Eine Firma baut Faxgeräte extrem schnell und billig, aber keiner will sie. Effektiv oder effizient?",
+    "antwort": "Effizient, aber nicht effektiv. Sie macht das Falsche sehr gut.",
+    "quelle": "BPM Kap. 1, Folie 30–33"
+   },
+   "karten": [
+    {
+     "frage": "Maximumprinzip und Minimumprinzip: Was ist jeweils fest vorgegeben?",
+     "antwort": [
+      "<b>Maximum:</b> Der <b>Einsatz</b> ist fest, das Ergebnis soll möglichst groß werden",
+      "<b>Minimum:</b> Das <b>Ergebnis</b> ist fest, der Einsatz soll möglichst klein werden"
+     ],
+     "warum": "Beides gleichzeitig geht nicht. „Mit möglichst wenig möglichst viel“ ist keine lösbare Aufgabe.",
+     "quelle": "BPM Kap. 1, Folie 30",
+     "merke": "Der Name sagt, was du <b>drehst</b>: Ergebnis hoch = Maximum, Einsatz runter = Minimum."
+    },
+    {
+     "frage": "Bedürfnis, Bedarf, Nachfrage: Was kommt jeweils dazu?",
+     "antwort": [
+      "<b>Bedürfnis:</b> Gefühl, dass etwas fehlt",
+      "+ Kaufkraft = <b>Bedarf</b>",
+      "+ Kaufentschluss = <b>Nachfrage</b>"
+     ],
+     "warum": "Für eine Firma zählt erst die Nachfrage. Vom Wunsch allein verkauft sie nichts.",
+     "quelle": "BPM Kap. 1, Folie 31–32",
+     "merke": "<b>Wollen, können, tun.</b>"
+    },
+    {
+     "frage": "Effektivität oder Effizienz?",
+     "antwort": [
+      "<b>Effektivität:</b> die richtigen Dinge tun",
+      "<b>Effizienz:</b> die Dinge richtig tun"
+     ],
+     "warum": "Zuerst effektiv, dann effizient. Schnell in die falsche Richtung bringt nichts.",
+     "quelle": "BPM Kap. 1, Folie 33",
+     "merke": "Effekt<b>iv</b> hat einen Effekt = Z<b>i</b>el. Effi<b>zi</b>enz = weniger ver<b>z</b>ettelt."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Maximum- oder Minimumprinzip?</p>",
+     "gruppen": [
+      "Maximum",
+      "Minimum"
+     ],
+     "eintraege": [
+      [
+       "Mit 20 Litern Benzin möglichst weit fahren",
+       0
+      ],
+      [
+       "500 Stühle mit möglichst wenig Holz bauen",
+       1
+      ],
+      [
+       "Mit 10.000 € Werbung möglichst viele Kunden erreichen",
+       0
+      ],
+      [
+       "Die Note 2,0 mit möglichst wenigen Lernstunden schaffen",
+       1
+      ]
+     ],
+     "loesung": "<p>Frag dich: Welche Zahl steht fest? Ist es der Einsatz, gilt das Maximumprinzip.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 1, Folie 30"
+    }
+   ]
+  },
+  {
+   "titel": "Produktivität, Wirtschaftlichkeit, Liquidität",
+   "liste": "1.8 und 1.10",
+   "verstehen": {
+    "text": "<p>Drei Fragen an eine Firma:</p><ul><li><b>Produktivität:</b> Wie viel <b>Menge</b> kommt aus einer Menge Einsatz? Zum Beispiel Stück pro Stunde.</li><li><b>Wirtschaftlichkeit:</b> Lohnt es sich in <b>Euro</b>? Über 1 ist gut.</li><li><b>Liquidität:</b> Kann sie ihre Rechnungen <b>jetzt</b> bezahlen?</li></ul><p>Eine Firma kann sehr produktiv sein und trotzdem Verlust machen, wenn das Produkt zu billig ist. Und sie kann Gewinn machen und trotzdem pleitegehen, wenn das Geld zu spät kommt.</p>",
+    "denkfrage": "Welche Kennzahl ist im Notfall die wichtigste?",
+    "antwort": "Die Liquidität. Wer seine Rechnungen nicht bezahlen kann, ist zahlungsunfähig, auch wenn die Bücher Gewinn zeigen.",
+    "quelle": "BPM Kap. 1, Folie 38–45"
+   },
+   "karten": [
+    {
+     "frage": "Formeln: Produktivität und Wirtschaftlichkeit",
+     "antwort": [
+      "<p class=\"formel\">Produktivität = Menge raus / Menge rein</p>",
+      "<p class=\"formel\">Wirtschaftlichkeit = Euro raus / Euro rein</p>"
+     ],
+     "warum": "Produktivität hat Einheiten wie Stück pro Stunde. Wirtschaftlichkeit ist eine reine Zahl, über 1 ist es wirtschaftlich.",
+     "quelle": "BPM Kap. 1, Folie 38–41",
+     "merke": "Produktivität <b>zählt</b>, Wirtschaftlichkeit <b>bezahlt</b>."
+    },
+    {
+     "frage": "Formeln: Liquidität 1. Grades, 2. Grades und Working Capital",
+     "antwort": [
+      "<p class=\"formel\">1. Grad = liquide Mittel / kurzfristiges Fremdkapital</p>",
+      "<p class=\"formel\">2. Grad = (liquide Mittel + kurzfristige Forderungen) / kurzfristiges Fremdkapital</p>",
+      "<p class=\"formel\">Working Capital = Umlaufvermögen − kurzfristige Verbindlichkeiten</p>"
+     ],
+     "warum": "Der 2. Grad sollte über 100 % liegen. Dann reicht das Geld, sobald die Kunden gezahlt haben.",
+     "quelle": "BPM Kap. 1, Folie 45, steht <b>nicht</b> in der Formelsammlung der Übungsklausur",
+     "merke": "1. Grad: Was habe <b>ich</b>? 2. Grad: Was haben ich und <b>meine Kunden</b> für mich?"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "liquiditaet",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 1, Folie 45"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Eine Bäckerei schafft doppelt so viele Brote pro Stunde wie die Konkurrenz, verkauft sie aber unter den Kosten. Was stimmt?</p>",
+     "optionen": [
+      [
+       "Hohe Produktivität, schlechte Wirtschaftlichkeit",
+       "Genau. Die Menge stimmt, die Euro nicht."
+      ],
+      [
+       "Hohe Wirtschaftlichkeit, schlechte Produktivität",
+       "Andersherum. Wirtschaftlich wäre es nur, wenn der Erlös höher ist als die Kosten."
+      ],
+      [
+       "Beides ist gut",
+       "Nein. Unter Kosten verkaufen ergibt eine Wirtschaftlichkeit unter 1."
+      ]
+     ],
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 1, Folie 39–41"
+    }
+   ]
+  },
+  {
+   "titel": "EBIT, EBITDA und die fünf Renditen",
+   "liste": "1.9",
+   "klausur": "Formelsammlung der BPM-Übungsklausur und MSIM-Teilprüfung 2023, Aufgabe 3",
+   "verstehen": {
+    "text": "<p>Gewinn ist nicht gleich Gewinn. Du startest beim Jahresüberschuss und rechnest Schritt für Schritt Dinge wieder dazu:</p><ul><li>+ Steuern = <b>EBT</b></li><li>+ Zinsen = <b>EBIT</b></li><li>+ Abschreibungen = <b>EBITDA</b></li></ul><p>Eine Rendite teilt den Gewinn durch das, was eingesetzt wurde. <b>Oben und unten müssen zusammenpassen.</b> Das ganze Kapital gehört auch der Bank, also nimmst du den Gewinn vor Zinsen.</p>",
+    "denkfrage": "Warum steht bei der Eigenkapitalrendite der Jahresüberschuss oben, bei der Gesamtkapitalrendite aber das EBIT?",
+    "antwort": "Den Eigentümern gehört, was nach Zinsen und Steuern übrig bleibt. Das gesamte Kapital verdient dagegen auch die Zinsen für die Bank. Deshalb darf man sie dort nicht abziehen.",
+    "quelle": "BPM Kap. 1, Folie 42–46"
+   },
+   "karten": [
+    {
+     "frage": "Wie kommst du vom Jahresüberschuss zum EBITDA?",
+     "antwort": [
+      "Jahresüberschuss + Steuern = <b>EBT</b>",
+      "+ Zinsen = <b>EBIT</b>",
+      "+ Abschreibungen = <b>EBITDA</b>"
+     ],
+     "warum": "Jeder Buchstabe mehr heißt: noch etwas ist nicht abgezogen. Also wird die Zahl größer.",
+     "quelle": "BPM Kap. 1, Folie 44, steht <b>nicht</b> in der Formelsammlung der Übungsklausur",
+     "merke": "Lies es als Wort: <b>E</b>arnings <b>B</b>efore <b>I</b>nterest (Zinsen), <b>T</b>axes (Steuern), <b>D</b>epreciation und <b>A</b>mortization (Abschreibungen)."
+    },
+    {
+     "frage": "Welche Renditen gibt es, und was steht unten im Bruch?",
+     "antwort": [
+      "<b>ROE:</b> Eigenkapital",
+      "<b>ROA:</b> Gesamtkapital",
+      "<b>ROI:</b> investiertes Kapital, z. B. eines Projekts",
+      "<b>ROCE:</b> betriebsnotwendiges Kapital",
+      "<b>ROS:</b> Umsatz"
+     ],
+     "warum": "Die Formeln stehen in der Sammlung. Du musst nur wissen, welche zur Frage passt.",
+     "quelle": "BPM Kap. 1, Folie 43",
+     "merke": "Der letzte Teil verrät den Nenner: <b>E</b>quity, <b>A</b>ssets, <b>I</b>nvestment, <b>C</b>apital <b>E</b>mployed, <b>S</b>ales."
+    },
+    {
+     "frage": "Umsatzrendite: BPM und Planspiel rechnen verschieden. Wie?",
+     "antwort": [
+      "<b>BPM:</b> EBT / Umsatz (teils auch EBIT)",
+      "<b>MSIM, Planspiel:</b> Betriebsergebnis / Umsatz"
+     ],
+     "warum": "Schreib in der Klausur deine Formel immer hin. Dann sieht man, welchen Gewinn du genommen hast.",
+     "quelle": "BPM Kap. 1, Folie 43; MSIM-Teilprüfung 2023, Aufgabe 3"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "renditen",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 1, Folie 43–44"
+    },
+    {
+     "typ": "reihenfolge",
+     "frage": "<p>Sortiere von der kleinsten zur größten Zahl. Alle Posten sind positiv.</p>",
+     "eintraege": [
+      "Jahresüberschuss",
+      "EBT",
+      "EBIT",
+      "EBITDA"
+     ],
+     "loesung": "<p>Bei jedem Schritt kommt etwas wieder dazu: Steuern, Zinsen, Abschreibungen.</p>",
+     "quelle": "BPM Kap. 1, Folie 44"
+    }
+   ]
+  },
+  {
+   "titel": "Preiselastizität der Nachfrage",
+   "liste": "4.11",
+   "klausur": "BPM-Übungsklausur, Aufgaben 1e, 1f und 3.1",
+   "verstehen": {
+    "text": "<p>Du erhöhst den Preis. Wie heftig reagieren die Kunden? Das misst die Elastizität: <b>prozentuale Änderung der Menge geteilt durch prozentuale Änderung des Preises</b>.</p><p>Beispiel: Preis + 10 %, Menge − 20 %. Elastizität = 2. Die Kunden reagieren doppelt so stark wie der Preis. Das heißt <b>elastisch</b>.</p><p>Wichtig ist das Wort <b>prozentual</b>. Mit Stück und Euro kommt Unsinn heraus.</p>",
+    "denkfrage": "Benzin wird 10 % teurer, die Menge sinkt nur um 2 %. Was passiert mit dem Umsatz der Tankstelle?",
+    "antwort": "Er steigt. Die Elastizität ist 0,2, also unelastisch. Der höhere Preis bringt mehr, als die paar fehlenden Liter kosten.",
+    "quelle": "BPM Kap. 4, Folie 214–227"
+   },
+   "karten": [
+    {
+     "frage": "Wie deutest du die Elastizität (ohne Minuszeichen)?",
+     "antwort": [
+      "<b>größer 1:</b> elastisch, Kunden reagieren stark",
+      "<b>gleich 1:</b> Menge ändert sich genau so stark wie der Preis",
+      "<b>kleiner 1:</b> unelastisch, Kunden reagieren schwach",
+      "<b>0:</b> völlig unelastisch, <b>unendlich:</b> völlig elastisch"
+     ],
+     "warum": "Verglichen wird immer mit der 1, weil dort Preis und Menge gleich stark reagieren.",
+     "quelle": "BPM Kap. 4, Folie 215–222",
+     "merke": "Gummiband: <b>elastisch</b> heißt, ein kleiner Zug bewegt viel."
+    },
+    {
+     "frage": "Preis rauf oder runter: Was passiert mit dem Umsatz?",
+     "antwort": [
+      "<b>Elastisch:</b> Preis senken bringt mehr Umsatz",
+      "<b>Unelastisch:</b> Preis erhöhen bringt mehr Umsatz",
+      "<b>Gleich 1:</b> Umsatz bleibt gleich"
+     ],
+     "warum": "Umsatz ist Preis mal Menge. Es gewinnt, was sich prozentual stärker bewegt.",
+     "quelle": "BPM Kap. 4, Folie 227",
+     "merke": "Wenn sie an dir <b>kleben</b> (unelastisch), darfst du teurer werden."
+    },
+    {
+     "frage": "Ist die Elastizität auf einer geraden Preis-Absatz-Funktion überall gleich?",
+     "antwort": [
+      "<b>Nein.</b> Die Steigung ist gleich, die Elastizität ändert sich in <b>jedem Punkt</b>",
+      "Hoher Preis: elastisch. Niedriger Preis: unelastisch"
+     ],
+     "warum": "Bei hohem Preis ist die Menge klein. Dann sind 10 Stück weniger ein großer Prozentsatz.",
+     "quelle": "BPM Kap. 4, Folie 218–222",
+     "merke": "Steigung zählt <b>Stück</b>, Elastizität zählt <b>Prozent</b>."
+    },
+    {
+     "frage": "Was sind Maximalpreis und Sättigungsmenge bei p = a − b · x?",
+     "antwort": [
+      "<b>Maximalpreis:</b> a, dort kauft niemand mehr (x = 0)",
+      "<b>Sättigungsmenge:</b> a / b, so viel geht weg, wenn es nichts kostet (p = 0)"
+     ],
+     "warum": "Mit diesen zwei Punkten zeichnest du die Gerade in zehn Sekunden.",
+     "quelle": "BPM Kap. 4, Folie 214"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "elastizitaet",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 215–222"
+    },
+    {
+     "typ": "mehrere",
+     "frage": "<p>Welche Aussagen stimmen?</p>",
+     "optionen": [
+      [
+       "Man rechnet mit absoluten Änderungen in Stück und Euro",
+       false
+      ],
+      [
+       "Die Elastizität misst, wie stark die Menge auf den Preis reagiert",
+       true
+      ],
+      [
+       "Auf einer Geraden ist die Elastizität überall gleich",
+       false
+      ],
+      [
+       "Man rechnet mit prozentualen Änderungen",
+       true
+      ],
+      [
+       "Bei Elastizität 0,4 steigt der Umsatz, wenn der Preis steigt",
+       true
+      ]
+     ],
+     "loesung": "<p>Solche Sätze eignen sich gut für Richtig-Falsch-Aufgaben. Achte auf „absolut“ und „relativ“.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 215–227"
+    }
+   ]
+  },
+  {
+   "titel": "Marktformen und Cournotscher Punkt",
+   "liste": "4.12",
+   "klausur": "BPM-Übungsklausur, Aufgabe 3.2",
+   "verstehen": {
+    "text": "<p>Ein <b>Monopolist</b> ist allein auf dem Markt. Er kann den Preis wählen, aber die Kunden entscheiden dann über die Menge. Welche Kombination bringt am meisten Gewinn?</p><p>Er verkauft so lange ein Stück mehr, wie es mehr Umsatz bringt, als es kostet. Der beste Punkt ist erreicht, wenn beides gleich ist: <b>Grenzumsatz = Grenzkosten</b>. Das ist der Cournotsche Punkt.</p><p>Beispiel: p = 100 − x und K = 500 + 20x. Der Umsatz ist 100x − x², die Ableitung 100 − 2x. Gleich 20 gesetzt: x = 40. In p eingesetzt: 60 €.</p>",
+    "bild": "bm_cournot",
+    "bildtext": "Schnitt von U′ und K′ gibt die Menge, darüber liegt der Preis",
+    "denkfrage": "Die Fixkosten verdoppeln sich. Was macht der Monopolist mit seinem Preis?",
+    "antwort": "Nichts. Fixkosten fallen beim Ableiten weg, sie verändern den besten Punkt nicht. Nur der Gewinn wird kleiner.",
+    "quelle": "BPM Kap. 4, Folie 228–234"
+   },
+   "karten": [
+    {
+     "frage": "Wie rechnest du den Cournotschen Punkt in fünf Schritten aus?",
+     "antwort": [
+      "1. Umsatz: <b>U = p(x) · x</b>",
+      "2. Ableiten: <b>U′</b> und <b>K′</b>",
+      "3. <b>U′ = K′</b> setzen, nach x auflösen",
+      "4. x in die <b>Preis-Absatz-Funktion</b> einsetzen: Preis",
+      "5. Gewinn = U − K"
+     ],
+     "warum": "Grenzumsatz und Grenzkosten gleich: Das nächste Stück würde nichts mehr bringen.",
+     "quelle": "BPM Kap. 4, Folie 232–234, steht <b>nicht</b> in der Formelsammlung der Übungsklausur",
+     "merke": "<b>Der Preis kommt aus der Preis-Absatz-Funktion</b>, nicht aus U′. Das ist der Klassiker unter den Fehlern°."
+    },
+    {
+     "frage": "Kurzformel: Wo liegt die gewinnmaximale Menge bei p = a − b · x?",
+     "antwort": [
+      "<p class=\"formel\">x = (a − k<sub>v</sub>) / (2 · b)</p>",
+      "k<sub>v</sub> = variable Stückkosten (Grenzkosten)"
+     ],
+     "warum": "U = ax − bx², also U′ = a − 2bx. Gleich k<sub>v</sub> setzen und umstellen. Gut zur Kontrolle, der Rechenweg muss trotzdem dastehen.",
+     "quelle": "Eigene Umformung° aus BPM Kap. 4, Folie 232–234",
+     "merke": "Der Grenzumsatz fällt <b>doppelt so steil</b> wie der Preis. Daher die 2."
+    },
+    {
+     "frage": "Monopol, Oligopol, Polypol: Wie viele Anbieter gibt es?",
+     "antwort": [
+      "<b>Monopol:</b> einer",
+      "<b>Oligopol:</b> wenige",
+      "<b>Polypol:</b> viele",
+      "Immer bei <b>vielen</b> Nachfragern. Sitzt die Marktmacht bei den Nachfragern, heißt es <b>Monopson</b> und <b>Oligopson</b>"
+     ],
+     "warum": "Je weniger Anbieter, desto mehr Macht über den Preis.",
+     "quelle": "BPM Kap. 4, Folie 228",
+     "merke": "<b>Mono</b> = eins (Monolog), <b>oligo</b> = wenige, <b>poly</b> = viele (Polygon)."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "cournot",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 232–234"
+    },
+    {
+     "typ": "reihenfolge",
+     "frage": "<p>Bring die Schritte zum Cournotschen Punkt in die Reihenfolge.</p>",
+     "eintraege": [
+      "Umsatzfunktion aufstellen",
+      "Umsatz und Kosten ableiten",
+      "Ableitungen gleichsetzen",
+      "Menge ausrechnen",
+      "Preis über die Preis-Absatz-Funktion"
+     ],
+     "loesung": "<p>Erst ganz am Ende kommt der Preis. Danach kannst du noch den Gewinn ausrechnen.</p>",
+     "quelle": "BPM Kap. 4, Folie 232–234"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche Marktform ist das?</p>",
+     "gruppen": [
+      "Monopol",
+      "Oligopol",
+      "Polypol"
+     ],
+     "eintraege": [
+      [
+       "Drei Mobilfunknetze, Millionen Kunden",
+       1
+      ],
+      [
+       "Ein einziger Wasserversorger in der Stadt",
+       0
+      ],
+      [
+       "Hunderte Stände auf dem Wochenmarkt",
+       2
+      ]
+     ],
+     "loesung": "<p>Zähl die Anbieter: einer, wenige, viele.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 228"
+    }
+   ]
+  },
+  {
+   "titel": "Preisstrategien und Preisdifferenzierung",
+   "liste": "4.9, 4.10 und 4.15",
+   "verstehen": {
+    "text": "<p>Ein neues Produkt kommt auf den Markt. Zwei Wege:</p><ul><li><b>Skimming</b> (abschöpfen): teuer starten, später senken. Erst zahlen die Fans, dann der Rest.</li><li><b>Penetration</b> (eindringen): billig starten, schnell viele Kunden gewinnen, später vielleicht erhöhen.</li></ul><p><b>Preisdifferenzierung</b> heißt: gleiches Produkt, verschiedene Preise. Jeder soll möglichst nah an seinem <b>Reservationspreis</b> zahlen. Das ist der höchste Preis, den jemand gerade noch zahlt.</p>",
+    "denkfrage": "Warum startet ein neues Handy teuer, ein neuer Streamingdienst aber billig?",
+    "antwort": "Das Handy ist neu und einzigartig, Fans zahlen viel. Beim Streaming zählt, schnell viele Kunden zu binden, bevor andere es tun.",
+    "quelle": "BPM Kap. 4, Folie 197–213, 249–255"
+   },
+   "karten": [
+    {
+     "frage": "Skimming oder Penetration: Wann passt was?",
+     "antwort": [
+      "<b>Skimming:</b> echte Neuheit, wenig Konkurrenz, Kunden reagieren <b>wenig</b> auf den Preis",
+      "<b>Penetration:</b> Kunden reagieren <b>stark</b> auf den Preis, große Mengen senken die Stückkosten, Konkurrenz soll abgeschreckt werden"
+     ],
+     "warum": "Hohe Preise ziehen Konkurrenten an, niedrige halten sie fern.",
+     "quelle": "BPM Kap. 4, Folie 203–206",
+     "merke": "Skimming = <b>Rahm abschöpfen</b>: Das Beste ist oben und kommt zuerst weg."
+    },
+    {
+     "frage": "Von welchen vier Seiten kann man einen Preis festlegen?",
+     "antwort": [
+      "<b>Kosten:</b> Selbstkosten plus Aufschlag",
+      "<b>Gewinn:</b> Preis, mit dem der Zielgewinn klappt",
+      "<b>Wettbewerb:</b> an den anderen ausrichten (Preisführer, Folger, Kämpfer)",
+      "<b>Nachfrage:</b> was Kunden zahlen wollen"
+     ],
+     "warum": "Die Kosten setzen die Untergrenze, die Kunden die Obergrenze, die Konkurrenz liegt dazwischen.",
+     "quelle": "BPM Kap. 4, Folie 207–213",
+     "merke": "<b>KGWN</b>: <b>K</b>luge <b>G</b>eschäftsleute <b>w</b>ählen <b>n</b>üchtern."
+    },
+    {
+     "frage": "Nenne Arten der Preisdifferenzierung mit Beispiel.",
+     "antwort": [
+      "<b>Kundengruppe:</b> Studentenrabatt",
+      "<b>Raum:</b> Autobahnraststätte gegen Dorf",
+      "<b>Zeit:</b> Frühbucher",
+      "<b>Menge:</b> Zehnerkarte",
+      "<b>Kanal:</b> online billiger als im Laden"
+     ],
+     "warum": "Problem dabei: Man braucht Daten über die Kunden, und wer mehr zahlt, findet es schnell unfair.",
+     "quelle": "BPM Kap. 4, Folie 249–255"
+    },
+    {
+     "frage": "Was ist Bundling?",
+     "antwort": [
+      "Mehrere Produkte werden als <b>Paket</b> zu einem Preis verkauft, z. B. ein Menü"
+     ],
+     "warum": "Wer die Pommes allein nicht gekauft hätte, nimmt sie im Paket mit.",
+     "quelle": "BPM Kap. 4, Folie 255",
+     "merke": "<b>Bündel</b> schnüren."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Skimming oder Penetration?</p>",
+     "gruppen": [
+      "Skimming",
+      "Penetration"
+     ],
+     "eintraege": [
+      [
+       "Neue Spielkonsole startet für 700 €, nach einem Jahr 500 €",
+       0
+      ],
+      [
+       "Neuer Lieferdienst verlangt im ersten Jahr fast nichts",
+       1
+      ],
+      [
+       "Ziel: schnell großer Marktanteil",
+       1
+      ],
+      [
+       "Ziel: Entwicklungskosten rasch zurückholen",
+       0
+      ]
+     ],
+     "loesung": "<p>Teuer anfangen und senken: Skimming. Billig anfangen und Menge machen: Penetration.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 203–206"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche Art der Preisdifferenzierung ist das?</p>",
+     "gruppen": [
+      "Gruppe",
+      "Zeit",
+      "Raum",
+      "Menge"
+     ],
+     "eintraege": [
+      [
+       "Kino am Dienstag billiger",
+       1
+      ],
+      [
+       "Seniorenticket",
+       0
+      ],
+      [
+       "Kasten Wasser pro Flasche günstiger",
+       3
+      ],
+      [
+       "Gleiches Medikament in Frankreich billiger",
+       2
+      ]
+     ],
+     "loesung": "<p>Frag: Wovon hängt der Preis ab? Von der Person, dem Zeitpunkt, dem Ort oder der Stückzahl?</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 250–253"
+    }
+   ]
+  }
+ ]
+}

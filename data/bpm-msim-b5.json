@@ -1,0 +1,430 @@
+{
+ "nr": 5,
+ "titel": "Planspiel TOPSIM",
+ "zeitraum": "07.01. bis 10.01.",
+ "kern": "Alles, was du über das Planspiel wissen musst, auch ohne den Bildschirm vor dir. In der alten Teilprüfung kamen sieben von acht Aufgaben aus diesem Bereich.",
+ "lernziele": [
+  {
+   "titel": "Die fünf Kapazitätshebel",
+   "liste": "B.4",
+   "klausur": "MSIM-Teilprüfung 2023, Aufgabe 4 und 7",
+   "verstehen": {
+    "text": "<p>Du willst mehr Geräte bauen, als die Anlagen schaffen. An fünf Stellen kannst du drehen: Anlagen <b>kaufen</b>, Anlagen <b>verkaufen</b> (weniger), besser <b>warten</b>, <b>rationalisieren</b> oder <b>länger laufen</b> lassen.</p><p>Gerechnet wird als Kette: Jeder Schritt wird mit dem vorigen malgenommen.</p>",
+    "denkfrage": "Warum sind Überstunden im Planspiel teuer, selbst wenn du nur ein einziges Gerät mehr brauchst?",
+    "antwort": "Weil sofort eine ganze Schicht mit Aufsicht anfällt. Das kostet 2,5 Mio. €, egal ob für ein Gerät oder tausend. Das sind sprungfixe Kosten.",
+    "quelle": "TOPSIM-Handbuch, S. 18–22"
+   },
+   "karten": [
+    {
+     "frage": "Mit welchen fünf Maßnahmen änderst du in TOPSIM die Fertigungskapazität?",
+     "antwort": [
+      "<b>Investition</b> in neue Anlagen",
+      "<b>Desinvestition</b> alter Anlagen",
+      "<b>Instandhaltung</b>",
+      "<b>Rationalisierung</b>",
+      "<b>Überstunden</b>"
+     ],
+     "warum": "Zwei ändern die Zahl der Anlagen, zwei machen sie besser, eine lässt sie länger laufen.",
+     "quelle": "TOPSIM-Handbuch, S. 19; MSIM-Teilprüfung 2023, Aufgabe 7",
+     "merke": "<b>I</b>gel <b>d</b>ürfen <b>i</b>m <b>R</b>egen <b>ü</b>bernachten."
+    },
+    {
+     "frage": "Wie lautet die Kapazitätskette?",
+     "antwort": [
+      "<p class=\"formel\">Normale Kapazität · Verfügbarkeit · Rationalisierungsindex · Überstundenfaktor</p>"
+     ],
+     "warum": "Alles sind Faktoren um die 1. 0,95 heißt fünf Prozent weniger, 1,05 fünf Prozent mehr.",
+     "quelle": "TOPSIM-Handbuch, S. 20–21",
+     "merke": "Reihenfolge wie im Leben: <b>da</b> sein, <b>laufen</b>, <b>besser</b> laufen, <b>länger</b> laufen."
+    },
+    {
+     "frage": "Was weißt du über Überstunden im Planspiel?",
+     "antwort": [
+      "höchstens <b>+10 %</b>",
+      "starten <b>automatisch</b>, wenn die Kapazität nicht reicht",
+      "kosten <b>2,5 Mio. €</b> je Periode, sprungfix"
+     ],
+     "warum": "Eine zusätzliche Schicht gibt es nur ganz oder gar nicht.",
+     "quelle": "TOPSIM-Handbuch, S. 21, 26"
+    },
+    {
+     "frage": "Formel: Instandhaltung je Stück",
+     "antwort": [
+      "<p class=\"formel\">Instandhaltungsaufwand / (Normalkapazität · Verfügbarkeit)</p>"
+     ],
+     "warum": "Danach vergleichst du: Bringen die zusätzlichen Geräte mehr Gewinn, als die zusätzliche Wartung kostet?",
+     "quelle": "TOPSIM-Handbuch, S. 20; MSIM-Teilprüfung 2023, Aufgabe 4"
+    },
+    {
+     "frage": "Was passiert, wenn du eine Anlage vom Typ A verschrottest?",
+     "antwort": [
+      "Du bekommst nur <b>20 % des Restbuchwerts</b> als Geld",
+      "Der Rest ist <b>Verlust</b> (zusätzliche Abschreibung)",
+      "Sie fehlt schon in <b>dieser</b> Periode"
+     ],
+     "warum": "Verkaufen ist also meistens teuer, wenn die Anlage noch nicht abgeschrieben ist.",
+     "quelle": "TOPSIM-Handbuch, S. 19–20"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "instandhaltung",
+     "quelle": "Eigene Zahlen, Weg wie MSIM-Teilprüfung 2023, Aufgabe 4"
+    },
+    {
+     "typ": "mehrere",
+     "frage": "<p>Was verändert die Kapazität der <b>Fertigungsanlagen</b>?</p>",
+     "optionen": [
+      [
+       "Mehr Werbung",
+       false
+      ],
+      [
+       "Instandhaltung",
+       true
+      ],
+      [
+       "Mehr F&E-Mitarbeiter",
+       false
+      ],
+      [
+       "Desinvestition",
+       true
+      ],
+      [
+       "Rationalisierung",
+       true
+      ]
+     ],
+     "loesung": "<p>Die fünf Hebel: Investition, Desinvestition, Instandhaltung, Rationalisierung, Überstunden.</p>",
+     "quelle": "TOPSIM-Handbuch, S. 19"
+    },
+    {
+     "typ": "zufall",
+     "name": "kapazitaet",
+     "quelle": "Eigene Zahlen, Weg wie TOPSIM-Handbuch, S. 20–21"
+    }
+   ]
+  },
+  {
+   "titel": "Personal und Produktivität",
+   "liste": "B.5",
+   "klausur": "MSIM-Teilprüfung 2023, Aufgabe 2",
+   "verstehen": {
+    "text": "<p>Wie viele Leute brauchst du? Teile die geplante Menge durch das, was eine Person schafft. Eine Person schafft im Planspiel normal <b>50 Geräte</b> pro Periode. Dieser Wert wird mit zwei Indizes malgenommen:</p><ul><li><b>Index I:</b> Prozessoptimierung, Einarbeitung, Qualifikation, Motivation.</li><li><b>Index II:</b> Lernkurve. Wer schon viel gebaut hat, wird schneller.</li></ul>",
+    "denkfrage": "Du stellst auf einen Schlag viele neue Leute ein. Warum steigt die Menge nicht im gleichen Maß?",
+    "antwort": "Neue müssen eingearbeitet werden, der Einarbeitungsindex sinkt. Außerdem drückt zu schnelles Wachstum die Motivation.",
+    "quelle": "TOPSIM-Handbuch, S. 23–28"
+   },
+   "karten": [
+    {
+     "frage": "Formel: Personalbedarf in der Fertigung",
+     "antwort": [
+      "<p class=\"formel\">Menge / Produktivität je Person</p>"
+     ],
+     "warum": "Schafft eine Person 54 Geräte und du brauchst 54.000, sind das 1.000 Leute. Runde immer auf.",
+     "quelle": "TOPSIM-Handbuch, S. 26–28; MSIM-Teilprüfung 2023, Aufgabe 2"
+    },
+    {
+     "frage": "Wie berechnest du die tatsächliche Produktivität?",
+     "antwort": [
+      "<p class=\"formel\">Grundproduktivität · Index I · Index II</p>",
+      "Index I = Prozess · Einarbeitung · Qualifikation · Motivation",
+      "Index II = <b>Lernkurve</b>"
+     ],
+     "warum": "Index I kannst du steuern, Index II kommt mit der Erfahrung von selbst.",
+     "quelle": "TOPSIM-Handbuch, S. 27–28",
+     "merke": "Index I: <b>P</b>ausen <b>e</b>rhöhen <b>q</b>uasi die <b>M</b>otivation. Index II: Übung macht den Meister."
+    },
+    {
+     "frage": "Prozessoptimierung und Training: Was ist der Unterschied bei den Fehlzeiten?",
+     "antwort": [
+      "Beide erhöhen die <b>Produktivität</b>",
+      "<b>Prozessoptimierung</b> erhöht die Fehlzeiten",
+      "<b>Training</b> senkt die Fehlzeiten"
+     ],
+     "warum": "Schneller arbeiten belastet, besser können entlastet.",
+     "quelle": "TOPSIM-Handbuch, S. 26–28",
+     "merke": "<b>T</b>raining <b>t</b>ut gut, <b>P</b>rozess macht <b>p</b>latt."
+    },
+    {
+     "frage": "Was hält die Motivation hoch?",
+     "antwort": [
+      "Auslastung um <b>98 %</b>",
+      "<b>Überschaubares</b> Wachstum, keine Sprünge",
+      "Training und zufriedene Kunden"
+     ],
+     "warum": "Zu wenig Arbeit ist so schlecht wie zu viel. Und Entlassungen verunsichern alle.",
+     "quelle": "TOPSIM-Handbuch, S. 26"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "personal",
+     "quelle": "Eigene Zahlen, Weg wie MSIM-Teilprüfung 2023, Aufgabe 2"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Wie wirkt die Maßnahme auf die <b>Fehlzeiten</b>?</p>",
+     "gruppen": [
+      "steigen",
+      "sinken"
+     ],
+     "eintraege": [
+      [
+       "Projekte zur Prozessoptimierung",
+       0
+      ],
+      [
+       "Mehr Trainingstage",
+       1
+      ],
+      [
+       "Höhere Motivation",
+       1
+      ]
+     ],
+     "loesung": "<p>Belastung treibt die Fehlzeiten hoch, Können und gute Stimmung senken sie.</p>",
+     "quelle": "TOPSIM-Handbuch, S. 26–28"
+    }
+   ]
+  },
+  {
+   "titel": "Erfolgszahlen im Planspiel",
+   "liste": "B.7",
+   "klausur": "MSIM-Teilprüfung 2023, Aufgabe 3 und 8",
+   "verstehen": {
+    "text": "<p>Vier Zahlen zeigen, wie gut deine Firma dasteht: Umsatzrendite, Eigenkapitalrendite, Unternehmenswert und Shareholder Earnings. Die Formeln sind kurz, aber es gibt zwei Fallen: Bei der Eigenkapitalrendite nimmst du das Eigenkapital der <b>Vorperiode</b>, und beim Unternehmenswert brauchst du die Zahl der Aktien: <b>500.000</b>.</p>",
+    "denkfrage": "Warum nimmt man das Eigenkapital der Vorperiode und nicht das aktuelle?",
+    "antwort": "Mit dem Kapital vom Anfang wurde der Gewinn erarbeitet. Im aktuellen Eigenkapital steckt der neue Gewinn schon drin.",
+    "quelle": "TOPSIM-Handbuch, S. 31–32; MSIM-Teilprüfung 2023, Aufgabe 3 und 8"
+   },
+   "karten": [
+    {
+     "frage": "Formeln: Umsatzrendite und Eigenkapitalrendite im Planspiel",
+     "antwort": [
+      "<p class=\"formel\">Umsatzrendite = Betriebsergebnis / Umsatz</p>",
+      "<p class=\"formel\">EK-Rendite = Periodenüberschuss / Eigenkapital der Vorperiode</p>"
+     ],
+     "warum": "Umsatz passt zum Betrieb, Eigenkapital zu dem, was am Ende übrig bleibt.",
+     "quelle": "MSIM-Teilprüfung 2023, Aufgabe 3",
+     "merke": "EK-Rendite: <b>E</b>rst zurückblättern, dann teilen."
+    },
+    {
+     "frage": "Formel: Unternehmenswert",
+     "antwort": [
+      "<p class=\"formel\">Aktienkurs · 500.000 Aktien</p>"
+     ],
+     "warum": "Der Wert der ganzen Firma ist der Wert aller Aktien zusammen.",
+     "quelle": "TOPSIM-Handbuch, S. 32; MSIM-Teilprüfung 2023, Aufgabe 3"
+    },
+    {
+     "frage": "Woraus bestehen die Shareholder Earnings?",
+     "antwort": [
+      "Gezahlte <b>Dividenden</b>",
+      "<b>Kurssteigerungen</b> der Aktie"
+     ],
+     "warum": "Eine Aktionärin verdient auf zwei Wegen: Geld aufs Konto und eine Aktie, die mehr wert ist.",
+     "quelle": "TOPSIM-Handbuch, S. 32; MSIM-Teilprüfung 2023, Aufgabe 8",
+     "merke": "Wie beim Huhn: Es legt <b>Eier</b> (Dividende) und wird selbst <b>schwerer</b> (Kurs)."
+    },
+    {
+     "frage": "Nenne Einflüsse auf den Aktienkurs.",
+     "antwort": [
+      "Eigenkapital und Jahresüberschuss",
+      "Dividende",
+      "Umsatz und Umsatzrendite",
+      "Bekanntheit, Kundenzufriedenheit, Produktqualität",
+      "Planungsqualität",
+      "Fremdkapitalquote"
+     ],
+     "warum": "Anleger schauen auf Gewinn, auf Risiko und auf die Zukunft.",
+     "quelle": "TOPSIM-Handbuch, S. 32",
+     "merke": "Drei Schubladen: <b>Geld</b>, <b>Kunden</b>, <b>Risiko und Planung</b>."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "planspiel",
+     "quelle": "Eigene Zahlen, Weg wie MSIM-Teilprüfung 2023, Aufgabe 3"
+    }
+   ]
+  },
+  {
+   "titel": "Marketing und Marktforschungsbericht",
+   "liste": "B.2 und B.3",
+   "klausur": "MSIM-Teilprüfung 2023, Aufgabe 6",
+   "verstehen": {
+    "text": "<p>Der Preis ist nicht alles. In der alten Prüfung hatten zwei Firmen niedrige Preise und trotzdem kleine Marktanteile. Der Grund stand in den anderen Spalten: zu wenig Werbung, schwächere Technik, der schlechteste Ökologieindex. Und beide hatten nur ihr altes Gerät aufgefrischt, statt ein neues zu bringen.</p><p>So gehst du vor: Preis abhaken, dann <b>Technologieindex, Ökologieindex, Werbung, Vertriebsleute, Bekanntheit, Kundenzufriedenheit</b> mit den anderen vergleichen. Nenne die Zahl und sag, was sie bewirkt.</p>",
+    "denkfrage": "Eine Firma hat einen Technologieindex von 96 und den niedrigsten Preis. Warum kauft trotzdem kaum jemand?",
+    "antwort": "Unter 100 gilt das Produkt als nicht marktreif. Kunden meiden es, da hilft auch ein niedriger Preis nicht.",
+    "quelle": "TOPSIM-Handbuch, S. 8–17; MSIM-Teilprüfung 2023, Aufgabe 6"
+   },
+   "karten": [
+    {
+     "frage": "Was bedeutet ein Technologieindex unter 100?",
+     "antwort": [
+      "Das Gerät gilt als <b>nicht marktreif</b> und wird gemieden",
+      "Auch der <b>Abstand</b> zur Konkurrenz zählt",
+      "Verbessern: mehr <b>F&E-Mitarbeiter</b>"
+     ],
+     "warum": "100 ist der Startwert. Bleibst du stehen, während andere entwickeln, fällst du zurück.",
+     "quelle": "TOPSIM-Handbuch, S. 10, 16"
+    },
+    {
+     "frage": "Welche Entscheidung im Spiel gehört zu welchem P?",
+     "antwort": [
+      "<b>Product:</b> Zahl der F&E-Mitarbeiter",
+      "<b>Price:</b> Absatzpreis",
+      "<b>Place:</b> Zahl der Vertriebsmitarbeiter",
+      "<b>Promotion:</b> Werbung und Corporate Identity"
+     ],
+     "warum": "Place ist hier nicht der Ort, sondern wer das Gerät zum Kunden bringt.",
+     "quelle": "TOPSIM-Handbuch, S. 8",
+     "merke": "<b>P</b>roduct wird <b>erfunden</b>, <b>P</b>rice <b>festgelegt</b>, <b>P</b>lace <b>verkauft</b>, <b>P</b>romotion <b>erzählt</b>."
+    },
+    {
+     "frage": "Werbung und Corporate Identity: Was ist der Unterschied?",
+     "antwort": [
+      "<b>Werbung:</b> wirkt vor allem sofort, für ein Produkt auf einem Markt",
+      "<b>Corporate Identity:</b> wirkt langfristig, für die ganze Firma auf allen Märkten",
+      "Beide: <b>abnehmender Grenznutzen</b>"
+     ],
+     "warum": "Der erste Euro wirkt stark, der millionste kaum noch.",
+     "quelle": "TOPSIM-Handbuch, S. 12–13"
+    },
+    {
+     "frage": "Was macht Kunden im Planspiel zufrieden?",
+     "antwort": [
+      "<b>Stabile oder sinkende</b> Preise",
+      "<b>Pünktlich</b> liefern können",
+      "<b>Wenige Altgeräte</b> ausliefern",
+      "Hoher <b>Umweltindex</b>"
+     ],
+     "warum": "Alles davon merkt der Kunde direkt.",
+     "quelle": "TOPSIM-Handbuch, S. 15",
+     "merke": "<b>PLAU</b>: <b>P</b>reis, <b>L</b>ieferung, <b>A</b>ltgeräte, <b>U</b>mwelt."
+    },
+    {
+     "frage": "Was bringt die Wertanalyse, und was haben alle drei F&E-Wege gemeinsam?",
+     "antwort": [
+      "<b>Wertanalyse:</b> weniger Materialverbrauch",
+      "Technologie, Ökologie und Wertanalyse: alle erhöhen die Kosten für <b>Nacharbeit</b>"
+     ],
+     "warum": "Höhere Ansprüche, mehr Fehler, die man ausbessern muss.",
+     "quelle": "TOPSIM-Handbuch, S. 16"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "offen",
+     "frage": "<p>Firma Nord verlangt 2.850 € und hat 9 % Marktanteil. Der Markt liegt im Schnitt bei 3.000 €. Nord: Technologieindex 98, Werbung 2 Mio. €, Vertrieb 100 Leute. Durchschnitt der anderen: Technologieindex 108, Werbung 7 Mio. €, Vertrieb 105 Leute. Erkläre, warum der Marktanteil niedrig ist.</p>",
+     "punkte": 4,
+     "musterloesung": "<p>Am Preis liegt es nicht, er ist sogar niedriger als im Durchschnitt.</p><p><b>Technologie:</b> 98 liegt unter 100. Das Gerät gilt als nicht marktreif, und der Abstand zu 108 ist groß.</p><p><b>Werbung:</b> 2 statt 7 Mio. €. So wenig nimmt der Kunde kaum wahr. Das günstige Angebot bleibt unbekannt.</p><p>Der Vertrieb ist fast gleich groß und erklärt den Unterschied nicht.</p>",
+     "raster": [
+      [
+       "Preis ausgeschlossen",
+       1
+      ],
+      [
+       "Technologieindex unter 100 = nicht marktreif",
+       1
+      ],
+      [
+       "Werbung viel niedriger als bei den anderen",
+       1
+      ],
+      [
+       "Wirkung auf die Nachfrage erklärt",
+       1
+      ]
+     ],
+     "quelle": "Aufbau wie MSIM-Teilprüfung 2023, Aufgabe 6, eigene Zahlen"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welches P ist betroffen?</p>",
+     "gruppen": [
+      "Product",
+      "Price",
+      "Place",
+      "Promotion"
+     ],
+     "eintraege": [
+      [
+       "20 neue Leute im Vertrieb",
+       2
+      ],
+      [
+       "1 Mio. € mehr für Corporate Identity",
+       3
+      ],
+      [
+       "10 neue Ingenieure in der Entwicklung",
+       0
+      ],
+      [
+       "Gerät kostet jetzt 2.950 €",
+       1
+      ]
+     ],
+     "loesung": "<p>Vertrieb = Place, Firmenbild = Promotion, Entwicklung = Product.</p>",
+     "quelle": "TOPSIM-Handbuch, S. 8"
+    }
+   ]
+  },
+  {
+   "titel": "Geld im Planspiel: Zahlung, Kredit, Rating",
+   "liste": "B.6",
+   "verstehen": {
+    "text": "<p>Auch im Spiel ist Umsatz noch kein Geld. Nur <b>80 %</b> kommen sofort, <b>20 %</b> erst in der nächsten Periode. Reicht die Kasse nicht, springt automatisch ein teurer Überziehungskredit ein. Dein <b>Rating</b> entscheidet, wie teuer Kredite in der nächsten Periode werden.</p>",
+    "denkfrage": "Du verdoppelst deinen Umsatz. Warum kann dir trotzdem das Geld ausgehen?",
+    "antwort": "Material und Löhne zahlst du jetzt voll, aber ein Fünftel des Umsatzes kommt erst später. Wachstum frisst also erst einmal Geld.",
+    "quelle": "TOPSIM-Handbuch, S. 28–31; TOPSIM-Einführung, Folie 20–21"
+   },
+   "karten": [
+    {
+     "frage": "Wann zahlen die Kunden im Planspiel?",
+     "antwort": [
+      "<b>80 %</b> sofort, <b>20 %</b> eine Periode später",
+      "Großabnehmer und Ausschreibungen: <b>100 %</b> sofort"
+     ],
+     "warum": "Die offenen 20 % stehen in der Bilanz als Forderungen.",
+     "quelle": "TOPSIM-Handbuch, S. 28"
+    },
+    {
+     "frage": "Wie wirkt das Rating auf den Zins?",
+     "antwort": [
+      "<b>BB</b> ist die Mitte: ± 0 %",
+      "Jede Stufe besser: <b>−1 %</b>, jede Stufe schlechter: <b>+1 %</b>",
+      "Von AAA (−4 %) bis D (+5 %), gilt in der <b>nächsten</b> Periode"
+     ],
+     "warum": "Die Bank verlangt mehr, wenn sie mehr Angst um ihr Geld hat.",
+     "quelle": "TOPSIM-Handbuch, S. 30; TOPSIM-Einführung, Folie 21"
+    },
+    {
+     "frage": "Welche festen Zahlen aus dem Planspiel solltest du kennen?",
+     "antwort": [
+      "Steuersatz <b>40 %</b>",
+      "<b>500.000</b> Aktien",
+      "Grundproduktivität <b>50</b> Geräte je Person",
+      "Überstunden höchstens <b>10 %</b>"
+     ],
+     "warum": "Diese Zahlen brauchst du beim Rechnen. Sie stehen nicht unbedingt in der Aufgabe.°",
+     "quelle": "TOPSIM-Handbuch, S. 26, 31–32",
+     "merke": "<b>40, 50, 500.000, 10</b>: Schreib sie einmal auf einen Zettel an den Kühlschrank."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "zahlungsziel",
+     "quelle": "Eigene Zahlen, Weg wie TOPSIM-Handbuch, S. 28"
+    }
+   ]
+  }
+ ]
+}

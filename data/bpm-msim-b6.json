@@ -1,0 +1,858 @@
+{
+ "nr": 6,
+ "titel": "Strategie und Marketing",
+ "zeitraum": "11.01. bis 14.01.",
+ "kern": "Hier geht es um Modelle mit festen Bausteinen: Matrizen, Listen, Abkürzungen. Rechnen musst du kaum. Fang mit den drei Lernzielen an, die ein 🎯 haben.",
+ "lernziele": [
+  {
+   "titel": "Verkäufermarkt, Käufermarkt, Marketing-Mix",
+   "liste": "4.1 bis 4.3",
+   "klausur": "BPM-Übungsklausur, Aufgabe 1c",
+   "verstehen": {
+    "text": "<p>Früher gab es zu wenig Waren, da war Verkaufen leicht: <b>Verkäufermarkt</b>. Heute gibt es von fast allem zu viel, jetzt wählt der Kunde: <b>Käufermarkt</b>. Erst dadurch wurde Marketing wichtig.</p><p>Marketing arbeitet mit vier Hebeln, den <b>4 P</b>. Davor kommt die Frage, wen man überhaupt ansprechen will: <b>STP</b>, also aufteilen, auswählen, sich einen Platz im Kopf des Kunden suchen.</p>",
+    "denkfrage": "Karten für ein ausverkauftes Konzert: Käufer- oder Verkäufermarkt?",
+    "antwort": "Verkäufermarkt. Mehr Leute wollen Karten, als es gibt. Der Veranstalter hat die Macht.",
+    "quelle": "BPM Kap. 4, Folie 130–150"
+   },
+   "karten": [
+    {
+     "frage": "Verkäufermarkt und Käufermarkt: Was ist der Unterschied?",
+     "antwort": [
+      "<b>Verkäufermarkt:</b> Nachfrage größer als Angebot, Mangel, Engpass ist die <b>Produktion</b>",
+      "<b>Käufermarkt:</b> Angebot größer als Nachfrage, Überfluss, Engpass ist der <b>Absatz</b>"
+     ],
+     "warum": "Wer knapp ist, hat die Macht: im Mangel der Verkäufer, im Überfluss der Käufer.",
+     "quelle": "BPM Kap. 4, Folie 131",
+     "merke": "Der Name sagt, <b>wer das Sagen hat</b>."
+    },
+    {
+     "frage": "Wie heißen die 4 P und was gehört dazu?",
+     "antwort": [
+      "<b>Product:</b> Qualität, Marke, Service",
+      "<b>Price:</b> Preis, Rabatte",
+      "<b>Place:</b> Vertriebsweg",
+      "<b>Promotion:</b> Werbung, Kommunikation"
+     ],
+     "warum": "Alle vier müssen zueinander passen. Eine Luxusuhr beim Discounter funktioniert nicht.",
+     "quelle": "BPM Kap. 4, Folie 134–136"
+    },
+    {
+     "frage": "Was heißt STP?",
+     "antwort": [
+      "<b>S</b>egmentierung: Markt in ähnliche Gruppen teilen",
+      "<b>T</b>argeting: Gruppen auswählen",
+      "<b>P</b>ositionierung: Wofür sollen wir bei ihnen stehen?"
+     ],
+     "warum": "Erst teilen, dann wählen, dann das Bild formen. Danach kommen die 4 P.",
+     "quelle": "BPM Kap. 4, Folie 135",
+     "merke": "Torte: <b>s</b>chneiden, ein Stück <b>t</b>reffen, <b>P</b>latz auf dem Teller."
+    },
+    {
+     "frage": "Nach welchen Kriterien teilt man Kunden ein?",
+     "antwort": [
+      "<b>Geografisch:</b> Wohnort",
+      "<b>Soziodemografisch:</b> Alter, Einkommen",
+      "<b>Psychografisch:</b> Lebensstil, Werte",
+      "<b>Verhalten:</b> Wie oft wird gekauft?",
+      "<b>Nutzen:</b> Was ist wichtig, z. B. Preis oder Komfort?"
+     ],
+     "warum": "Je weiter unten, desto näher am Kauf, aber desto schwerer zu messen.°",
+     "quelle": "BPM Kap. 4, Folie 138–146",
+     "merke": "<b>Wo, wer, wie denkend, wie kaufend, wozu?</b>"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "auswahl",
+     "frage": "<p>Richtig oder falsch: „Ein Verkäufermarkt entsteht, wenn es von allem zu viel gibt.“</p>",
+     "optionen": [
+      [
+       "Falsch",
+       "Genau. Überfluss führt zum Käufermarkt, weil die Kunden wählen können."
+      ],
+      [
+       "Richtig",
+       "Nein. Der Verkäufer hat die Macht, wenn die Ware <b>knapp</b> ist."
+      ]
+     ],
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 131"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welches Kriterium ist das?</p>",
+     "gruppen": [
+      "Geografisch",
+      "Soziodemogr.",
+      "Psychografisch",
+      "Verhalten"
+     ],
+     "eintraege": [
+      [
+       "Leute über 65",
+       1
+      ],
+      [
+       "Kunden, die jede Woche bestellen",
+       3
+      ],
+      [
+       "Umweltbewusste",
+       2
+      ],
+      [
+       "Alle in Baden-Württemberg",
+       0
+      ]
+     ],
+     "loesung": "<p>Alter ist soziodemografisch, Werte sind psychografisch.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 139–146"
+    }
+   ]
+  },
+  {
+   "titel": "Variation, Differenzierung, Diversifikation",
+   "liste": "4.4 und 4.8",
+   "klausur": "BPM-Übungsklausur, Aufgaben 1d und 2b",
+   "verstehen": {
+    "text": "<p>Ein Hersteller hat einen Laufschuh. Drei Möglichkeiten:</p><ul><li><b>Variation:</b> Der neue Schuh <b>ersetzt</b> den alten. Danach gibt es wieder einen.</li><li><b>Differenzierung:</b> Es kommt eine Version für Regen <b>dazu</b>. Danach gibt es zwei.</li><li><b>Diversifikation:</b> Er verkauft jetzt auch <b>etwas ganz anderes</b>, zum Beispiel Fitnessuhren.</li></ul><p>Frag immer: Bleibt das alte Produkt, und ist das neue verwandt?</p>",
+    "denkfrage": "Welche Gefahr hat die Differenzierung?",
+    "antwort": "<b>Kannibalisierung</b>: Kunden kaufen die neue Version statt der alten. Der Umsatz wandert nur, statt zu wachsen.",
+    "quelle": "BPM Kap. 4, Folie 152–160, 192–195"
+   },
+   "karten": [
+    {
+     "frage": "Variation, Differenzierung, Diversifikation: Was passiert mit Breite und Tiefe?",
+     "antwort": [
+      "<b>Variation:</b> alt wird ersetzt, Breite und Tiefe <b>gleich</b>",
+      "<b>Differenzierung:</b> Variante dazu, <b>Tiefe</b> steigt",
+      "<b>Diversifikation:</b> neue Produktart, <b>Breite</b> steigt"
+     ],
+     "warum": "Breite zählt die Produktlinien, Tiefe die Varianten in einer Linie.",
+     "quelle": "BPM Kap. 4, Folie 156, 192–195",
+     "merke": "Varia<b>tion</b> = Rota<b>tion</b> (einer raus, einer rein). Differenzierung geht in die <b>Tiefe</b>. <b>Div</b>ersifikation macht <b>div</b>erse Dinge."
+    },
+    {
+     "frage": "Warum differenziert man Produkte? Nenne drei Motive.",
+     "antwort": [
+      "<b>Neue Kundengruppen</b> erreichen",
+      "Auf <b>geänderte Wünsche</b> reagieren",
+      "Den <b>guten Ruf</b> auf die neue Variante übertragen"
+     ],
+     "warum": "Eine bekannte Marke erweitern ist billiger, als eine neue aufzubauen.",
+     "quelle": "BPM Kap. 4, Folie 193–194; BPM-Übungsklausur, Aufgabe 2b",
+     "merke": "<b>Neue Leute, neue Wünsche, alter Ruhm.</b>"
+    },
+    {
+     "frage": "Vertikale und horizontale Differenzierung?",
+     "antwort": [
+      "<b>Vertikal:</b> andere Qualität und anderer Preis, z. B. Basis und Pro",
+      "<b>Horizontal:</b> andere Eigenschaft bei ähnlichem Preis, z. B. andere Farbe oder Funktion"
+     ],
+     "warum": "Vertikal wie eine Leiter: besser oder schlechter. Horizontal: einfach anders.",
+     "quelle": "BPM Kap. 4, Folie 193–194"
+    },
+    {
+     "frage": "Welche Phasen hat der Produktlebenszyklus?",
+     "antwort": [
+      "<b>Einführung</b>",
+      "<b>Wachstum</b>",
+      "<b>Reife</b>",
+      "<b>Sättigung</b>",
+      "<b>Rückgang</b>"
+     ],
+     "warum": "Am Anfang kostet ein Produkt mehr, als es bringt. Am meisten verdient man in der Mitte.",
+     "quelle": "BPM Kap. 4, Folie 159",
+     "merke": "<b>E</b>in <b>W</b>al <b>r</b>eist <b>s</b>elten <b>r</b>ückwärts."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Was macht die Firma?</p>",
+     "gruppen": [
+      "Variation",
+      "Differenzierung",
+      "Diversifikation"
+     ],
+     "eintraege": [
+      [
+       "Das neue Modell löst das alte ab, das alte wird nicht mehr verkauft",
+       0
+      ],
+      [
+       "Eine Limo bekommt eine zuckerfreie Schwester",
+       1
+      ],
+      [
+       "Ein Motorradbauer verkauft jetzt Klaviere",
+       2
+      ],
+      [
+       "Eine Zahnpasta gibt es jetzt auch für Kinder",
+       1
+      ]
+     ],
+     "loesung": "<p>Ersetzt: Variation. Dazu und verwandt: Differenzierung. Dazu und fremd: Diversifikation.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 192–195"
+    },
+    {
+     "typ": "offen",
+     "frage": "<p>Was ist Produktdifferenzierung? Gib ein eigenes Beispiel und nenne zwei Motive.</p>",
+     "punkte": 5,
+     "musterloesung": "<p>Zu einem vorhandenen Produkt kommt eine weitere Variante dazu. Das ursprüngliche Produkt bleibt im Angebot, das Programm wird tiefer.</p><p>Beispiel: Ein Fahrradhersteller bietet sein Stadtrad zusätzlich mit Kindersitz-Rahmen an.</p><p>Motive: neue Kundengruppen gewinnen, auf geänderte Wünsche reagieren, das gute Image übertragen.</p>",
+     "raster": [
+      [
+       "Variante kommt dazu",
+       1
+      ],
+      [
+       "Ursprüngliches Produkt bleibt",
+       1
+      ],
+      [
+       "Passendes Beispiel",
+       1
+      ],
+      [
+       "Zwei Motive",
+       2
+      ]
+     ],
+     "quelle": "Aufbau wie BPM-Übungsklausur, Aufgabe 2b, eigene Musterlösung"
+    },
+    {
+     "typ": "reihenfolge",
+     "frage": "<p>Bring die Phasen des Lebenszyklus in die Reihenfolge.</p>",
+     "eintraege": [
+      "Einführung",
+      "Wachstum",
+      "Reife",
+      "Sättigung",
+      "Rückgang"
+     ],
+     "loesung": "<p>Ein Wal reist selten rückwärts.</p>",
+     "quelle": "BPM Kap. 4, Folie 159"
+    }
+   ]
+  },
+  {
+   "titel": "BCG-Matrix",
+   "liste": "3.9",
+   "klausur": "BPM-Übungsklausur, Aufgabe 2a",
+   "verstehen": {
+    "text": "<p>Du hast zehn Produkte und zu wenig Geld für alle. Die BCG-Matrix sortiert sie nach zwei Fragen: <b>Wächst der Markt?</b> Und: <b>Sind wir dort stark?</b></p><p>Dahinter stecken zwei Ideen. Das Marktwachstum kommt aus dem Lebenszyklus. Der Marktanteil kommt aus der Erfahrungskurve: Wer viel verkauft, baut billiger.</p><p>Der Trick ist die Mischung: Die <b>Cash Cows</b> verdienen das Geld, das du in <b>Stars</b> und <b>Question Marks</b> steckst.</p>",
+    "bild": "bm_bcg",
+    "bildtext": "Geld fließt von der Kuh zu Stern und Fragezeichen",
+    "denkfrage": "Eine Firma hat nur Cash Cows. Ist das gut?",
+    "antwort": "Heute ja, morgen nein. Die Kühe geben Milch, aber sie werden älter, und kein Nachwuchs wächst heran.",
+    "quelle": "BPM Kap. 3, Folie 120–121"
+   },
+   "karten": [
+    {
+     "frage": "Was steht an den Achsen der BCG-Matrix?",
+     "antwort": [
+      "Senkrecht: <b>Marktwachstum</b>",
+      "Waagerecht: <b>relativer Marktanteil</b>",
+      "<p class=\"formel\">relativer Marktanteil = eigener Anteil / Anteil des stärksten Konkurrenten</p>"
+     ],
+     "warum": "Über 1 bist du Marktführer. Unter 1 ist jemand größer als du.",
+     "quelle": "BPM Kap. 3, Folie 120–121",
+     "merke": "Hoch steht, was in die <b>Höhe wächst</b>."
+    },
+    {
+     "frage": "Nenne die vier Felder und was du mit ihnen machst.",
+     "antwort": [
+      "<b>Question Mark</b> (Wachstum hoch, Anteil klein): entscheiden, investieren oder raus",
+      "<b>Star</b> (beides hoch): investieren",
+      "<b>Cash Cow</b> (Wachstum klein, Anteil hoch): melken",
+      "<b>Poor Dog</b> (beides klein): abstoßen, wenn er Verlust macht"
+     ],
+     "warum": "Wo der Markt nicht mehr wächst, lohnt es kaum noch, Geld hineinzustecken.",
+     "quelle": "BPM Kap. 3, Folie 120–121",
+     "merke": "Lebenslauf: <b>Fragezeichen</b> wird <b>Stern</b>, wird <b>Kuh</b>, wird <b>Hund</b>."
+    },
+    {
+     "frage": "Welche zwei Konzepte stecken hinter den Achsen?",
+     "antwort": [
+      "Marktwachstum: <b>Lebenszyklus</b>",
+      "Relativer Marktanteil: <b>Erfahrungskurve</b> (mehr Menge, kleinere Stückkosten)"
+     ],
+     "warum": "Danach wird oft mit „Idee“ oder „Konzept“ gefragt, nicht nur nach den Tieren.",
+     "quelle": "BPM Kap. 3, Folie 120–121; BPM-Übungsklausur, Aufgabe 2a"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "marktanteil",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 120–121"
+    },
+    {
+     "typ": "offen",
+     "frage": "<p>Erkläre die BCG-Matrix: Aufbau, Idee und wie man sie anwendet.</p>",
+     "punkte": 6,
+     "musterloesung": "<p><b>Aufbau:</b> Senkrecht steht das Marktwachstum, waagerecht der eigene Marktanteil im Verhältnis zum stärksten Konkurrenten. Es entstehen vier Felder: Question Marks, Stars, Cash Cows, Poor Dogs.</p><p><b>Idee:</b> Produkte haben einen Lebenszyklus, und ein großer Anteil senkt über die Erfahrung die Stückkosten. Das Programm soll ausgewogen sein.</p><p><b>Anwendung:</b> Produkte einordnen und daraus ableiten, wohin das Geld fließt. Cash Cows liefern es, Stars und ausgewählte Question Marks bekommen es, Poor Dogs werden abgestoßen.</p>",
+     "raster": [
+      [
+       "Beide Achsen richtig",
+       2
+      ],
+      [
+       "Vier Felder genannt",
+       1
+      ],
+      [
+       "Idee: Lebenszyklus, Erfahrung oder Ausgleich",
+       1
+      ],
+      [
+       "Passende Handlung je Feld",
+       2
+      ]
+     ],
+     "quelle": "Aufbau wie BPM-Übungsklausur, Aufgabe 2a, eigene Musterlösung"
+    }
+   ]
+  },
+  {
+   "titel": "Porter und Ansoff",
+   "liste": "3.3 und 3.4",
+   "verstehen": {
+    "text": "<p><b>Porter</b> fragt: <b>Wie gewinnen wir</b> gegen die Konkurrenz? Entweder sind wir die Billigsten, oder wir sind besonders. Und das entweder für alle oder nur für eine Nische.</p><p><b>Ansoff</b> fragt: <b>Wie wachsen wir?</b> Mit altem oder neuem Produkt, auf altem oder neuem Markt. Je mehr neu ist, desto riskanter.</p>",
+    "denkfrage": "Warum ist „billig und besonders zugleich“ schwer?",
+    "antwort": "Besonderes kostet Geld, billig sein heißt sparen. Wer beides halb macht, ist weder die beste noch die günstigste Wahl. Hybride Strategien versuchen es trotzdem, nacheinander oder gleichzeitig.",
+    "quelle": "BPM Kap. 3, Folie 81–93"
+   },
+   "karten": [
+    {
+     "frage": "Welche Wettbewerbsstrategien nennt Porter?",
+     "antwort": [
+      "<b>Kostenführerschaft:</b> für alle, über den Preis",
+      "<b>Qualitätsführerschaft</b> (Differenzierung): für alle, über die Leistung",
+      "<b>Nische:</b> nur ein Teilmarkt, dort mit Kosten- oder Qualitätsfokus"
+     ],
+     "warum": "Zwei Fragen reichen: Preis oder Leistung? Ganzer Markt oder ein Stück?",
+     "quelle": "BPM Kap. 3, Folie 81–87",
+     "merke": "<b>Billig, besonders oder klein und fein.</b>"
+    },
+    {
+     "frage": "Nenne die vier Felder der Ansoff-Matrix.",
+     "antwort": [
+      "altes Produkt, alter Markt: <b>Marktdurchdringung</b>",
+      "neues Produkt, alter Markt: <b>Produktentwicklung</b>",
+      "altes Produkt, neuer Markt: <b>Marktentwicklung</b>",
+      "beides neu: <b>Diversifikation</b>"
+     ],
+     "warum": "Entwickelt wird immer das, was neu ist: Produkt oder Markt.",
+     "quelle": "BPM Kap. 3, Folie 88–93",
+     "merke": "Der Name verrät das <b>Neue</b>: <b>Produkt</b>entwicklung, <b>Markt</b>entwicklung. Alles neu heißt Diversifikation."
+    },
+    {
+     "frage": "Welche drei Arten der Diversifikation gibt es?",
+     "antwort": [
+      "<b>Horizontal:</b> verwandt, gleiche Stufe (Saft zu Limonade)",
+      "<b>Vertikal:</b> Stufe davor oder danach (Bäcker kauft eine Mühle)",
+      "<b>Lateral:</b> kein Zusammenhang (Bäcker verkauft Handys)"
+     ],
+     "warum": "Lateral streut das Risiko am stärksten, aber man kennt sich dort nicht aus.",
+     "quelle": "BPM Kap. 3, Folie 91–93",
+     "merke": "Horizontal = <b>neben</b>an, vertikal = <b>rauf oder runter</b> in der Kette, lateral = <b>ganz woanders</b>."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welches Ansoff-Feld?</p>",
+     "gruppen": [
+      "Durchdringung",
+      "Produktentw.",
+      "Marktentw.",
+      "Diversifik."
+     ],
+     "eintraege": [
+      [
+       "Müslihersteller startet mit dem alten Müsli in Polen",
+       2
+      ],
+      [
+       "Müslihersteller bringt für seine Kunden einen Riegel",
+       1
+      ],
+      [
+       "Müslihersteller macht mehr Werbung für das alte Müsli",
+       0
+      ],
+      [
+       "Müslihersteller eröffnet Hotels für Geschäftsreisende",
+       3
+      ]
+     ],
+     "loesung": "<p>Prüfe zwei Dinge: Ist das Produkt neu? Ist der Markt neu?</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 88–93"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche Strategie nach Porter?</p>",
+     "gruppen": [
+      "Kosten",
+      "Qualität",
+      "Nische"
+     ],
+     "eintraege": [
+      [
+       "Billigflieger mit nur einem Flugzeugtyp",
+       0
+      ],
+      [
+       "Hersteller von Schuhen nur für Kletterer",
+       2
+      ],
+      [
+       "Bekannte Designmarke mit weltweitem Verkauf",
+       1
+      ]
+     ],
+     "loesung": "<p>Kletterschuhe: nur ein kleiner Teilmarkt, also Nische.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 81–87"
+    }
+   ]
+  },
+  {
+   "titel": "Umfeld und Firma analysieren: PESTEL, Five Forces, VRIO, SWOT",
+   "liste": "3.6, 3.8 und 3.10",
+   "verstehen": {
+    "text": "<p>Du schaust von außen nach innen:</p><ol><li><b>PESTEL:</b> die große Welt, zum Beispiel Gesetze und Technik.</li><li><b>Five Forces:</b> deine Branche. Wer drückt auf deinen Gewinn?</li><li><b>VRIO:</b> deine eigenen Stärken. Kann man sie nachmachen?</li><li><b>SWOT:</b> alles zusammen auf einer Seite.</li></ol>",
+    "denkfrage": "Ist ein neues Gesetz eine Schwäche oder ein Risiko?",
+    "antwort": "Ein <b>Risiko</b> (Threat) oder eine Chance, denn es kommt von außen. Schwächen sind immer innen, zum Beispiel alte Maschinen.",
+    "quelle": "BPM Kap. 3, Folie 103–125"
+   },
+   "karten": [
+    {
+     "frage": "Wofür steht PESTEL?",
+     "antwort": [
+      "<b>P</b>olitical: Politik",
+      "<b>E</b>conomic: Wirtschaft",
+      "<b>S</b>ocial: Gesellschaft",
+      "<b>T</b>echnical: Technik",
+      "<b>E</b>nvironmental: Umwelt",
+      "<b>L</b>egal: Recht"
+     ],
+     "warum": "Sechs Fächer, damit du beim Blick nach draußen nichts vergisst. Ändern kannst du diese Dinge nicht, nur darauf reagieren.",
+     "quelle": "BPM Kap. 3, Folie 108",
+     "merke": "<b>P</b>eter <b>e</b>rzählt <b>S</b>usi <b>t</b>äglich <b>e</b>inen <b>L</b>acher."
+    },
+    {
+     "frage": "Nenne die fünf Kräfte nach Porter.",
+     "antwort": [
+      "<b>Rivalität</b> in der Branche",
+      "<b>Neue</b> Wettbewerber",
+      "Macht der <b>Kunden</b>",
+      "Macht der <b>Lieferanten</b>",
+      "<b>Ersatzprodukte</b>"
+     ],
+     "warum": "Je stärker die Kräfte, desto weniger Gewinn bleibt in der Branche.",
+     "quelle": "BPM Kap. 3, Folie 109–114",
+     "merke": "Du stehst in der <b>Mitte</b> (Rivalen). Links Lieferanten, rechts Kunden, oben Neue, unten Ersatz."
+    },
+    {
+     "frage": "Wofür steht VRIO?",
+     "antwort": [
+      "<b>V</b>alue: Bringt es etwas?",
+      "<b>R</b>arity: Ist es selten?",
+      "<b>I</b>mitability: Ist es schwer nachzumachen?",
+      "<b>O</b>rganization: Kann die Firma es nutzen?"
+     ],
+     "warum": "Nur vier Mal Ja gibt einen dauerhaften Vorteil. Fehlt etwas, ist der Vorsprung bald weg.",
+     "quelle": "BPM Kap. 3, Folie 117–119",
+     "merke": "<b>Wertvoll, rar, unkopierbar, organisiert.</b>"
+    },
+    {
+     "frage": "SWOT: Was ist innen, was ist außen?",
+     "antwort": [
+      "<b>Innen:</b> Strengths (Stärken), Weaknesses (Schwächen)",
+      "<b>Außen:</b> Opportunities (Chancen), Threats (Risiken)",
+      "Danach <b>kombinieren</b>, z. B. Stärken nutzen, um Chancen zu ergreifen"
+     ],
+     "warum": "Die Liste allein bringt nichts. Erst aus der Kombination entsteht eine Strategie.",
+     "quelle": "BPM Kap. 3, Folie 103–104, 122–125",
+     "merke": "<b>SW</b> = <b>s</b>elbst <b>w</b>irken können. <b>OT</b> = <b>o</b>hne unser <b>T</b>un."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>SWOT: Wohin gehört der Punkt?</p>",
+     "gruppen": [
+      "Stärke",
+      "Schwäche",
+      "Chance",
+      "Risiko"
+     ],
+     "eintraege": [
+      [
+       "Eigene Patente",
+       0
+      ],
+      [
+       "Neuer Konkurrent aus Asien",
+       3
+      ],
+      [
+       "Alte Software im Lager",
+       1
+      ],
+      [
+       "Nachfrage nach Radwegen wächst",
+       2
+      ],
+      [
+       "Rohstoffpreise steigen weltweit",
+       3
+      ]
+     ],
+     "loesung": "<p>Erst fragen: innen oder außen? Dann: gut oder schlecht?</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 103–104"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche der fünf Kräfte?</p>",
+     "gruppen": [
+      "Rivalität",
+      "Neue",
+      "Kunden",
+      "Lieferanten",
+      "Ersatz"
+     ],
+     "eintraege": [
+      [
+       "Streaming nimmt dem Kino Besucher weg",
+       4
+      ],
+      [
+       "Nur eine Firma verkauft den nötigen Chip",
+       3
+      ],
+      [
+       "Zwei Supermärkte kaufen 80 % der Ware",
+       2
+      ],
+      [
+       "Discounter unterbieten sich jede Woche",
+       0
+      ],
+      [
+       "Ein Onlineriese steigt in die Branche ein",
+       1
+      ]
+     ],
+     "loesung": "<p>Streaming ist kein Kino, erfüllt aber denselben Wunsch: Ersatzprodukt.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 109–114"
+    }
+   ]
+  },
+  {
+   "titel": "Leitbild, Ziele und Geschäftsmodell",
+   "liste": "2.1 bis 2.4, 3.1 und 3.5",
+   "verstehen": {
+    "text": "<p>Oben steht der Sinn, unten das konkrete Tun: <b>Purpose</b> (warum gibt es uns?), <b>Vision</b> (wo wollen wir hin?), <b>Mission</b> (was tun wir dafür?), <b>Strategie</b> (wie kommen wir dorthin?).</p><p>Ein <b>Geschäftsmodell</b> beantwortet vier W: <b>Wer</b> ist der Kunde, <b>Was</b> bekommt er, <b>Wie</b> stellen wir es her, wie entsteht <b>Wert</b> für uns, also Geld?</p>",
+    "denkfrage": "Was ist ein gutes Beispiel für ein SMARTes Ziel?",
+    "antwort": "„Bis 30. Juni senken wir die Lieferzeit von fünf auf drei Tage.“ Genau, messbar, erreichbar und mit Datum. „Wir wollen schneller werden“ ist es nicht.",
+    "quelle": "BPM Kap. 2, Folie 49–67; BPM Kap. 3, Folie 71–102"
+   },
+   "karten": [
+    {
+     "frage": "Welche vier Fragen beschreiben ein Geschäftsmodell?",
+     "antwort": [
+      "<b>Wer?</b> Zielkunden",
+      "<b>Was?</b> Nutzenversprechen",
+      "<b>Wie?</b> Wertschöpfung",
+      "<b>Wert?</b> Ertragsmechanik, also womit verdienen wir?"
+     ],
+     "warum": "Wer an zwei der vier Stellen etwas ändert, hat meist schon ein neues Geschäftsmodell.°",
+     "quelle": "BPM Kap. 2, Folie 51–58",
+     "merke": "<b>Vier W.</b> Test an einem Beispiel, das du kennst: Wer, was, wie, Wert bei Netflix?"
+    },
+    {
+     "frage": "Nenne die neun Felder des Business Model Canvas.",
+     "antwort": [
+      "Mitte: <b>Nutzenversprechen</b>",
+      "Rechts: <b>Kundengruppen, Kundenbeziehungen, Kanäle</b>",
+      "Links: <b>Partner, Aktivitäten, Ressourcen</b>",
+      "Unten: <b>Kosten, Einnahmen</b>"
+     ],
+     "warum": "Rechts steht der Kunde, links die eigene Werkstatt, unten das Geld.",
+     "quelle": "BPM Kap. 2, Folie 65–67",
+     "merke": "<b>1 + 3 + 3 + 2 = 9.</b> Versprechen, Kunde, Werkstatt, Geld."
+    },
+    {
+     "frage": "Wofür steht SMART?",
+     "antwort": [
+      "<b>S</b>pecific: genau",
+      "<b>M</b>easurable: messbar",
+      "<b>A</b>ttainable: erreichbar",
+      "<b>R</b>ealistic: realistisch",
+      "<b>T</b>imed: mit Datum"
+     ],
+     "warum": "Ohne Zahl und Datum weiß am Ende niemand, ob das Ziel erreicht ist.",
+     "quelle": "BPM Kap. 3, Folie 95"
+    },
+    {
+     "frage": "Purpose, Vision, Mission, Strategie: Welche Frage gehört wozu?",
+     "antwort": [
+      "<b>Purpose:</b> Warum gibt es uns?",
+      "<b>Vision:</b> Wo wollen wir hin?",
+      "<b>Mission:</b> Was tun wir dafür?",
+      "<b>Strategie:</b> Auf welchem Weg?"
+     ],
+     "warum": "Von oben nach unten wird es konkreter.",
+     "quelle": "BPM Kap. 3, Folie 74",
+     "merke": "Reise: <b>Grund, Ziel, Auftrag, Route.</b>"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche der vier Fragen beantwortet der Satz?</p>",
+     "gruppen": [
+      "Wer",
+      "Was",
+      "Wie",
+      "Wert"
+     ],
+     "eintraege": [
+      [
+       "Familien mit kleinen Kindern",
+       0
+      ],
+      [
+       "Monatliches Abo für 9 €",
+       3
+      ],
+      [
+       "Eigene Lagerhallen und Kuriere",
+       2
+      ],
+      [
+       "Frische Windeln, bevor sie ausgehen",
+       1
+      ]
+     ],
+     "loesung": "<p>Kunde, Versprechen, Herstellung, Einnahmen.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 2, Folie 51–58"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche Seite im Canvas?</p>",
+     "gruppen": [
+      "Kunde (rechts)",
+      "Werkstatt (links)",
+      "Geld (unten)"
+     ],
+     "eintraege": [
+      [
+       "Vertriebskanäle",
+       0
+      ],
+      [
+       "Schlüsselpartner",
+       1
+      ],
+      [
+       "Einnahmequellen",
+       2
+      ],
+      [
+       "Schlüsselressourcen",
+       1
+      ],
+      [
+       "Kundenbeziehungen",
+       0
+      ],
+      [
+       "Kostenstruktur",
+       2
+      ]
+     ],
+     "loesung": "<p>Das Nutzenversprechen steht in der Mitte und verbindet alles.</p>",
+     "quelle": "BPM Kap. 2, Folie 65"
+    }
+   ]
+  },
+  {
+   "titel": "Innovation und Einführung",
+   "liste": "4.6 und 4.7",
+   "verstehen": {
+    "text": "<p>Neu ist nicht gleich neu. <b>Inkrementell</b> heißt, etwas Bekanntes wird Schritt für Schritt besser. <b>Radikal</b> heißt, es ist wirklich etwas Neues. <b>Disruptiv</b> heißt, das Neue verdrängt nach und nach das Alte, oft aus einer einfachen Ecke heraus.</p><p>Beim Kaufen sind die Menschen verschieden schnell. Rogers teilt sie in fünf Gruppen, von den Mutigen bis zu den Nachzüglern.</p>",
+    "denkfrage": "Warum sollte man bei einem neuen Produkt nicht gleich die breite Masse ansprechen?",
+    "antwort": "Die Mehrheit wartet, bis andere es ausprobiert haben. Erst die Innovatoren und frühen Übernehmer machen es bekannt.",
+    "quelle": "BPM Kap. 4, Folie 174–191"
+   },
+   "karten": [
+    {
+     "frage": "Welche fünf Käufergruppen nennt Rogers, mit Prozenten?",
+     "antwort": [
+      "Innovatoren <b>2,5 %</b>",
+      "Frühe Adopter <b>13,5 %</b>",
+      "Frühe Mehrheit <b>34 %</b>",
+      "Späte Mehrheit <b>34 %</b>",
+      "Nachzügler <b>16 %</b>"
+     ],
+     "warum": "Die Zahlen folgen einer Glockenkurve: außen wenige, in der Mitte viele.",
+     "quelle": "BPM Kap. 4, Folie 183",
+     "merke": "Merk dir <b>34 + 34</b> in der Mitte. Links und rechts bleiben je 16. Links teilst du auf: 2,5 + 13,5."
+    },
+    {
+     "frage": "Pionier oder Folger: Was spricht für was?",
+     "antwort": [
+      "<b>Pionier:</b> Vorsprung, Ruf als Erster, anfangs keine Konkurrenz. Aber hohes Risiko und hohe Kosten",
+      "<b>Folger:</b> lernt aus fremden Fehlern, spart Entwicklung. Aber der beste Platz ist schon weg"
+     ],
+     "warum": "Zwischen den beiden gibt es den schnellen Folger (Fast Follower), der kurz nach dem Pionier startet.",
+     "quelle": "BPM Kap. 4, Folie 186–188"
+    },
+    {
+     "frage": "Was zeigt die S-Kurve einer Technologie?",
+     "antwort": [
+      "Am Anfang <b>langsamer</b> Fortschritt",
+      "Dann geht es <b>steil</b> bergauf",
+      "Am Ende ist sie <b>ausgereizt</b>, dann lohnt der Sprung auf eine neue Technik"
+     ],
+     "warum": "Mehr Geld in eine alte Technik bringt irgendwann kaum noch etwas.",
+     "quelle": "BPM Kap. 4, Folie 174–181",
+     "merke": "Wie Vokabeln lernen: zäh, dann rasant, dann kennst du fast alle."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "reihenfolge",
+     "frage": "<p>Wer kauft zuerst? Sortiere.</p>",
+     "eintraege": [
+      "Innovatoren",
+      "Frühe Adopter",
+      "Frühe Mehrheit",
+      "Späte Mehrheit",
+      "Nachzügler"
+     ],
+     "loesung": "<p>Von mutig nach vorsichtig.</p>",
+     "quelle": "BPM Kap. 4, Folie 183"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welche Art von Innovation?</p>",
+     "gruppen": [
+      "inkrementell",
+      "radikal",
+      "disruptiv"
+     ],
+     "eintraege": [
+      [
+       "Der Akku hält eine Stunde länger",
+       0
+      ],
+      [
+       "Das erste Flugzeug",
+       1
+      ],
+      [
+       "Einfache Digitalkameras verdrängen nach und nach den Film",
+       2
+      ]
+     ],
+     "loesung": "<p>Besser: inkrementell. Ganz neu: radikal. Verdrängt das Alte: disruptiv.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 174–178"
+    }
+   ]
+  },
+  {
+   "titel": "Kommunikation: AIDA, Push und Pull",
+   "liste": "4.16 und 4.17",
+   "verstehen": {
+    "text": "<p>Werbung soll etwas auslösen, und zwar der Reihe nach: erst hinschauen, dann neugierig werden, dann haben wollen, dann kaufen. Das ist <b>AIDA</b>.</p><p><b>Push</b> drückt die Ware über den Händler zum Kunden. <b>Pull</b> spricht den Kunden direkt an, und der verlangt die Ware dann beim Händler.</p>",
+    "denkfrage": "Ein Getränkehersteller zahlt Supermärkten Geld für den Platz an der Kasse. Push oder Pull?",
+    "antwort": "Push. Er überzeugt den Händler, nicht den Kunden.",
+    "quelle": "BPM Kap. 4, Folie 257–280"
+   },
+   "karten": [
+    {
+     "frage": "Wofür steht AIDA?",
+     "antwort": [
+      "<b>A</b>ttention: Aufmerksamkeit",
+      "<b>I</b>nterest: Interesse",
+      "<b>D</b>esire: Verlangen",
+      "<b>A</b>ction: Handlung"
+     ],
+     "warum": "Die Reihenfolge ist fest. Was niemand sieht, kann niemand wollen.",
+     "quelle": "BPM Kap. 4, Folie 266–267",
+     "merke": "Denk an die Oper <b>Aida</b>: Vorhang auf, zuhören, begeistert sein, Karte kaufen."
+    },
+    {
+     "frage": "Push und Pull: Wen spricht der Hersteller an?",
+     "antwort": [
+      "<b>Push:</b> den <b>Handel</b>, z. B. mit Rabatten",
+      "<b>Pull:</b> den <b>Endkunden</b>, z. B. mit Fernsehwerbung"
+     ],
+     "warum": "Meistens macht man beides, damit die Ware auch im Regal steht, wenn der Kunde danach fragt.",
+     "quelle": "BPM Kap. 4, Folie 265",
+     "merke": "Push <b>schiebt</b> ins Regal, Pull <b>zieht</b> aus dem Regal."
+    },
+    {
+     "frage": "In welchen Schritten plant man eine Kampagne?",
+     "antwort": [
+      "1. Ziele und Zielgruppen",
+      "2. Maßnahmen",
+      "3. Kanäle planen",
+      "4. Targeting",
+      "5. Durchführen",
+      "6. Kontrollieren"
+     ],
+     "warum": "Erst wissen, wen man erreichen will, dann Geld ausgeben, dann prüfen.",
+     "quelle": "BPM Kap. 4, Folie 269",
+     "merke": "<b>Wen, was, wo, genau wer, los, hat’s geklappt?</b>"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "reihenfolge",
+     "frage": "<p>Bring AIDA in die richtige Reihenfolge.</p>",
+     "eintraege": [
+      "Aufmerksamkeit",
+      "Interesse",
+      "Verlangen",
+      "Handlung"
+     ],
+     "loesung": "<p>Attention, Interest, Desire, Action.</p>",
+     "quelle": "BPM Kap. 4, Folie 266–267"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Push oder Pull?</p>",
+     "gruppen": [
+      "Push",
+      "Pull"
+     ],
+     "eintraege": [
+      [
+       "TV-Spot für Schokolade",
+       1
+      ],
+      [
+       "Rabatt für Händler ab 100 Kartons",
+       0
+      ],
+      [
+       "Influencer zeigt den neuen Drink",
+       1
+      ],
+      [
+       "Schulung für das Personal im Elektromarkt",
+       0
+      ]
+     ],
+     "loesung": "<p>Frag: Wer hört die Botschaft, der Händler oder der Kunde?</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 265"
+    }
+   ]
+  }
+ ]
+}

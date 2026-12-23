@@ -1,0 +1,360 @@
+{
+ "nr": 4,
+ "titel": "Bilanz, GuV und Buchen",
+ "zeitraum": "07.01. bis 10.01.",
+ "kern": "Der Rechnungswesen-Teil von MSIM. Aufgabe 1 der alten Teilprüfung brachte 10 von 40 Punkten. Du musst sagen können, welche Position sich wie verändert.",
+ "lernziele": [
+  {
+   "titel": "Aufbau von Bilanz und GuV",
+   "liste": "A.4, A.5 und 6.1",
+   "verstehen": {
+    "text": "<p>Die <b>Bilanz</b> ist ein Foto: Was gehört der Firma am Stichtag, und wem schuldet sie etwas? Die <b>GuV</b> ist ein Film: Was wurde im ganzen Jahr verdient und verbraucht?</p><p>Verbunden sind sie über das <b>Eigenkapital</b>. Der Gewinn aus der GuV erhöht es, ein Verlust senkt es.</p>",
+    "bild": "bm_bilanz",
+    "bildtext": "Links steht, was da ist, rechts, wem es zusteht",
+    "denkfrage": "Eine Firma macht Gewinn, aber das Konto ist leer. Geht das?",
+    "antwort": "Ja. Die GuV sagt nichts über das Bankkonto. Vielleicht haben die Kunden noch nicht bezahlt, oder das Geld steckt in neuen Maschinen.",
+    "quelle": "MSIM Modul 2a, Folie 7–27; MSIM Modul 2b, Folie 21–22; BPM Kap. 6, Folie 352–358"
+   },
+   "karten": [
+    {
+     "frage": "Wie ist eine Bilanz aufgebaut?",
+     "antwort": [
+      "<b>Aktiva</b> (links): Anlagevermögen, Umlaufvermögen",
+      "<b>Passiva</b> (rechts): Eigenkapital, Rückstellungen, Verbindlichkeiten"
+     ],
+     "warum": "Links die Verwendung, rechts die Herkunft. Beide Summen sind immer gleich.",
+     "quelle": "MSIM Modul 2a, Folie 22; MSIM Modul 2b, Folie 22",
+     "merke": "Links von <b>lange bleibt</b> (Halle) nach <b>schnell weg</b> (Kasse). Rechts von <b>gehört uns</b> nach <b>schulden wir</b>."
+    },
+    {
+     "frage": "Sag die Stufen der GuV auf, vom Umsatz bis zum Jahresüberschuss.",
+     "antwort": [
+      "Umsatz ± Bestandsveränderung − Material − Personal − Abschreibungen ± Sonstiges = <b>Betriebsergebnis (EBIT)</b>",
+      "± <b>Finanzergebnis</b> (z. B. Zinsen) = Ergebnis der gewöhnlichen Geschäftstätigkeit",
+      "± <b>außerordentliches Ergebnis</b> − <b>Steuern</b> = <b>Jahresüberschuss</b>"
+     ],
+     "warum": "Erst das eigentliche Geschäft, dann die Bank, dann Ausnahmen und der Staat.",
+     "quelle": "MSIM Modul 2b, Folie 21",
+     "merke": "<b>B</b>etrieb, <b>F</b>inanzen, <b>A</b>usnahmen, <b>S</b>teuern: <b>B</b>ären <b>f</b>ressen <b>a</b>lles <b>s</b>üße."
+    },
+    {
+     "frage": "Woraus besteht der Jahresabschluss?",
+     "antwort": [
+      "Alle Kaufleute: <b>Bilanz + GuV</b>",
+      "Kapitalgesellschaften zusätzlich: <b>Anhang</b>, dazu kommt der <b>Lagebericht</b>"
+     ],
+     "warum": "Bei einer GmbH oder AG haftet kein Mensch privat. Dafür muss sie mehr offenlegen.°",
+     "quelle": "MSIM Modul 2a, Folie 10–11"
+    },
+    {
+     "frage": "Wo hat der Jahresabschluss Grenzen?",
+     "antwort": [
+      "Er schaut <b>zurück</b>, nicht nach vorn",
+      "<b>Wahlrechte</b> bei der Bewertung",
+      "Können der Leute und Qualität der Produkte <b>fehlen</b>"
+     ],
+     "warum": "Trotzdem wird er gebraucht: Oft gibt es nichts anderes, und durch das Gesetz sind Firmen vergleichbar.",
+     "quelle": "MSIM Modul 2a, Folie 28"
+    },
+    {
+     "frage": "Internes und externes Rechnungswesen: die Unterschiede",
+     "antwort": [
+      "<b>Extern:</b> für Bank, Staat und Eigentümer, Regeln per Gesetz (z. B. HGB), blickt zurück",
+      "<b>Intern:</b> für die eigene Leitung, keine Vorschriften, auch Planung"
+     ],
+     "warum": "Bilanz und GuV sind extern, die Kostenrechnung ist intern.",
+     "quelle": "BPM Kap. 6, Folie 352–353"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>In welchen Teil der Bilanz gehört der Posten?</p>",
+     "gruppen": [
+      "Anlageverm.",
+      "Umlaufverm.",
+      "Eigenkapital",
+      "Fremdkapital"
+     ],
+     "eintraege": [
+      [
+       "Fabrikhalle",
+       0
+      ],
+      [
+       "Forderungen an Kunden",
+       1
+      ],
+      [
+       "Gewinnrücklage",
+       2
+      ],
+      [
+       "Bankkredit",
+       3
+      ],
+      [
+       "Rohstoffe",
+       1
+      ],
+      [
+       "Pensionsrückstellung",
+       3
+      ]
+     ],
+     "loesung": "<p>Forderungen: Kunden schulden uns etwas, also Vermögen. Rückstellungen: Wir werden etwas schulden, also Fremdkapital.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 2b, Folie 22"
+    },
+    {
+     "typ": "reihenfolge",
+     "frage": "<p>Sortiere die GuV von oben nach unten.</p>",
+     "eintraege": [
+      "Umsatz",
+      "Betriebsergebnis",
+      "Finanzergebnis",
+      "Außerordentliches Ergebnis",
+      "Steuern",
+      "Jahresüberschuss"
+     ],
+     "loesung": "<p>Betrieb, Finanzen, Ausnahmen, Steuern.</p>",
+     "quelle": "MSIM Modul 2b, Folie 21"
+    }
+   ]
+  },
+  {
+   "titel": "Geschäftsvorfälle: vier Tausche und der Gewinn",
+   "liste": "A.6",
+   "klausur": "MSIM-Teilprüfung 2023, Aufgabe 1",
+   "verstehen": {
+    "text": "<p>Jeder Vorgang ändert <b>mindestens zwei</b> Positionen, sonst wäre die Bilanz schief. Stell dir zwei Fragen:</p><ol><li>Welche Positionen ändern sich, und in welche Richtung?</li><li>Wird die Firma dadurch reicher oder ärmer?</li></ol><p>Wird sie weder reicher noch ärmer, ist der Vorgang <b>erfolgsneutral</b>. Dann gibt es nur vier Möglichkeiten: Aktivtausch, Passivtausch, Bilanzverlängerung, Bilanzverkürzung. Sonst ist er <b>erfolgswirksam</b>, und die GuV und das Eigenkapital ändern sich mit.</p>",
+    "denkfrage": "Du tilgst einen Kredit mit 10.000 €. Sinkt dein Gewinn?",
+    "antwort": "Nein. Bank − 10.000, Verbindlichkeiten − 10.000. Das ist eine Bilanzverkürzung. Nur die <b>Zinsen</b> für den Kredit senken den Gewinn.",
+    "quelle": "MSIM Modul 2b, Folie 3–20, 27–30"
+   },
+   "karten": [
+    {
+     "frage": "Nenne die vier erfolgsneutralen Fälle mit Beispiel.",
+     "antwort": [
+      "<b>Aktivtausch:</b> Rohstoffe bar kaufen",
+      "<b>Passivtausch:</b> Lieferantenschuld wird zum Bankkredit",
+      "<b>Bilanzverlängerung:</b> Vorräte auf Rechnung kaufen (beide Seiten +)",
+      "<b>Bilanzverkürzung:</b> Kredit zurückzahlen (beide Seiten −)"
+     ],
+     "warum": "Entweder tauscht eine Seite in sich, oder beide Seiten ändern sich gleich.",
+     "quelle": "MSIM Modul 2b, Folie 10–17",
+     "merke": "Schau, welche Seiten betroffen sind: <b>eine</b> Seite = Tausch, <b>beide</b> = länger oder kürzer."
+    },
+    {
+     "frage": "Pensionsrückstellung über 30.000 €: Was ändert sich?",
+     "antwort": [
+      "GuV: Betriebsergebnis <b>−30.000</b>, Jahresüberschuss <b>−30.000</b>",
+      "Bilanz: Eigenkapital <b>−30.000</b>, Rückstellungen (Fremdkapital) <b>+30.000</b>",
+      "Aktiva: <b>nichts</b>, es fließt kein Geld"
+     ],
+     "warum": "Du versprichst heute etwas, das du später zahlst. Der Aufwand gehört trotzdem in dieses Jahr.",
+     "quelle": "MSIM Modul 2b, Folie 27–29; MSIM-Teilprüfung 2023, Aufgabe 1",
+     "merke": "Eine Rückstellung ist ein <b>Versprechen</b>, keine Zahlung."
+    },
+    {
+     "frage": "Verkauf über dem Lagerwert: Ware für 40.000 € im Lager, bar verkauft für 55.000 €.",
+     "antwort": [
+      "Kasse <b>+55.000</b>, Vorräte <b>−40.000</b>",
+      "Eigenkapital <b>+15.000</b>, Betriebsergebnis <b>+15.000</b>"
+     ],
+     "warum": "Nur der Unterschied ist Gewinn. Der Rest war schon vorher dein Vermögen, nur in anderer Form.",
+     "quelle": "MSIM Modul 2b, Folie 27–29"
+    },
+    {
+     "frage": "Wie lautet die Grundregel beim Buchen?",
+     "antwort": [
+      "<p class=\"formel\">Soll an Haben</p>",
+      "<b>Aktivkonto:</b> mehr im Soll, weniger im Haben",
+      "<b>Passivkonto:</b> mehr im Haben, weniger im Soll",
+      "Aufwand steht im Soll, Ertrag im Haben"
+     ],
+     "warum": "Beide Seiten sind immer gleich groß. So fällt ein Fehler auf.",
+     "quelle": "MSIM Modul 2b, Folie 4–9",
+     "merke": "Aktiva wohnt links und wächst <b>links</b>, Passiva wohnt rechts und wächst <b>rechts</b>."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welcher Fall ist das?</p>",
+     "gruppen": [
+      "Aktivtausch",
+      "Verlängerung",
+      "Verkürzung",
+      "mit Gewinnwirkung"
+     ],
+     "eintraege": [
+      [
+       "5.000 € vom Bankkonto in die Kasse geholt",
+       0
+      ],
+      [
+       "Regale auf Rechnung gekauft",
+       1
+      ],
+      [
+       "Darlehen über 80.000 € überwiesen und getilgt",
+       2
+      ],
+      [
+       "Rückstellung für einen Prozess gebildet",
+       3
+      ],
+      [
+       "Kunde begleicht offene Rechnung per Überweisung",
+       0
+      ],
+      [
+       "Bank schreibt Zinsen gut",
+       3
+      ]
+     ],
+     "loesung": "<p>Kundenrechnung: Aus der Forderung wird Bankguthaben, beides Aktiva. Der Gewinn war schon beim Verkauf da.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 2b, Folie 10–18"
+    },
+    {
+     "typ": "zufall",
+     "name": "vorfaelle",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 2b, Folie 27–29"
+    },
+    {
+     "typ": "offen",
+     "frage": "<p>Zeige, wie die Vorfälle Bilanz und GuV verändern: a) 12.000 € werden bar von der Bank geholt. b) Ein Darlehen über 40.000 € wird per Überweisung getilgt. c) Für Pensionen werden 15.000 € zurückgestellt.</p>",
+     "punkte": 7,
+     "musterloesung": "<ul><li><b>a)</b> Kasse +12.000, Bank −12.000. Aktivtausch, keine GuV.</li><li><b>b)</b> Bank −40.000, Verbindlichkeiten −40.000. Bilanzverkürzung, keine GuV.</li><li><b>c)</b> Rückstellungen +15.000, Eigenkapital −15.000, in der GuV Betriebsergebnis −15.000.</li></ul>",
+     "raster": [
+      [
+       "a) Kasse + und Bank −, mit Betrag",
+       2
+      ],
+      [
+       "b) Bank − und Verbindlichkeiten −, mit Betrag",
+       2
+      ],
+      [
+       "c) Rückstellungen + und Eigenkapital −",
+       2
+      ],
+      [
+       "c) Betriebsergebnis −",
+       1
+      ]
+     ],
+     "quelle": "Aufbau wie MSIM-Teilprüfung 2023, Aufgabe 1, eigene Zahlen"
+    }
+   ]
+  },
+  {
+   "titel": "Von der Buchhaltung zum Jahresabschluss",
+   "liste": "A.7",
+   "verstehen": {
+    "text": "<p>Am Jahresende stimmen die Bücher nie ganz mit der Wirklichkeit überein. Deshalb räumst du erst auf: zählen, abschreiben, faule Forderungen abwerten, Beträge ins richtige Jahr schieben. Danach schließt du die Konten ab, prüfst alles in einer Übersicht, und zum Schluss genehmigen die Verantwortlichen den Abschluss.</p>",
+    "denkfrage": "Warum reicht es nicht, einfach alle Konten zusammenzuzählen?",
+    "antwort": "Weil Konten nichts von Schwund, Wertverlust oder unbezahlten Rechnungen wissen, die in dieses Jahr gehören. Das musst du erst nachtragen.",
+    "quelle": "MSIM Modul 2b, Folie 23–26"
+   },
+   "karten": [
+    {
+     "frage": "Welche Vorarbeiten kommen vor dem Jahresabschluss?",
+     "antwort": [
+      "<b>Inventur:</b> wirklich zählen",
+      "<b>Abschreibungen</b> festlegen",
+      "<b>Forderungen</b> prüfen: Zahlt der Kunde noch?",
+      "<b>Abgrenzung und Rückstellungen:</b> ins richtige Jahr",
+      "<b>Rücklagen</b> einstellen"
+     ],
+     "warum": "Alle fünf haben dasselbe Ziel: Die Zahlen sollen zur Wirklichkeit und zum richtigen Jahr passen.",
+     "quelle": "MSIM Modul 2b, Folie 25",
+     "merke": "<b>I</b>m <b>A</b>lter <b>f</b>ällt <b>R</b>echnen <b>r</b>echt schwer: <b>I</b>nventur, <b>A</b>bschreibung, <b>F</b>orderungen, <b>R</b>ückstellungen, <b>R</b>ücklagen."
+    },
+    {
+     "frage": "In welchen drei Schritten wird der Abschluss aufgestellt?",
+     "antwort": [
+      "1. <b>Konten</b> abschließen",
+      "2. <b>Abschlussübersicht</b> erstellen (Kontrolltabelle)",
+      "3. Abschluss <b>feststellen</b>"
+     ],
+     "warum": "Rechnen, kontrollieren, genehmigen.",
+     "quelle": "MSIM Modul 2b, Folie 26"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Wohin wird das Konto abgeschlossen?</p>",
+     "gruppen": [
+      "Schlussbilanz",
+      "GuV-Konto"
+     ],
+     "eintraege": [
+      [
+       "Bank",
+       0
+      ],
+      [
+       "Löhne",
+       1
+      ],
+      [
+       "Umsatzerlöse",
+       1
+      ],
+      [
+       "Vorräte",
+       0
+      ],
+      [
+       "Verbindlichkeiten",
+       0
+      ]
+     ],
+     "loesung": "<p>Bestände gehen in die Schlussbilanz, Aufwand und Ertrag ins GuV-Konto. Dessen Saldo landet im Eigenkapital.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 2b, Folie 23–26"
+    }
+   ]
+  },
+  {
+   "titel": "Leverage-Effekt",
+   "liste": "A.9",
+   "verstehen": {
+    "text": "<p>Leverage heißt Hebel. Du leihst dir Geld zu 5 % und verdienst damit 10 %. Die 5 % Unterschied gehören dir, obwohl es nicht dein Geld war. So steigt die Rendite auf dein <b>eigenes</b> Kapital.</p><p>Der Hebel wirkt aber in beide Richtungen. Verdienst du nur 3 % und zahlst 5 %, legst du bei jedem geliehenen Euro drauf.</p>",
+    "denkfrage": "Sollte man deshalb immer so viel Kredit wie möglich nehmen?",
+    "antwort": "Nein. Sinkt der Gewinn unter die Zinsen, zieht der Hebel nach unten. Und mit mehr Schulden verlangt die Bank meist auch mehr Zinsen.",
+    "quelle": "MSIM Modul 3, Folie 12–13"
+   },
+   "karten": [
+    {
+     "frage": "Formel: Leverage-Effekt",
+     "antwort": [
+      "<p class=\"formel\">r<sub>EK</sub> = r<sub>GK</sub> + (r<sub>GK</sub> − r<sub>FK</sub>) · FK / EK</p>",
+      "r<sub>EK</sub> = Eigenkapitalrendite, r<sub>GK</sub> = Gesamtkapitalrendite, r<sub>FK</sub> = Zins für Fremdkapital"
+     ],
+     "warum": "Eigene Rendite plus Gewinn aus dem geliehenen Geld. FK / EK sagt, wie lang der Hebel ist.",
+     "quelle": "MSIM Modul 3, Folie 12–13, steht <b>nicht</b> in der Formelsammlung der BPM-Übungsklausur",
+     "merke": "<b>Rendite + Abstand mal Hebel.</b>"
+    },
+    {
+     "frage": "Wann hilft Fremdkapital der Eigenkapitalrendite, wann schadet es?",
+     "antwort": [
+      "<b>Hilft:</b> Gesamtrendite <b>größer</b> als Fremdkapitalzins",
+      "<b>Schadet:</b> Gesamtrendite <b>kleiner</b> als Fremdkapitalzins"
+     ],
+     "warum": "In der Klammer steht der Abstand. Ist er negativ, wird abgezogen.",
+     "quelle": "MSIM Modul 3, Folie 12–13",
+     "merke": "Geliehenes Geld muss mehr <b>verdienen</b>, als es <b>kostet</b>."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "leverage",
+     "quelle": "Eigene Zahlen, Weg wie MSIM Modul 3, Folie 12–13"
+    }
+   ]
+  }
+ ]
+}

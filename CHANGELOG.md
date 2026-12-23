@@ -2,6 +2,17 @@
 
 Neueste Änderungen stehen oben.
 
+## 2026-12-23 – BPM / MSIM: der Auswendig-Teil für die Klausur am 21.01.2027
+- Neues Fach „BPM / MSIM“ mit 7 Blöcken, 39 Lernzielen, 138 Lernkarten und 74 Aufgaben (`data/bpm-msim.json`, `data/bpm-msim-b1.json` bis `b7.json`). Es enthält nur Begriffe, Formeln und Schemata, die man auswendig können muss. Die Reihenfolge folgt dem Vorschlag für den Lernplan, der Zeitraum steht bei jedem Block.
+- Texte, Zahlen und Bilder sind selbst erstellt und mit den Folien abgeglichen (gleiche Wortfolgen ab 5 Wörtern). Kapitel 1 und drei MSIM-Module liegen nur als Bild vor und konnten nicht automatisch verglichen werden.
+- Neu bei den Karten: „🧠 Eselsbrücke“ (Feld `merke`). Neu bei den Lernzielen: 🎯 zeigt, wo das Thema in einer alten Klausur vorkam. Der Knopf „Nur Themen aus alten Klausuren“ sammelt diese Lernziele.
+- Neue Datei `rechnungen.js`: 24 Rechenaufgaben mit immer neuen Zahlen und Lösungsweg, z. B. Kalkulation, Break-even, Kapitalwert, Cournot, Leverage, Planspiel-Kennzahlen.
+- `vorlesungen.js` kann jetzt mehrere Klausurfächer. Jedes hat in `data/faecher.json` ein `kuerzel` (Logistik `vl`, BPM / MSIM `bm`), das Adresse und Kennungen bestimmt. Für Logistik ändert sich nichts, der Lernfortschritt bleibt.
+- `aufgaben.js`: Zahlenfelder, bei denen das Ergebnis negativ sein kann, haben einen ±-Knopf. Die Zahlentastatur vom iPhone hat kein Minus.
+- `app.js`: Die Startseite zählt die Lernziele aller Klausurfächer. Brille und Goldkette gibt es, sobald ein Fach weit genug ist, damit durch das neue Fach nichts verloren geht.
+- `bilder.js`: 7 neue Bilder (Namen beginnen mit `bm_`). `style.css`: Stile für Eselsbrücke und ±-Knopf. `sw.js`: neue Dateien offline, Cache-Version auf v19. `README.md` und `CLAUDE.md` angepasst.
+- Warum: Die BPM/MSIM-Klausur ist Nils' erste. Auswendiglernen fällt ihm schwer, deshalb steht bei jeder Karte das Warum und bei 91 von 138 Karten eine Eselsbrücke.
+
 ## 2026-12-23 – Vokabeltest entfernt, Logistik ist jetzt nur noch Klausur
 - `app.js`: Der Kurztest vom 27.11.2026 ist weg: Pakete, Karteikarten mit Tippen, Quiz, Probetest, Schwerpunkte und Fehler-Test. Die Datei ist dadurch weniger als halb so lang.
 - `data/logistik.json`: Die 92 Begriffe sind entfernt, übrig ist die Liste der Vorlesungen. Wer die Begriffe wieder braucht, findet sie in Git im Commit `f21588d`.

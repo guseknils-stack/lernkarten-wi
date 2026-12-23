@@ -1,0 +1,741 @@
+{
+ "nr": 1,
+ "titel": "Kosten und Kalkulation",
+ "zeitraum": "27.12. bis 02.01.",
+ "kern": "Hier steckt das meiste Rechnen im BPM-Teil. Die Schemata und Formeln dieses Blocks stehen <b>nicht</b> in der Formelsammlung der Übungsklausur. Ausnahme: zwei Abschreibungsformeln.",
+ "lernziele": [
+  {
+   "titel": "Auszahlung, Ausgabe, Aufwand, Kosten",
+   "liste": "6.2 und A.1",
+   "verstehen": {
+    "text": "<p>Die vier Wörter klingen gleich, meinen aber verschiedene Töpfe. Frag immer: <b>Welcher Topf wird kleiner?</b></p><ul><li><b>Auszahlung:</b> Kasse und Bankkonto.</li><li><b>Ausgabe:</b> Geldvermögen, also Kasse plus Forderungen minus Schulden.</li><li><b>Aufwand:</b> das ganze Reinvermögen, also auch Lager und Maschinen.</li><li><b>Kosten:</b> nur das, was der normale Betrieb verbraucht.</li></ul><p>Auf der guten Seite heißen die Partner Einzahlung, Einnahme, Ertrag und Leistung.</p>",
+    "denkfrage": "Du kaufst heute Stahl auf Rechnung. Was ist das heute: Auszahlung, Ausgabe oder Aufwand?",
+    "antwort": "Nur eine <b>Ausgabe</b>. Es fließt noch kein Geld, aber du hast neue Schulden. Aufwand ist es erst, wenn der Stahl verarbeitet wird, denn vorher liegt sein Wert noch im Lager.",
+    "quelle": "BPM Kap. 6, Folie 363–366; MSIM Modul 1, Folie 4–15"
+   },
+   "karten": [
+    {
+     "frage": "Welche vier Begriffspaare gibt es, und welcher Topf gehört dazu?",
+     "antwort": [
+      "<b>Auszahlung / Einzahlung:</b> Kasse und Bank",
+      "<b>Ausgabe / Einnahme:</b> Geldvermögen (mit Forderungen und Schulden)",
+      "<b>Aufwand / Ertrag:</b> Reinvermögen (mit Lager und Anlagen)",
+      "<b>Kosten / Leistung:</b> betriebsnotwendiges Vermögen"
+     ],
+     "warum": "Jeder Topf enthält den vorigen und etwas dazu. Erst beim letzten wird wieder aussortiert, was nicht zum Betrieb gehört.",
+     "quelle": "BPM Kap. 6, Folie 363–364",
+     "merke": "Von der Kasse ins Lager in die Werkhalle: erst <b>zahlen</b>, dann <b>schulden</b>, dann <b>verbrauchen</b>, dann nur noch <b>was der Betrieb braucht</b>."
+    },
+    {
+     "frage": "Was ist neutraler Aufwand? Nenne die drei Fälle.",
+     "antwort": [
+      "<b>betriebsfremd</b> (sachzielfremd): z. B. eine Spende",
+      "<b>periodenfremd:</b> gehört in ein anderes Jahr, z. B. eine Steuernachzahlung",
+      "<b>außerordentlich:</b> ungewöhnlich, z. B. ein Brandschaden"
+     ],
+     "warum": "Neutraler Aufwand steht in der GuV, aber nicht in der Kostenrechnung. Sonst wäre dein Preis wegen einer Spende plötzlich höher.",
+     "quelle": "BPM Kap. 6, Folie 365–366; Modul 1, Folie 14",
+     "merke": "<b>FPA</b>: <b>f</b>remd, <b>p</b>eriodenfremd, <b>a</b>ußerordentlich."
+    },
+    {
+     "frage": "Grundkosten, Anderskosten, Zusatzkosten: Was ist der Unterschied?",
+     "antwort": [
+      "<b>Grundkosten:</b> gleich hoch wie der Aufwand, z. B. Löhne",
+      "<b>Anderskosten:</b> Aufwand gibt es, aber in anderer Höhe, z. B. kalkulatorische Abschreibung",
+      "<b>Zusatzkosten:</b> gar kein Aufwand, z. B. kalkulatorischer Unternehmerlohn"
+     ],
+     "warum": "Die Kostenrechnung will wahre Kosten zeigen. Arbeitet die Chefin ohne Gehalt, kostet ihre Arbeit trotzdem etwas.",
+     "quelle": "BPM Kap. 6, Folie 366; Modul 1, Folie 14",
+     "merke": "Die Namen sagen es selbst: <b>anders</b> hoch oder <b>zusätzlich</b> dazu."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Ordne jeden Vorfall zu. Es zählt nur, was in <b>diesem</b> Moment passiert.</p>",
+     "gruppen": [
+      "nur Auszahlung",
+      "nur Ausgabe",
+      "Aufwand und Kosten",
+      "nur Kosten"
+     ],
+     "eintraege": [
+      [
+       "Schrauben auf Rechnung gekauft, sie liegen im Lager",
+       1
+      ],
+      [
+       "Rechnung vom letzten Monat überwiesen",
+       0
+      ],
+      [
+       "Schrauben aus dem Lager verbaut",
+       2
+      ],
+      [
+       "Kalkulatorischer Lohn für den Inhaber",
+       3
+      ],
+      [
+       "Kalkulatorische Miete für den eigenen Schuppen",
+       3
+      ]
+     ],
+     "loesung": "<p>Kauf auf Rechnung: neue Schulden, also Ausgabe. Überweisung: Geld weg, aber auch Schulden weg, das Geldvermögen bleibt gleich. Verbauen: Das Lager wird kleiner. Kalkulatorisches zahlt niemand, es zählt nur in der Kostenrechnung.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 363–373"
+    },
+    {
+     "typ": "mehrere",
+     "frage": "<p>Was ist <b>neutraler</b> Aufwand?</p>",
+     "optionen": [
+      [
+       "Löhne in der Montage",
+       false
+      ],
+      [
+       "Spende an den Sportverein",
+       true
+      ],
+      [
+       "Strom für die Maschinen",
+       false
+      ],
+      [
+       "Hochwasserschaden in der Halle",
+       true
+      ],
+      [
+       "Nachzahlung für das vorletzte Jahr",
+       true
+      ]
+     ],
+     "loesung": "<p>Spende: betriebsfremd. Hochwasser: außerordentlich. Nachzahlung: periodenfremd. Löhne und Strom gehören zum normalen Betrieb.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 366"
+    }
+   ]
+  },
+  {
+   "titel": "Einzelkosten, Gemeinkosten, fix und variabel",
+   "liste": "6.3 und A.2",
+   "klausur": "BPM-Übungsklausur, Aufgabe 1a",
+   "verstehen": {
+    "text": "<p>Es gibt zwei Fragen, und sie haben nichts miteinander zu tun:</p><ul><li><b>Wem gehören die Kosten?</b> Direkt einem Produkt zurechenbar: <b>Einzelkosten</b>. Nur über einen Schlüssel: <b>Gemeinkosten</b>.</li><li><b>Hängen sie von der Menge ab?</b> Ja: <b>variabel</b>. Nein: <b>fix</b>.</li></ul><p>Trotzdem gibt es eine feste Verbindung: Einzelkosten entstehen nur, wenn du das Produkt baust. Also sind sie immer variabel. Gemeinkosten können beides sein.</p>",
+    "bild": "bm_kosten",
+    "bildtext": "Fixkosten bleiben, variable Kosten wachsen mit der Menge",
+    "denkfrage": "Warum gilt der Satz nicht umgekehrt: „Variable Kosten sind immer Einzelkosten“?",
+    "antwort": "Weil es variable Gemeinkosten gibt. Der Maschinenstrom steigt mit der Menge, lässt sich aber oft keinem einzelnen Produkt direkt zurechnen.",
+    "quelle": "BPM Kap. 6, Folie 374–386; Modul 1, Folie 16–38"
+   },
+   "karten": [
+    {
+     "frage": "Sind Einzelkosten immer variabel? Und Gemeinkosten?",
+     "antwort": [
+      "Einzelkosten: <b>ja, immer variabel</b>",
+      "Gemeinkosten: fix <b>oder</b> variabel"
+     ],
+     "warum": "Kein Produkt, keine Einzelkosten. Miete (fix) und Maschinenstrom (variabel) sind dagegen beide Gemeinkosten.",
+     "quelle": "BPM Kap. 6, Folie 375–377",
+     "merke": "<b>E</b>inzelkosten hängen am <b>E</b>inzelstück. Kein Stück, keine Kosten."
+    },
+    {
+     "frage": "Was sind unechte Gemeinkosten und was sind Sondereinzelkosten?",
+     "antwort": [
+      "<b>Unechte Gemeinkosten:</b> könnte man dem Produkt zurechnen, ist aber zu mühsam, z. B. Leim oder Schrauben",
+      "<b>Sondereinzelkosten:</b> gehören zu einem Auftrag statt zu einem Stück, z. B. Spezialwerkzeug (Fertigung) oder Zoll (Vertrieb)"
+     ],
+     "warum": "Beides taucht im Kalkulationsschema wieder auf. Dort musst du wissen, in welche Zeile es kommt.",
+     "quelle": "MSIM Modul 1, Folie 22; BPM Kap. 6, Folie 449–450"
+    },
+    {
+     "frage": "Was ist Fixkostendegression?",
+     "antwort": [
+      "Je mehr Stück du baust, desto <b>weniger Fixkosten</b> trägt jedes einzelne",
+      "Rechnung: Fixkosten / Menge"
+     ],
+     "warum": "Darum ist eine volle Fabrik pro Stück billiger als eine halb leere. Die Summe der Fixkosten bleibt dabei gleich.",
+     "quelle": "BPM Kap. 6, Folie 382–386",
+     "merke": "Pizza teilen, nur mit Kosten: Je mehr Leute, desto kleiner das Stück für jeden."
+    },
+    {
+     "frage": "Was ist Kostenremanenz?",
+     "antwort": [
+      "Die Menge sinkt, aber die Kosten <b>sinken nicht gleich mit</b>"
+     ],
+     "warum": "Verträge, Maschinen und Personal wirst du nicht über Nacht los.",
+     "quelle": "MSIM Modul 1, Folie 36–37",
+     "merke": "Remanenz kommt von „zurückbleiben“: Die Kosten <b>bleiben zurück</b>."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welcher Kostenverlauf ist gemeint? Es geht um die <b>Gesamtkosten</b>.</p>",
+     "gruppen": [
+      "proportional",
+      "degressiv",
+      "progressiv",
+      "sprungfix"
+     ],
+     "eintraege": [
+      [
+       "Jedes Stück braucht für 3 € Holz",
+       0
+      ],
+      [
+       "Ab großen Mengen gibt es Rabatt auf das Holz",
+       1
+      ],
+      [
+       "Am Wochenende kosten Überstunden einen Zuschlag",
+       2
+      ],
+      [
+       "Für die zweite Schicht kommt eine Meisterin dazu",
+       3
+      ]
+     ],
+     "loesung": "<p>Proportional: Verdoppelt sich die Menge, verdoppeln sich die Kosten. Degressiv: Sie steigen langsamer. Progressiv: Sie steigen schneller. Sprungfix: Sie bleiben gleich und machen dann eine Stufe.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 379–386"
+    },
+    {
+     "typ": "mehrere",
+     "frage": "<p>Welche Aussagen stimmen?</p>",
+     "optionen": [
+      [
+       "Alle variablen Kosten sind Einzelkosten",
+       false
+      ],
+      [
+       "Einzelkosten sind immer variabel",
+       true
+      ],
+      [
+       "Fixkosten insgesamt sinken, wenn die Menge steigt",
+       false
+      ],
+      [
+       "Gemeinkosten können variabel sein",
+       true
+      ],
+      [
+       "Fixkosten pro Stück sinken, wenn die Menge steigt",
+       true
+      ]
+     ],
+     "loesung": "<p>Achte auf „pro Stück“ und „insgesamt“. Genau damit werden Richtig-Falsch-Fragen gebaut.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 374–386"
+    }
+   ]
+  },
+  {
+   "titel": "Die drei Schritte der Kostenrechnung",
+   "liste": "6.4 und 6.7",
+   "verstehen": {
+    "text": "<p>Die Kostenrechnung beantwortet drei Fragen nacheinander:</p><ol><li><b>Artenrechnung:</b> Welche Kosten sind angefallen?</li><li><b>Stellenrechnung:</b> Wo im Betrieb sind sie angefallen?</li><li><b>Trägerrechnung:</b> Wofür, also für welches Produkt?</li></ol><p>Einzelkosten überspringen Schritt 2, denn sie kennen ihr Produkt schon. Nur Gemeinkosten brauchen den Umweg über die Kostenstellen.</p>",
+    "denkfrage": "Warum braucht man die Kostenstellen überhaupt?",
+    "antwort": "Weil Gemeinkosten kein Produkt kennen. In der Kostenstelle sieht man, wer sie verursacht hat. Daraus entsteht der Zuschlagssatz, mit dem sie am Ende beim Produkt landen.",
+    "quelle": "BPM Kap. 6, Folie 388–392, 416–429"
+   },
+   "karten": [
+    {
+     "frage": "Wie heißen die drei Schritte der Kostenrechnung und ihre Fragen?",
+     "antwort": [
+      "Kosten<b>arten</b>rechnung: <b>Welche?</b>",
+      "Kosten<b>stellen</b>rechnung: <b>Wo?</b>",
+      "Kosten<b>träger</b>rechnung: <b>Wofür?</b>"
+     ],
+     "warum": "Erst sammeln, dann im Betrieb verteilen, dann aufs Produkt rechnen.",
+     "quelle": "BPM Kap. 6, Folie 388–391",
+     "merke": "<b>AST</b>: <b>A</b>rten, <b>S</b>tellen, <b>T</b>räger. Und jeder Ast hat drei W: <b>Welche, Wo, Wofür</b>."
+    },
+    {
+     "frage": "Was ist der Unterschied zwischen Vor- und Endkostenstelle?",
+     "antwort": [
+      "<b>Vorkostenstelle</b> (Hilfskostenstelle): arbeitet für andere Stellen, z. B. Kantine, Reparatur, Strom",
+      "<b>Endkostenstelle</b> (Hauptkostenstelle): ihre Kosten gehen direkt aufs Produkt, z. B. Material, Fertigung, Verwaltung, Vertrieb"
+     ],
+     "warum": "Die Kantine baut kein Produkt. Ihre Kosten müssen zuerst zu den Stellen, die dort essen.",
+     "quelle": "BPM Kap. 6, Folie 418–420"
+    },
+    {
+     "frage": "In welchen drei Schritten läuft die Kostenstellenrechnung?",
+     "antwort": [
+      "1. <b>Primäre</b> Gemeinkosten auf alle Stellen verteilen",
+      "2. <b>Innerbetriebliche Leistungen</b> verrechnen, dann sind die Vorkostenstellen leer",
+      "3. <b>Zuschlagssätze</b> für die Endkostenstellen bilden"
+     ],
+     "warum": "Erst alles hinlegen, dann die Helfer leerräumen, dann den Satz ausrechnen.",
+     "quelle": "BPM Kap. 6, Folie 421–429"
+    },
+    {
+     "frage": "Welche Verfahren der innerbetrieblichen Verrechnung gibt es?",
+     "antwort": [
+      "<b>Einseitig:</b> Block- und Treppenumlage (ungenauer)",
+      "<b>Gegenseitig:</b> Gleichungsverfahren, iteratives Verfahren, Gutschrift-Lastschrift-Verfahren"
+     ],
+     "warum": "Beliefern sich zwei Hilfsstellen gegenseitig, ist nur das Gleichungsverfahren exakt.",
+     "quelle": "BPM Kap. 6, Folie 429",
+     "merke": "Block und Treppe gehen nur <b>in eine Richtung</b>, wie Stufen nach unten."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welcher Schritt der Kostenrechnung ist das?</p>",
+     "gruppen": [
+      "Arten",
+      "Stellen",
+      "Träger"
+     ],
+     "eintraege": [
+      [
+       "Alle Löhne und Mieten des Monats erfassen",
+       0
+      ],
+      [
+       "Die Miete nach Quadratmetern auf Abteilungen verteilen",
+       1
+      ],
+      [
+       "Ausrechnen, was ein Fahrrad kostet",
+       2
+      ],
+      [
+       "Die Kosten der Werkstatt auf Montage und Lager umlegen",
+       1
+      ],
+      [
+       "Den Materialverbrauch bewerten",
+       0
+      ]
+     ],
+     "loesung": "<p>Arten: sammeln. Stellen: im Betrieb verteilen. Träger: aufs Produkt rechnen.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 388–392"
+    }
+   ]
+  },
+  {
+   "titel": "Material bewerten: FIFO, LIFO, Durchschnitt",
+   "liste": "6.5 und B.3",
+   "klausur": "BPM-Übungsklausur, Aufgabe 5, und MSIM-Teilprüfung 2023, Aufgabe 5",
+   "verstehen": {
+    "text": "<p>Du kaufst dasselbe Material zu verschiedenen Preisen. Welcher Preis gilt für das, was du verbrauchst?</p><ul><li><b>FIFO</b> (first in, first out): Das <b>älteste</b> geht zuerst raus.</li><li><b>LIFO</b> (last in, first out): Das <b>neueste</b> geht zuerst raus.</li><li><b>Durchschnitt:</b> Alles wird gemischt, ein Preis für alles. So rechnet das Planspiel TOPSIM.</li></ul><p>Beispiel: 10 kg zu 4 €, danach 10 kg zu 6 €. Du verbrauchst 10 kg. FIFO: 40 €, LIFO: 60 €, Durchschnitt: 50 €.</p>",
+    "bild": "bm_fifo",
+    "bildtext": "FIFO nimmt das Alte zuerst, LIFO das Neue",
+    "denkfrage": "Die Preise steigen. Mit welchem Verfahren sieht dein Gewinn höher aus?",
+    "antwort": "Mit <b>FIFO</b>. Du rechnest den alten, billigen Einkauf ab. Der Verbrauch wirkt günstig, der Gewinn höher. Im Lager liegt das teure Material, also ist auch der Bestand höher bewertet.",
+    "quelle": "BPM Kap. 6, Folie 395–404; TOPSIM-Handbuch, S. 17"
+   },
+   "karten": [
+    {
+     "frage": "FIFO bei <b>steigenden</b> Preisen: Was passiert mit Kosten, Gewinn und Lagerwert?",
+     "antwort": [
+      "Kosten: <b>niedriger</b>",
+      "Gewinn: <b>höher</b>",
+      "Lagerwert: <b>höher</b>",
+      "Bei fallenden Preisen alles umgekehrt"
+     ],
+     "warum": "Das Alte war billig und geht zuerst raus. Das Teure bleibt liegen.",
+     "quelle": "BPM Kap. 6, Folie 402–404",
+     "merke": "Merk dir nur <b>einen</b> Fall und dreh den Rest um: Preise hoch, FIFO, Gewinn hoch."
+    },
+    {
+     "frage": "Mit welchen drei Methoden ermittelt man die verbrauchte Menge?",
+     "antwort": [
+      "<b>Inventur:</b> Anfangsbestand + Zugang − Endbestand",
+      "<b>Fortschreibung:</b> Entnahmescheine zusammenzählen",
+      "<b>Rückrechnung:</b> gebaute Stück × Material je Stück laut Stückliste"
+     ],
+     "warum": "Die Inventur sagt dir nicht, ob etwas gestohlen wurde. Bei der Fortschreibung fällt es auf, wenn du danach nachzählst.",
+     "quelle": "BPM Kap. 6, Folie 395–400",
+     "merke": "Dreimal hinschauen: ins <b>Regal</b>, auf den <b>Zettel</b>, ins <b>Produkt</b>."
+    },
+    {
+     "frage": "Wie rechnet TOPSIM den Lagerwert je Stück?",
+     "antwort": [
+      "(Wert Anfangsbestand + Wert Zugang) / (Menge Anfangsbestand + Menge Zugang)"
+     ],
+     "warum": "Alles in einen Topf, dann teilen. Du brauchst also immer Werte <b>und</b> Mengen.",
+     "quelle": "TOPSIM-Handbuch, S. 17; MSIM-Teilprüfung 2023, Aufgabe 5",
+     "merke": "Nicht die zwei Preise mitteln! Erst <b>Euro</b> zusammenzählen, dann <b>Stück</b>, dann teilen."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "fifo",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 402–404"
+    },
+    {
+     "typ": "zufall",
+     "name": "lager",
+     "quelle": "Eigene Zahlen, Weg wie TOPSIM-Handbuch, S. 17"
+    }
+   ]
+  },
+  {
+   "titel": "Abschreibungen: vier Verfahren",
+   "liste": "6.6",
+   "klausur": "Formelsammlung der BPM-Übungsklausur",
+   "verstehen": {
+    "text": "<p>Eine Maschine verliert jedes Jahr an Wert. Die Abschreibung verteilt diesen Verlust auf die Jahre. <b>AW</b> ist der Anschaffungswert, <b>RW</b> der Restwert, <b>T</b> die Nutzungsdauer.</p><ul><li><b>Linear:</b> jedes Jahr gleich viel.</li><li><b>Geometrisch-degressiv:</b> immer derselbe <b>Prozentsatz</b> vom Rest. Am Anfang viel, später wenig.</li><li><b>Arithmetisch-degressiv:</b> jedes Jahr derselbe <b>Euro-Betrag weniger</b>.</li><li><b>Nach Leistung:</b> nach Kilometern oder Stunden.</li></ul><p>Linear und geometrisch stehen in der Formelsammlung der Übungsklausur, <b>arithmetisch nicht</b>.</p>",
+    "denkfrage": "Warum schreibt man manche Dinge am Anfang stärker ab?",
+    "antwort": "Weil sie am Anfang am meisten verlieren, zum Beispiel ein neues Auto. Außerdem steigen die Reparaturen mit dem Alter. Zusammen bleiben die Kosten dann über die Jahre ähnlich hoch.",
+    "quelle": "BPM Kap. 6, Folie 405–414"
+   },
+   "karten": [
+    {
+     "frage": "Formel: lineare Abschreibung",
+     "antwort": [
+      "<p class=\"formel\">Abschreibung = (AW − RW) / T</p>"
+     ],
+     "warum": "Verteilt wird nur, was wirklich verloren geht. Deshalb zuerst den Restwert abziehen.",
+     "quelle": "BPM Kap. 6, Folie 410, steht in der Formelsammlung der Übungsklausur"
+    },
+    {
+     "frage": "Formel: arithmetisch-degressive Abschreibung",
+     "antwort": [
+      "<p class=\"formel\">d = 2 · (AW − RW) / (T · (T + 1))</p>",
+      "Abschreibung im ersten Jahr: <b>T · d</b>",
+      "Danach jedes Jahr um d weniger, im letzten Jahr noch 1 · d"
+     ],
+     "warum": "Bei 4 Jahren gibt es 4 + 3 + 2 + 1 = 10 Teile. T · (T + 1) / 2 zählt genau diese Teile.",
+     "quelle": "BPM Kap. 6, Folie 412–413, steht <b>nicht</b> in der Formelsammlung der Übungsklausur",
+     "merke": "Zähl die Jahre rückwärts wie einen Countdown: <b>4, 3, 2, 1</b>. Ein Teil ist d."
+    },
+    {
+     "frage": "Formel: geometrisch-degressive Abschreibung",
+     "antwort": [
+      "<p class=\"formel\">p = 1 − (RW / AW)<sup>1/T</sup></p>",
+      "Abschreibung im Jahr = p · <b>Buchwert vom Jahresanfang</b>"
+     ],
+     "warum": "Der Prozentsatz bleibt gleich, aber der Buchwert schrumpft. Also schrumpft auch der Betrag. Ohne Restwert klappt es nicht, man käme nie auf null.",
+     "quelle": "BPM Kap. 6, Folie 411, steht in der Formelsammlung der Übungsklausur"
+    },
+    {
+     "frage": "Welche vier Fragen klärst du vor jeder Abschreibung?",
+     "antwort": [
+      "Von welchem Wert gehe ich aus?",
+      "Wie lange wird genutzt?",
+      "Was ist es am Ende noch wert?",
+      "Wie verläuft der Wertverlust?"
+     ],
+     "warum": "Fehlt eine Antwort, kannst du nicht rechnen. In der Aufgabe suchst du genau diese vier Angaben.",
+     "quelle": "BPM Kap. 6, Folie 407–409"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "abschreibung",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 410–413"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Woran erkennst du das Verfahren?</p>",
+     "gruppen": [
+      "linear",
+      "geometrisch",
+      "arithmetisch",
+      "Leistung"
+     ],
+     "eintraege": [
+      [
+       "4.000 €, 4.000 €, 4.000 €",
+       0
+      ],
+      [
+       "5.000 €, 4.000 €, 3.200 €",
+       1
+      ],
+      [
+       "6.000 €, 4.500 €, 3.000 €",
+       2
+      ],
+      [
+       "Im Jahr mit vielen Fahrten ist sie höher",
+       3
+      ]
+     ],
+     "loesung": "<p>Gleiche Beträge: linear. Immer mal 0,8: geometrisch. Immer minus 1.500 €: arithmetisch. Nach Nutzung: Leistung.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 410–414"
+    }
+   ]
+  },
+  {
+   "titel": "Zuschlagskalkulation: vom Material zum Preis",
+   "liste": "6.9",
+   "klausur": "BPM-Übungsklausur, Aufgaben 1b, 6 und 7",
+   "verstehen": {
+    "text": "<p>Du baust den Preis wie einen Turm von unten nach oben. Es gibt zwei Säulen, <b>Material</b> und <b>Fertigung</b>. Jede besteht aus Einzelkosten plus Gemeinkosten. Zusammen sind sie die <b>Herstellkosten</b>. Darauf kommen Verwaltung und Vertrieb: Das sind die <b>Selbstkosten</b>. Zum Schluss der Gewinn.</p><p>Der Prozentsatz bezieht sich immer auf etwas Bestimmtes. Das ist die häufigste Fehlerquelle.</p>",
+    "denkfrage": "Warum schlägt man Verwaltung und Vertrieb auf die Herstellkosten auf und nicht auf das Material?",
+    "antwort": "Weil die Verwaltung nichts mit einem bestimmten Material zu tun hat. Die Herstellkosten sind das beste Maß dafür, wie groß ein Auftrag insgesamt ist.",
+    "quelle": "BPM Kap. 6, Folie 445–455"
+   },
+   "karten": [
+    {
+     "frage": "Sag das Kalkulationsschema auf, von oben nach unten.",
+     "antwort": [
+      "Fertigungsmaterial + Materialgemeinkosten (MGK) = <b>Materialkosten</b>",
+      "Fertigungslöhne + Fertigungsgemeinkosten (FGK) + Sondereinzelkosten der Fertigung = <b>Fertigungskosten</b>",
+      "Materialkosten + Fertigungskosten = <b>Herstellkosten</b>",
+      "+ Verwaltung + Vertrieb + Sondereinzelkosten des Vertriebs = <b>Selbstkosten</b>",
+      "+ Gewinn = <b>Preis</b>"
+     ],
+     "warum": "Erst was in der Halle passiert, dann das Büro, dann der Gewinn.",
+     "quelle": "BPM Kap. 6, Folie 450, steht <b>nicht</b> in der Formelsammlung der Übungsklausur",
+     "merke": "<b>M</b>ama <b>F</b>ährt <b>H</b>eute <b>S</b>elbst <b>P</b>izza holen: <b>M</b>aterial, <b>F</b>ertigung, <b>H</b>erstellkosten, <b>S</b>elbstkosten, <b>P</b>reis."
+    },
+    {
+     "frage": "Worauf bezieht sich welcher Zuschlagssatz?",
+     "antwort": [
+      "Materialgemeinkosten: auf das <b>Fertigungsmaterial</b>",
+      "Fertigungsgemeinkosten: auf die <b>Fertigungslöhne</b>",
+      "Verwaltung und Vertrieb: auf die <b>Herstellkosten</b>",
+      "Zuschlagssatz = Gemeinkosten / Bezugsgröße · 100"
+     ],
+     "warum": "Jede Gemeinkostenart hängt sich an das, was sie am ehesten verursacht.",
+     "quelle": "BPM Kap. 6, Folie 449",
+     "merke": "Halle zu Halle, Büro auf <b>alles aus der Halle</b>."
+    },
+    {
+     "frage": "Gehören Sondereinzelkosten des Vertriebs zu den Herstellkosten?",
+     "antwort": [
+      "<b>Nein.</b> Sie kommen erst bei den Selbstkosten dazu",
+      "Sondereinzelkosten der <b>Fertigung</b> gehören dagegen zu den Herstellkosten"
+     ],
+     "warum": "Beim Verpacken und Verzollen ist das Produkt schon hergestellt.",
+     "quelle": "BPM Kap. 6, Folie 449–450",
+     "merke": "Der Zoll kommt, wenn der Laster schon fährt."
+    },
+    {
+     "frage": "Was kritisiert man an der Zuschlagskalkulation?",
+     "antwort": [
+      "Sie tut so, als würden Einzelkosten die Gemeinkosten <b>verursachen</b>",
+      "Teures Material bekommt viele Gemeinkosten, auch wenn es kaum Arbeit macht",
+      "Bei viel Automatisierung werden Lohnzuschläge riesig und ungenau°"
+     ],
+     "warum": "Ein goldener Griff ist nicht mühsamer einzulagern als ein eiserner. Er bekommt aber viel mehr Lagerkosten ab.",
+     "quelle": "BPM Kap. 6, Folie 449–455; BPM-Übungsklausur, Aufgabe 7"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "kalkulation",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 450"
+    },
+    {
+     "typ": "reihenfolge",
+     "frage": "<p>Bring die Zwischensummen in die richtige Reihenfolge.</p>",
+     "eintraege": [
+      "Materialkosten",
+      "Fertigungskosten",
+      "Herstellkosten",
+      "Selbstkosten",
+      "Preis"
+     ],
+     "loesung": "<p>Halle (Material und Fertigung), Summe der Halle, dann mit Büro, dann mit Gewinn.</p>",
+     "quelle": "BPM Kap. 6, Folie 450"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>In welchem Baustein taucht der Posten zuerst auf?</p>",
+     "gruppen": [
+      "Materialkosten",
+      "Fertigungskosten",
+      "erst Selbstkosten"
+     ],
+     "eintraege": [
+      [
+       "Lohn der Schweißerin",
+       1
+      ],
+      [
+       "Gehalt der Buchhalterin",
+       2
+      ],
+      [
+       "Miete für das Rohstofflager",
+       0
+      ],
+      [
+       "Spezialform für einen Auftrag",
+       1
+      ],
+      [
+       "Provision für den Verkäufer",
+       2
+      ],
+      [
+       "Stahlblech",
+       0
+      ]
+     ],
+     "loesung": "<p>Rohstofflager: Materialgemeinkosten. Spezialform: Sondereinzelkosten der Fertigung. Provision: Sondereinzelkosten des Vertriebs.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 449–450"
+    }
+   ]
+  },
+  {
+   "titel": "Deckungsbeitrag und Break-even",
+   "liste": "6.11 und 6.12",
+   "klausur": "BPM-Übungsklausur, Aufgabe 8",
+   "verstehen": {
+    "text": "<p>Von jedem verkauften Stück bleibt nach Abzug der variablen Kosten etwas übrig. Das ist der <b>Deckungsbeitrag</b> je Stück. Er hilft, die Fixkosten zu decken.</p><p>Sind alle Fixkosten gedeckt, bist du am <b>Break-even-Punkt</b>: Gewinn genau null. Ab dem nächsten Stück verdienst du Geld.</p><p>Beispiel: Preis 10 €, variable Kosten 6 €, Fixkosten 2.000 €. Jedes Stück bringt 4 €. Du brauchst 2.000 / 4 = 500 Stück.</p>",
+    "bild": "bm_breakeven",
+    "bildtext": "Wo Umsatz und Kosten sich treffen, ist der Gewinn null",
+    "denkfrage": "Der Preis sinkt von 10 € auf 9 €, also um 10 %. Steigt die Break-even-Menge auch um 10 %?",
+    "antwort": "Nein, viel stärker. Der Deckungsbeitrag fällt von 4 € auf 3 €. Du brauchst 2.000 / 3 = 667 Stück, das sind ein Drittel mehr.",
+    "quelle": "BPM Kap. 6, Folie 466–488"
+   },
+   "karten": [
+    {
+     "frage": "Formel: Deckungsbeitrag je Stück",
+     "antwort": [
+      "<p class=\"formel\">db = p − k<sub>v</sub></p>",
+      "p = Preis, k<sub>v</sub> = variable Kosten je Stück"
+     ],
+     "warum": "Fixkosten kommen hier bewusst nicht vor. Sie fallen sowieso an.",
+     "quelle": "BPM Kap. 6, Folie 467–470"
+    },
+    {
+     "frage": "Formel: Break-even-Menge und Break-even-Umsatz",
+     "antwort": [
+      "<p class=\"formel\">x<sub>b</sub> = K<sub>f</sub> / db</p>",
+      "<p class=\"formel\">U<sub>b</sub> = p · x<sub>b</sub></p>"
+     ],
+     "warum": "Wie oft passt ein Deckungsbeitrag in die Fixkosten? So viele Stück brauchst du.",
+     "quelle": "BPM Kap. 6, Folie 475–480, steht <b>nicht</b> in der Formelsammlung der Übungsklausur",
+     "merke": "Wie beim Sparen: <b>Loch geteilt durch Sparbetrag</b>. Das Loch sind die Fixkosten."
+    },
+    {
+     "frage": "Wie rechnest du mit einem Zielgewinn?",
+     "antwort": [
+      "<p class=\"formel\">x = (K<sub>f</sub> + Zielgewinn) / db</p>"
+     ],
+     "warum": "Der Gewinn wird behandelt wie weitere Fixkosten: Er soll am Ende auch gedeckt sein.",
+     "quelle": "BPM Kap. 6, Folie 481",
+     "merke": "Das Loch wird einfach <b>größer</b>."
+    },
+    {
+     "frage": "Was sind die kurzfristige und die langfristige Preisuntergrenze?",
+     "antwort": [
+      "<b>Kurzfristig:</b> variable Stückkosten",
+      "<b>Langfristig:</b> volle Selbstkosten je Stück"
+     ],
+     "warum": "Kurz hilft jeder Euro über den variablen Kosten, weil die Miete eh läuft. Auf Dauer muss auch die Miete bezahlt werden.",
+     "quelle": "BPM Kap. 6, Folie 455, 469, 475",
+     "merke": "<b>K</b>urz reicht <b>k</b><sub>v</sub>, lang braucht alles."
+    },
+    {
+     "frage": "Welche Annahmen stecken im einfachen Break-even-Modell?",
+     "antwort": [
+      "Nur <b>ein Produkt</b>",
+      "Preis und Kosten sind <b>sicher bekannt</b>",
+      "Alles verläuft <b>als gerade Linie</b>"
+     ],
+     "warum": "Stimmt eine Annahme nicht, ist die Menge nur eine grobe Schätzung. Gut für eine Kritikfrage.",
+     "quelle": "BPM Kap. 6, Folie 474"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "breakeven",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 475–482"
+    },
+    {
+     "typ": "offen",
+     "frage": "<p>Erkläre den Begriff Break-even-Punkt. Nenne zwei Fragen, die man damit beantworten kann, und beschreibe, wo er in der Zeichnung liegt.</p>",
+     "punkte": 5,
+     "musterloesung": "<p>Am Break-even-Punkt decken die Erlöse genau alle Kosten, der Gewinn ist null. Vorher macht man Verlust, danach Gewinn.</p><p>Fragen: Wie viel muss ich mindestens verkaufen? Wie viel brauche ich für einen bestimmten Gewinn? Was passiert, wenn der Preis sinkt?</p><p>In der Zeichnung ist er der Schnittpunkt von Umsatzgerade und Gesamtkostengerade. Die Umsatzgerade startet bei null, die Kostengerade bei den Fixkosten.</p>",
+     "raster": [
+      [
+       "Erlöse = Kosten, Gewinn null",
+       1
+      ],
+      [
+       "Zwei sinnvolle Fragen",
+       2
+      ],
+      [
+       "Schnittpunkt von Umsatz und Gesamtkosten",
+       1
+      ],
+      [
+       "Kostengerade startet bei den Fixkosten",
+       1
+      ]
+     ],
+     "quelle": "Eigene Musterlösung nach BPM Kap. 6, Folie 472–479"
+    }
+   ]
+  },
+  {
+   "titel": "Betriebsergebnis: Gesamt- und Umsatzkostenverfahren",
+   "liste": "6.10",
+   "verstehen": {
+    "text": "<p>Du baust 100 Stühle, verkaufst aber nur 80. Umsatz gibt es für 80, Kosten für 100. Das passt nicht zusammen. Es gibt zwei Wege, das zu reparieren:</p><ul><li><b>Gesamtkostenverfahren (GKV):</b> alle Kosten lassen, dafür die 20 Stühle im Lager als Leistung dazuzählen.</li><li><b>Umsatzkostenverfahren (UKV):</b> nur die Kosten der 80 verkauften Stühle nehmen.</li></ul><p>Beide Wege liefern <b>dasselbe Ergebnis</b>.</p>",
+    "denkfrage": "Welches Verfahren zeigt dir, welches Produkt den Gewinn bringt?",
+    "antwort": "Das Umsatzkostenverfahren. Dort stehen die Kosten nach Produkten. Beim GKV stehen sie nach Arten, zum Beispiel Material und Löhne.",
+    "quelle": "BPM Kap. 6, Folie 456–465"
+   },
+   "karten": [
+    {
+     "frage": "Formel: Gesamtkostenverfahren",
+     "antwort": [
+      "<p class=\"formel\">Ergebnis = Umsatz + Bestandsmehrung − Bestandsminderung − Gesamtkosten</p>"
+     ],
+     "warum": "Was du ins Lager baust, ist auch eine Leistung. Was du aus dem Lager verkaufst, hast du früher bezahlt.",
+     "quelle": "BPM Kap. 6, Folie 457–461",
+     "merke": "<b>G</b>KV: <b>G</b>anz viele Kosten, also Lager ausgleichen."
+    },
+    {
+     "frage": "Formel: Umsatzkostenverfahren",
+     "antwort": [
+      "<p class=\"formel\">Ergebnis = Umsatz − Selbstkosten der verkauften Produkte</p>"
+     ],
+     "warum": "Das Lager stört hier nicht, weil nur Verkauftes zählt.",
+     "quelle": "BPM Kap. 6, Folie 462–465",
+     "merke": "<b>U</b>KV: nur Kosten vom <b>U</b>msatz."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "gkv",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 457–465"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Zu welchem Verfahren gehört das Merkmal?</p>",
+     "gruppen": [
+      "GKV",
+      "UKV"
+     ],
+     "eintraege": [
+      [
+       "Kosten sind nach Arten gegliedert",
+       0
+      ],
+      [
+       "Bestandsänderungen musst du kennen",
+       0
+      ],
+      [
+       "Zeigt den Erfolg einzelner Produkte",
+       1
+      ],
+      [
+       "Braucht eine Kalkulation je Stück",
+       1
+      ]
+     ],
+     "loesung": "<p>GKV: einfach aus der Buchhaltung, aber ohne Blick auf Produkte. UKV: mehr Vorarbeit, dafür aussagekräftiger.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 457–465"
+    }
+   ]
+  }
+ ]
+}

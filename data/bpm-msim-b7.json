@@ -1,0 +1,281 @@
+{
+ "nr": 7,
+ "titel": "Vertiefung: Maschinen, Teilkosten, Investition",
+ "zeitraum": "11.01. bis 14.01.",
+ "kern": "Dieser Stoff kam in der alten Teilprüfung von 2023 <b>gar nicht</b> vor. Ob er diesmal drankommt, ist offen. Mach ihn deshalb zuletzt, außer deine Kommilitonen sagen etwas anderes.",
+ "lernziele": [
+  {
+   "titel": "Entscheiden mit Teilkosten",
+   "liste": "C.3 bis C.6",
+   "verstehen": {
+    "text": "<p>Soll ein Produkt raus, das laut Rechnung Verlust macht? Vorsicht: In den Vollkosten steckt ein Teil der Miete. Die Miete bleibt aber, auch wenn das Produkt weg ist.</p><p>Kurzfristig zählt deshalb nur der <b>Deckungsbeitrag</b>. Ist er positiv, hilft das Produkt noch, die Fixkosten zu tragen.</p><p>Hast du zu wenig Maschinenzeit für alles, zählt der Deckungsbeitrag <b>pro Minute</b>, nicht pro Stück.</p>",
+    "denkfrage": "Produkt A bringt 30 € Deckungsbeitrag und braucht 10 Minuten. B bringt 20 € und braucht 4 Minuten. Was baust du bei knapper Zeit zuerst?",
+    "antwort": "B. Es bringt 5 € pro Minute, A nur 3 €. Bei knapper Zeit gewinnt, wer die Minute am besten nutzt.",
+    "quelle": "MSIM Teilkosten, Folie 2–22"
+   },
+   "karten": [
+    {
+     "frage": "Wann entscheidest du mit Vollkosten, wann mit Teilkosten?",
+     "antwort": [
+      "<b>Langfristig:</b> Vollkosten, denn auf Dauer muss alles bezahlt werden",
+      "<b>Kurzfristig:</b> variable Kosten und Deckungsbeitrag, denn die Fixkosten laufen sowieso"
+     ],
+     "warum": "Frag dich: Welche Kosten ändern sich durch diese Entscheidung wirklich?",
+     "quelle": "MSIM Teilkosten, Folie 2–5",
+     "merke": "<b>Lang = alles, kurz = nur was sich bewegt.</b>"
+    },
+    {
+     "frage": "Formel: relativer Deckungsbeitrag",
+     "antwort": [
+      "<p class=\"formel\">Deckungsbeitrag je Stück / benötigte Engpasszeit je Stück</p>"
+     ],
+     "warum": "Der Engpass ist das Knappe. Du willst aus jeder knappen Minute das Meiste holen.",
+     "quelle": "MSIM Teilkosten, Folie 13–14",
+     "merke": "Auf der einsamen Insel zählt nicht der Preis, sondern <b>Nutzen pro Platz im Boot</b>."
+    },
+    {
+     "frage": "Wie findest du das beste Produktionsprogramm bei <b>einem</b> Engpass?",
+     "antwort": [
+      "1. Relativen Deckungsbeitrag je Produkt ausrechnen",
+      "2. Rangfolge bilden",
+      "3. Vom besten so viel wie absetzbar, dann das nächste, bis die Zeit voll ist"
+     ],
+     "warum": "Ohne Engpass ist es einfacher: alles bauen, was einen positiven Deckungsbeitrag hat.",
+     "quelle": "MSIM Teilkosten, Folie 12–14"
+    },
+    {
+     "frage": "Make or buy: Wann kaufst du kurzfristig ein?",
+     "antwort": [
+      "Wenn der <b>Einkaufspreis unter den variablen Kosten</b> liegt",
+      "Bei Engpass: erst das kaufen, wo die Ersparnis der Eigenfertigung <b>pro Minute</b> am kleinsten ist"
+     ],
+     "warum": "Fixkosten bleiben auch beim Einkaufen. Deshalb vergleichst du nur mit den variablen Kosten.",
+     "quelle": "MSIM Teilkosten, Folie 17–21"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "engpass",
+     "quelle": "Eigene Zahlen, Weg wie MSIM Teilkosten, Folie 13–14"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Ein Produkt hat Vollkosten von 52 €, variable Kosten von 35 € und einen Preis von 45 €. Die Fabrik ist nicht ausgelastet. Was machst du kurzfristig?</p>",
+     "optionen": [
+      [
+       "Weiter produzieren",
+       "Genau. Jedes Stück bringt 10 € für die Fixkosten."
+      ],
+      [
+       "Sofort streichen",
+       "Dann fehlen 10 € pro Stück, die Fixkosten bleiben aber."
+      ],
+      [
+       "Egal, der Gewinn ändert sich nicht",
+       "Doch. Ohne das Produkt wird der Verlust größer."
+      ]
+     ],
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Teilkosten, Folie 2–5"
+    }
+   ]
+  },
+  {
+   "titel": "Maschinenstundensatz",
+   "liste": "C.1 und C.2",
+   "verstehen": {
+    "text": "<p>Wenn Maschinen fast alles machen, passt ein Zuschlag auf die Löhne nicht mehr. Dann rechnest du aus, was <b>eine Stunde Maschine</b> kostet. Du sammelst alle Kosten der Maschine für ein Jahr und teilst durch die Stunden, die sie läuft.</p><p>Beispiel: 60.000 € im Jahr, 1.500 Stunden, also 40 € pro Stunde. Ein Teil, das 6 Minuten braucht, kostet 4 €.</p>",
+    "denkfrage": "Die Maschine läuft plötzlich doppelt so viele Stunden. Was passiert mit dem Stundensatz?",
+    "antwort": "Er sinkt, aber nicht auf die Hälfte. Abschreibung, Zinsen und Miete verteilen sich auf mehr Stunden. Strom steigt mit jeder Stunde.",
+    "quelle": "MSIM Maschinenstundensatz, Folie 2–21"
+   },
+   "karten": [
+    {
+     "frage": "Welche Kosten gehören in den Maschinenstundensatz?",
+     "antwort": [
+      "<b>Abschreibung</b>",
+      "<b>Zinsen</b>",
+      "<b>Raum</b>",
+      "<b>Energie</b> (fix und variabel)",
+      "<b>Wartung</b>",
+      "Summe pro Jahr / <b>Laufstunden pro Jahr</b>"
+     ],
+     "warum": "Achte darauf, dass alles auf ein Jahr bezogen ist. Monatsmieten mal zwölf!",
+     "quelle": "MSIM Maschinenstundensatz, Folie 4–18",
+     "merke": "<b>AZREW</b>: <b>A</b>lte <b>Z</b>üge <b>r</b>attern <b>e</b>wig <b>w</b>eiter."
+    },
+    {
+     "frage": "Formeln: kalkulatorische Abschreibung und Zinsen",
+     "antwort": [
+      "<p class=\"formel\">Abschreibung = (Anschaffung − Restwert) / Nutzungsdauer</p>",
+      "<p class=\"formel\">Zinsen = (Anschaffung + Restwert) / 2 · Zinssatz</p>"
+     ],
+     "warum": "Bei der Abschreibung fragst du nach dem <b>Verlust</b>, also minus. Bei den Zinsen nach dem <b>Durchschnitt</b>, also plus und durch zwei.",
+     "quelle": "MSIM Maschinenstundensatz, Folie 9–15",
+     "merke": "<b>Minus</b> für den Verlust, <b>Plus halbe</b> für den Durchschnitt."
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "maschine",
+     "quelle": "Eigene Zahlen, Weg wie MSIM Maschinenstundensatz, Folie 7–18"
+    }
+   ]
+  },
+  {
+   "titel": "Barwert, Endwert, Annuität, interner Zins",
+   "liste": "C.9 bis C.11",
+   "verstehen": {
+    "text": "<p>Drei Richtungen auf dem Zeitstrahl: Der <b>Barwert</b> holt Zahlungen nach heute, der <b>Endwert</b> schiebt sie in die Zukunft, und die <b>Annuität</b> verteilt einen Betrag in gleiche Jahresraten.</p><p>Der <b>interne Zins</b> ist der Zinssatz, bei dem der Kapitalwert genau null ist. Er sagt, wie gut sich das Geld in der Investition verzinst.</p>",
+    "denkfrage": "Dein Kalkulationszins ist 6 %, der interne Zins 9 %. Lohnt es sich?",
+    "antwort": "Ja. Das Geld verdient in der Investition 9 %, du verlangst nur 6 %. Der Kapitalwert ist dann größer als null.",
+    "quelle": "MSIM Investitionsrechnung, Folie 24–68"
+   },
+   "karten": [
+    {
+     "frage": "Barwert, Endwert, Annuität: Was macht was?",
+     "antwort": [
+      "<b>Barwert:</b> Was ist es heute wert? (abzinsen)",
+      "<b>Endwert:</b> Was ist es später wert? (aufzinsen)",
+      "<b>Annuität:</b> gleich hohe Zahlung jedes Jahr (verrenten)"
+     ],
+     "warum": "Dieselben Zahlen, nur von einem anderen Zeitpunkt aus gesehen.",
+     "quelle": "MSIM Investitionsrechnung, Folie 25–39",
+     "merke": "<b>Zurück, vor, verteilen.</b>"
+    },
+    {
+     "frage": "Formel: Annuität einer Investition",
+     "antwort": [
+      "<p class=\"formel\">Annuität = Kapitalwert · Annuitätenfaktor</p>",
+      "Größer 0: lohnt sich"
+     ],
+     "warum": "Sie sagt, wie viel du jedes Jahr zusätzlich entnehmen kannst. Das ist anschaulicher als eine einzige große Zahl.",
+     "quelle": "MSIM Investitionsrechnung, Folie 57–62"
+    },
+    {
+     "frage": "Was ist der interne Zins, und wann lohnt sich die Investition?",
+     "antwort": [
+      "Der Zins, bei dem der <b>Kapitalwert = 0</b> ist",
+      "Lohnt sich, wenn interner Zins <b>größer</b> als Kalkulationszins"
+     ],
+     "warum": "Vergleich: Was bringt das Geld hier, und was verlange ich?",
+     "quelle": "MSIM Investitionsrechnung, Folie 64–67",
+     "merke": "<b>Intern</b> = was in der Investition <b>drinsteckt</b>."
+    },
+    {
+     "frage": "Formel: Barwert einer ewigen Rente",
+     "antwort": [
+      "<p class=\"formel\">Barwert = jährliche Zahlung / i</p>"
+     ],
+     "warum": "Bei 5 % bringen 100.000 € jedes Jahr 5.000 €, für immer. Umgekehrt sind ewige 5.000 € heute 100.000 € wert.",
+     "quelle": "MSIM Investitionsrechnung, Folie 45, 54"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "ewigerente",
+     "quelle": "Eigene Zahlen, Weg wie MSIM Investitionsrechnung, Folie 54"
+    },
+    {
+     "typ": "ordnen",
+     "frage": "<p>Was wird gesucht?</p>",
+     "gruppen": [
+      "Barwert",
+      "Endwert",
+      "Annuität"
+     ],
+     "eintraege": [
+      [
+       "Wie viel ist mein Sparplan in zehn Jahren wert?",
+       1
+      ],
+      [
+       "Wie viel ist eine Zahlung in fünf Jahren heute wert?",
+       0
+      ],
+      [
+       "Welche gleiche Rate zahle ich jedes Jahr für den Kredit?",
+       2
+      ]
+     ],
+     "loesung": "<p>Zukunft: Endwert. Heute: Barwert. Gleiche Raten: Annuität.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Investitionsrechnung, Folie 26"
+    }
+   ]
+  },
+  {
+   "titel": "Unsicherheit: drei Rechnungen",
+   "liste": "C.12 und 5.7",
+   "verstehen": {
+    "text": "<p>Alle Zahlen in der Investitionsrechnung sind geschätzt. Drei Fragen helfen:</p><ul><li><b>Dreifach-Rechnung:</b> Was passiert im besten, im wahrscheinlichen und im schlechtesten Fall?</li><li><b>Zielgrößen-Änderungsrechnung</b> (Sensitivität): Welche <b>eine</b> Zahl ist am gefährlichsten?</li><li><b>Kritische Werte:</b> Wie schlecht darf es werden, bis es sich nicht mehr lohnt?</li></ul>",
+    "denkfrage": "Woher kennst du die Idee der kritischen Werte schon?",
+    "antwort": "Vom Break-even. Auch dort setzt du den Gewinn auf null und fragst: Wie viele Stück brauche ich mindestens?",
+    "quelle": "MSIM Investitionsrechnung, Folie 70–83; BPM Kap. 5, Folie 346–348"
+   },
+   "karten": [
+    {
+     "frage": "Dreifach-Rechnung und Sensitivität: Wie viele Größen ändern sich?",
+     "antwort": [
+      "<b>Dreifach-Rechnung</b> (Szenario): <b>alle</b> gleichzeitig, günstig, wahrscheinlich, ungünstig",
+      "<b>Sensitivität</b> (Zielgrößen-Änderung): immer nur <b>eine</b>, der Rest bleibt fest"
+     ],
+     "warum": "Nur wenn du eine Zahl allein bewegst, siehst du, wie wichtig genau sie ist.",
+     "quelle": "MSIM Investitionsrechnung, Folie 72–80; BPM Kap. 5, Folie 348",
+     "merke": "Dreifach = <b>ganzes Wetter</b>. Sensitivität = <b>ein Drehknopf</b>."
+    },
+    {
+     "frage": "Wie findest du einen kritischen Wert?",
+     "antwort": [
+      "Kapitalwert <b>= 0</b> setzen",
+      "Nach der gesuchten Größe <b>auflösen</b>"
+     ],
+     "warum": "An dieser Stelle kippt die Entscheidung. Je weiter dein Schätzwert weg liegt, desto sicherer bist du.",
+     "quelle": "MSIM Investitionsrechnung, Folie 81–83"
+    },
+    {
+     "frage": "Was ist das Problem am Korrekturverfahren?",
+     "antwort": [
+      "Man rechnet Zahlungen, Zins oder Dauer <b>vorsichtiger</b>",
+      "Problem: Wie stark, ist <b>willkürlich</b>"
+     ],
+     "warum": "Wer überall einen Abschlag macht, rechnet am Ende jede gute Idee schlecht.°",
+     "quelle": "BPM Kap. 5, Folie 346"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Welches Verfahren?</p>",
+     "gruppen": [
+      "Dreifach",
+      "Sensitivität",
+      "Kritischer Wert"
+     ],
+     "eintraege": [
+      [
+       "Nur der Strompreis steigt um 10 %, alles andere bleibt",
+       1
+      ],
+      [
+       "Preis, Menge und Kosten gleichzeitig im schlechtesten Fall",
+       0
+      ],
+      [
+       "Bei welcher Menge ist der Kapitalwert genau null?",
+       2
+      ]
+     ],
+     "loesung": "<p>Alle: Dreifach. Eine: Sensitivität. Null setzen: kritischer Wert.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Investitionsrechnung, Folie 70–83"
+    },
+    {
+     "typ": "zufall",
+     "name": "kritisch",
+     "quelle": "Eigene Zahlen, Weg wie MSIM Investitionsrechnung, Folie 81–83"
+    }
+   ]
+  }
+ ]
+}

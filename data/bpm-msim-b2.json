@@ -1,0 +1,351 @@
+{
+ "nr": 2,
+ "titel": "Investition und Finanzierung",
+ "zeitraum": "27.12. bis 02.01.",
+ "kern": "Zuerst ein paar Begriffe, dann der Kapitalwert. Die Kapitalwertformel steht in der Formelsammlung der Übungsklausur. Wissen musst du, wie man die Zahlungsreihe aufstellt und das Ergebnis deutet.",
+ "lernziele": [
+  {
+   "titel": "Investition, Finanzierung, Eigen- und Fremdkapital",
+   "liste": "5.1 und 5.2",
+   "verstehen": {
+    "text": "<p>Zwei Seiten derselben Sache: <b>Finanzierung</b> heißt, Geld ins Unternehmen holen. <b>Investition</b> heißt, es dort einzusetzen. In der Bilanz steht rechts (Passiva), woher das Kapital kommt, und links (Aktiva), worin es steckt.</p><p><b>Eigenkapital</b> kommt von Eigentümern. Sie tragen das Risiko, dürfen dafür mitreden und bekommen den Gewinn. <b>Fremdkapital</b> ist geliehen. Die Bank bekommt feste Zinsen und will das Geld zurück, egal wie es läuft.</p>",
+    "denkfrage": "Warum verlangen Eigentümer meist mehr Rendite als eine Bank?",
+    "antwort": "Weil sie mehr riskieren. Geht die Firma pleite, werden zuerst die Gläubiger bezahlt. Eigentümer bekommen nur, was übrig bleibt.",
+    "quelle": "BPM Kap. 5, Folie 285–294, 308"
+   },
+   "karten": [
+    {
+     "frage": "Investition oder Finanzierung: Was steht wo in der Bilanz?",
+     "antwort": [
+      "<b>Finanzierung</b> = Kapitalherkunft = <b>Passiva</b> (rechts)",
+      "<b>Investition</b> = Kapitalverwendung = <b>Aktiva</b> (links)"
+     ],
+     "warum": "Jeder Euro muss irgendwo herkommen und irgendwo stecken. Deshalb sind beide Seiten gleich groß.",
+     "quelle": "BPM Kap. 5, Folie 286",
+     "merke": "<b>A</b>ktiva: was für dich <b>a</b>rbeitet. <b>P</b>assiva: wem du es <b>p</b>flichtig bist."
+    },
+    {
+     "frage": "Worin unterscheiden sich Eigen- und Fremdkapital?",
+     "antwort": [
+      "<b>Haftung:</b> EK haftet, FK nicht",
+      "<b>Ertrag:</b> EK bekommt Gewinnanteil, FK feste Zinsen",
+      "<b>Mitreden:</b> EK ja, FK grundsätzlich nein",
+      "<b>Dauer:</b> EK unbegrenzt, FK mit Rückzahlung",
+      "<b>Bei Pleite:</b> FK wird zuerst bedient"
+     ],
+     "warum": "Alles folgt aus einer Idee: Eigentümer oder nur Gläubiger?",
+     "quelle": "BPM Kap. 5, Folie 291",
+     "merke": "<b>HEMD</b>: <b>H</b>aftung, <b>E</b>rtrag, <b>M</b>itreden, <b>D</b>auer."
+    },
+    {
+     "frage": "Welche Investitionsarten gibt es nach Gegenstand und nach Anlass?",
+     "antwort": [
+      "<b>Gegenstand:</b> Sachinvestition, Finanzinvestition, immaterielle Investition",
+      "<b>Anlass:</b> Erstinvestition, Ersatzinvestition, Erweiterungsinvestition"
+     ],
+     "warum": "Gegenstand fragt: Was kaufe ich? Anlass fragt: Warum kaufe ich?",
+     "quelle": "BPM Kap. 5, Folie 287–288"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Eigenkapital oder Fremdkapital?</p>",
+     "gruppen": [
+      "Eigenkapital",
+      "Fremdkapital"
+     ],
+     "eintraege": [
+      [
+       "Neue Gesellschafterin zahlt 50.000 € ein",
+       0
+      ],
+      [
+       "Bankdarlehen über fünf Jahre",
+       1
+      ],
+      [
+       "Gewinn bleibt in der Firma",
+       0
+      ],
+      [
+       "Lieferant gibt 30 Tage Zeit zum Zahlen",
+       1
+      ],
+      [
+       "Firmenanleihe wird verkauft",
+       1
+      ]
+     ],
+     "loesung": "<p>Frag dich: Muss es zurückgezahlt werden? Dann ist es Fremdkapital.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 291–306"
+    }
+   ]
+  },
+  {
+   "titel": "Finanzierungsformen und goldene Regeln",
+   "liste": "5.3 und A.8",
+   "verstehen": {
+    "text": "<p>Zwei Fragen sortieren jede Finanzierung:</p><ul><li><b>Woher?</b> Von außen (jemand gibt Geld) oder von innen (aus dem eigenen Geschäft).</li><li><b>Was wird es?</b> Eigenkapital oder Fremdkapital.</li></ul><div class=\"breit\"><table><thead><tr><th></th><th>außen</th><th>innen</th></tr></thead><tbody><tr><th>eigen</th><td>Beteiligung</td><td>Selbstfinanzierung: Gewinn behalten</td></tr><tr><th>fremd</th><td>Kredit, Anleihe</td><td>Rückstellungen</td></tr></tbody></table></div><p>Abschreibungen und der Verkauf von Vermögen sind ebenfalls Innenfinanzierung. Dort wird vorhandenes Vermögen nur umgeschichtet.</p>",
+    "denkfrage": "Warum ist der Verkauf eines alten LKW Innenfinanzierung, obwohl der Käufer von außen kommt?",
+    "antwort": "Weil kein neues Kapital in die Firma kommt. Aus einem LKW wird Geld, die Bilanzsumme ändert sich nicht. Außenfinanzierung wäre es nur, wenn jemand Kapital <b>gibt</b>.",
+    "quelle": "BPM Kap. 5, Folie 295–306; MSIM Modul 3, Folie 4–11"
+   },
+   "karten": [
+    {
+     "frage": "Nenne je ein Beispiel für die vier Felder innen/außen und eigen/fremd.",
+     "antwort": [
+      "außen + eigen: <b>Beteiligung</b>, neue Aktien",
+      "außen + fremd: <b>Kredit</b>, Anleihe, Lieferantenkredit",
+      "innen + eigen: <b>Selbstfinanzierung</b> (Gewinn behalten)",
+      "innen + fremd: <b>Rückstellungen</b>, z. B. für Pensionen"
+     ],
+     "warum": "Innen heißt: Es stammt aus dem Geschäft selbst.",
+     "quelle": "BPM Kap. 5, Folie 295–306; Modul 3, Folie 4–9",
+     "merke": "Zeichne immer das <b>Vier-Felder-Kreuz</b>, dann vergisst du nichts."
+    },
+    {
+     "frage": "Was sagt die goldene Finanzierungsregel?",
+     "antwort": [
+      "Kapital soll mindestens so <b>lange zur Verfügung stehen</b>, wie das Vermögen gebunden ist (Fristenkongruenz)"
+     ],
+     "warum": "Zahlst du eine Halle mit einem Kredit für drei Monate, musst du zurückzahlen, bevor die Halle etwas verdient hat.",
+     "quelle": "MSIM Modul 3, Folie 11",
+     "merke": "<b>Lang für lang, kurz für kurz.</b>"
+    },
+    {
+     "frage": "Was sagt die goldene Bilanzregel?",
+     "antwort": [
+      "Das <b>Anlagevermögen</b> soll durch Eigenkapital gedeckt sein, weiter gefasst durch <b>Eigenkapital plus langfristiges Fremdkapital</b>°"
+     ],
+     "warum": "Sie ist die Fristenregel, angewendet auf die Bilanz: Anlagen bleiben lange, also braucht es langes Kapital.",
+     "quelle": "MSIM Modul 3, Folie 11"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "ordnen",
+     "frage": "<p>Innen- oder Außenfinanzierung?</p>",
+     "gruppen": [
+      "innen",
+      "außen"
+     ],
+     "eintraege": [
+      [
+       "Gewinn wird nicht ausgeschüttet",
+       0
+      ],
+      [
+       "Neue Aktien werden ausgegeben",
+       1
+      ],
+      [
+       "Eine alte Presse wird verkauft",
+       0
+      ],
+      [
+       "Kontokorrentkredit bei der Bank",
+       1
+      ],
+      [
+       "Der Umsatz bringt die Abschreibungen wieder ein",
+       0
+      ],
+      [
+       "Kundin zahlt eine Anzahlung",
+       1
+      ]
+     ],
+     "loesung": "<p>Eine Anzahlung ist ein Kredit der Kundin, also außen und fremd.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 295–306"
+    }
+   ]
+  },
+  {
+   "titel": "Vier statische Verfahren",
+   "liste": "5.4 und C.8",
+   "verstehen": {
+    "text": "<p>Statisch heißt: Du schaust auf <b>ein typisches Jahr</b> und ignorierst, wann das Geld fließt. Es gibt vier Verfahren. Jedes nächste braucht man, wenn beim vorigen etwas nicht mehr vergleichbar ist:</p><ol><li><b>Kosten</b> vergleichen, wenn die Erlöse gleich sind.</li><li><b>Gewinn</b> vergleichen, wenn die Erlöse verschieden sind.</li><li><b>Rentabilität</b> vergleichen, wenn auch der Kapitaleinsatz verschieden ist.</li><li><b>Amortisation:</b> Wann ist das Geld wieder da?</li></ol>",
+    "denkfrage": "Maschine A bringt 5.000 € Gewinn, B 6.000 €. Warum kann A trotzdem besser sein?",
+    "antwort": "Wenn A viel weniger Kapital braucht. 5.000 € aus 25.000 € sind 20 %, 6.000 € aus 60.000 € nur 10 %. Dafür gibt es die Rentabilität.",
+    "quelle": "BPM Kap. 5, Folie 310–327; MSIM Investitionsrechnung, Folie 7–23"
+   },
+   "karten": [
+    {
+     "frage": "Wie heißen die vier statischen Verfahren und wann nimmst du welches?",
+     "antwort": [
+      "<b>Kostenvergleich:</b> Erlöse sind gleich",
+      "<b>Gewinnvergleich:</b> Erlöse sind verschieden",
+      "<b>Rentabilität:</b> Kapitaleinsatz ist verschieden",
+      "<b>Amortisation:</b> Risiko, wann kommt das Geld zurück?"
+     ],
+     "warum": "Jedes Verfahren nimmt etwas mehr dazu: Kosten, dann Erlöse, dann Kapital, dann Zeit.",
+     "quelle": "BPM Kap. 5, Folie 313–326",
+     "merke": "<b>K</b>eine <b>G</b>ans <b>r</b>ennt <b>a</b>llein: <b>K</b>osten, <b>G</b>ewinn, <b>R</b>entabilität, <b>A</b>mortisation."
+    },
+    {
+     "frage": "Formel: Rentabilität einer Investition",
+     "antwort": [
+      "<p class=\"formel\">(Gewinn + Zinsen) / Ø gebundenes Kapital · 100</p>",
+      "Ø gebundenes Kapital = (Anschaffung + Restwert) / 2"
+     ],
+     "warum": "Die Zinsen kommen wieder dazu, weil du wissen willst, was das ganze Kapital verdient, auch das geliehene. Im Schnitt steckt nur etwa die Hälfte drin, weil die Maschine nach und nach zurückverdient wird.",
+     "quelle": "BPM Kap. 5, Folie 320–322"
+    },
+    {
+     "frage": "Formel: Amortisationszeit",
+     "antwort": [
+      "<p class=\"formel\">Kapitaleinsatz / jährlicher Rückfluss</p>",
+      "Rückfluss ≈ <b>Gewinn + Abschreibungen</b>",
+      "Bei schwankenden Rückflüssen: Jahr für Jahr aufaddieren"
+     ],
+     "warum": "Abschreibungen sind Aufwand, aber kein Geld, das wegfließt. Also zählen sie wieder dazu.",
+     "quelle": "BPM Kap. 5, Folie 323–326; Investitionsrechnung, Folie 17–22"
+    },
+    {
+     "frage": "Was ist an statischen Verfahren gut und was schlecht?",
+     "antwort": [
+      "Gut: <b>einfach und schnell</b>, wenige Daten",
+      "Schlecht: Es ist egal, <b>wann</b> Geld fließt",
+      "Schlecht: Ein Durchschnittsjahr verdeckt Schwankungen"
+     ],
+     "warum": "Für kleine, kurze Entscheidungen reicht das. Für große nimmt man den Kapitalwert.",
+     "quelle": "BPM Kap. 5, Folie 327; Investitionsrechnung, Folie 23"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "statisch",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 313–326"
+    },
+    {
+     "typ": "auswahl",
+     "frage": "<p>Zwei Maschinen bringen <b>gleiche Erlöse</b>, kosten aber unterschiedlich viel im Betrieb. Welches Verfahren reicht?</p>",
+     "optionen": [
+      [
+       "Kostenvergleich",
+       "Genau. Sind die Erlöse gleich, entscheidet nur, was billiger ist."
+      ],
+      [
+       "Gewinnvergleich",
+       "Geht auch, ist aber unnötig. Die Erlöse sind ja gleich."
+      ],
+      [
+       "Rentabilitätsvergleich",
+       "Nötig erst, wenn der Kapitaleinsatz verschieden ist und du das berücksichtigen willst."
+      ]
+     ],
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 313–320"
+    }
+   ]
+  },
+  {
+   "titel": "Zeitwert des Geldes und Kapitalwert",
+   "liste": "5.5 und 5.6",
+   "klausur": "BPM-Übungsklausur, Aufgabe 4",
+   "verstehen": {
+    "text": "<p>100 € heute sind mehr wert als 100 € in einem Jahr, denn du könntest sie heute anlegen. Deshalb rechnet man spätere Zahlungen auf heute zurück. Das heißt <b>Abzinsen</b>.</p><p>Der <b>Kapitalwert</b> ist die Summe aller abgezinsten Zahlungen, inklusive der Anschaffung am Anfang. Er sagt: So viel reicher bist du in heutigem Geld, verglichen mit dem Anlegen zum Kalkulationszins.</p>",
+    "bild": "bm_zins",
+    "bildtext": "Jede Zahlung wird auf heute zurückgerechnet",
+    "denkfrage": "Der Kapitalwert ist genau 0. Machst du Verlust?",
+    "antwort": "Nein. Du bekommst dein Geld zurück und genau den Zins, den du verlangt hast. Es ist nur nicht besser als die andere Anlage.",
+    "quelle": "BPM Kap. 5, Folie 329–344"
+   },
+   "karten": [
+    {
+     "frage": "Formel: Auf- und Abzinsen",
+     "antwort": [
+      "<p class=\"formel\">Aufzinsen: K<sub>n</sub> = K<sub>0</sub> · (1 + i)<sup>n</sup></p>",
+      "<p class=\"formel\">Abzinsen: K<sub>0</sub> = K<sub>n</sub> / (1 + i)<sup>n</sup></p>"
+     ],
+     "warum": "In die Zukunft wächst Geld, also malnehmen. Zurück nach heute schrumpft es, also teilen.",
+     "quelle": "BPM Kap. 5, Folie 330",
+     "merke": "<b>Auf</b> geht es rauf, <b>ab</b> geht es runter."
+    },
+    {
+     "frage": "Wie rechnest du einen Kapitalwert Schritt für Schritt?",
+     "antwort": [
+      "1. Zahlungsreihe aufstellen: pro Jahr <b>Einzahlung − Auszahlung</b>",
+      "2. t = 0 ist die Anschaffung, <b>negativ</b> und ohne Abzinsen",
+      "3. Im letzten Jahr den <b>Restwert</b> dazuzählen",
+      "4. Jede Zahl durch (1 + i)<sup>t</sup> teilen",
+      "5. Alles addieren"
+     ],
+     "warum": "Die Formel bekommst du in der Übungsklausur gestellt. Punkte verlierst du beim Aufstellen der Zahlungsreihe.",
+     "quelle": "BPM Kap. 5, Folie 334–339"
+    },
+    {
+     "frage": "Wie deutest du den Kapitalwert?",
+     "antwort": [
+      "<b>größer 0:</b> durchführen",
+      "<b>gleich 0:</b> egal, nur der Kalkulationszins wird verdient",
+      "<b>kleiner 0:</b> ablehnen",
+      "Bei mehreren: den <b>höchsten</b> positiven nehmen"
+     ],
+     "warum": "Schreib in der Klausur immer den Antwortsatz mit Entscheidung dazu.",
+     "quelle": "BPM Kap. 5, Folie 340–341"
+    },
+    {
+     "frage": "Was gehört <b>nicht</b> in die Zahlungsreihe?",
+     "antwort": [
+      "<b>Abschreibungen</b>, denn es fließt kein Geld",
+      "<b>Zinsen</b> für den Kredit, denn sie stecken schon im Kalkulationszins"
+     ],
+     "warum": "Sonst würdest du die Anschaffung oder die Zinsen doppelt zählen.",
+     "quelle": "BPM Kap. 5, Folie 334, 343",
+     "merke": "Frag immer: <b>Bewegt sich das Bankkonto?</b> Und bei Zinsen: Steckt es schon im i?"
+    },
+    {
+     "frage": "Was spricht für und gegen die Kapitalwertmethode?",
+     "antwort": [
+      "Für: beachtet <b>alle Zahlungen</b> und ihren <b>Zeitpunkt</b>",
+      "Gegen: Zahlungen sind <b>geschätzt</b>",
+      "Gegen: Der <b>Zinssatz</b> ist gewählt und entscheidet mit"
+     ],
+     "warum": "Ein höherer Zins drückt vor allem späte Zahlungen. So kann dieselbe Investition kippen.",
+     "quelle": "BPM Kap. 5, Folie 344"
+    }
+   ],
+   "aufgaben": [
+    {
+     "typ": "zufall",
+     "name": "kapitalwert",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 335–341"
+    },
+    {
+     "typ": "mehrere",
+     "frage": "<p>Was nimmst du in die Zahlungsreihe auf?</p>",
+     "optionen": [
+      [
+       "Abschreibungen",
+       false
+      ],
+      [
+       "Kaufpreis der Maschine",
+       true
+      ],
+      [
+       "Zinsen für den Bankkredit",
+       false
+      ],
+      [
+       "Erlöse aus den Produkten",
+       true
+      ],
+      [
+       "Löhne für die Bedienung",
+       true
+      ],
+      [
+       "Verkaufserlös am Ende",
+       true
+      ]
+     ],
+     "loesung": "<p>Alles, was das Konto bewegt. Zinsen sind die Ausnahme: Sie stecken im Kalkulationszins.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 334, 343"
+    }
+   ]
+  }
+ ]
+}
