@@ -111,11 +111,6 @@
    ],
    "aufgaben": [
     {
-     "typ": "zufall",
-     "name": "liquiditaet",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 1, Folie 45"
-    },
-    {
      "typ": "auswahl",
      "frage": "<p>Eine Bäckerei schafft doppelt so viele Brote pro Stunde wie die Konkurrenz, verkauft sie aber unter den Kosten. Was stimmt?</p>",
      "optionen": [
@@ -182,11 +177,6 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "renditen",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 1, Folie 43–44"
-    },
     {
      "typ": "reihenfolge",
      "frage": "<p>Sortiere von der kleinsten zur größten Zahl. Alle Posten sind positiv.</p>",

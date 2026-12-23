@@ -71,31 +71,6 @@
    ],
    "aufgaben": [
     {
-     "typ": "offen",
-     "frage": "<p>Firma Nord verlangt 2.850 € und hat 9 % Marktanteil. Der Markt liegt im Schnitt bei 3.000 €. Nord: Technologieindex 98, Werbung 2 Mio. €, Vertrieb 100 Leute. Durchschnitt der anderen: Technologieindex 108, Werbung 7 Mio. €, Vertrieb 105 Leute. Erkläre, warum der Marktanteil niedrig ist.</p>",
-     "punkte": 4,
-     "musterloesung": "<p>Am Preis liegt es nicht, er ist sogar niedriger als im Durchschnitt.</p><p><b>Technologie:</b> 98 liegt unter 100. Das Gerät gilt als nicht marktreif, und der Abstand zu 108 ist groß.</p><p><b>Werbung:</b> 2 statt 7 Mio. €. So wenig nimmt der Kunde kaum wahr. Das günstige Angebot bleibt unbekannt.</p><p>Der Vertrieb ist fast gleich groß und erklärt den Unterschied nicht.</p>",
-     "raster": [
-      [
-       "Preis ausgeschlossen",
-       1
-      ],
-      [
-       "Technologieindex unter 100 = nicht marktreif",
-       1
-      ],
-      [
-       "Werbung viel niedriger als bei den anderen",
-       1
-      ],
-      [
-       "Wirkung auf die Nachfrage erklärt",
-       1
-      ]
-     ],
-     "quelle": "Aufbau wie MSIM-Teilprüfung 2023, Aufgabe 6, eigene Zahlen"
-    },
-    {
      "typ": "ordnen",
      "frage": "<p>Welches P ist betroffen?</p>",
      "gruppen": [
@@ -191,11 +166,6 @@
    ],
    "aufgaben": [
     {
-     "typ": "zufall",
-     "name": "instandhaltung",
-     "quelle": "Eigene Zahlen, Weg wie MSIM-Teilprüfung 2023, Aufgabe 4"
-    },
-    {
      "typ": "mehrere",
      "frage": "<p>Was verändert die Kapazität der <b>Fertigungsanlagen</b>?</p>",
      "optionen": [
@@ -222,11 +192,6 @@
      ],
      "loesung": "<p>Die fünf Hebel: Investition, Desinvestition, Instandhaltung, Rationalisierung, Überstunden.</p>",
      "quelle": "TOPSIM-Handbuch, S. 19"
-    },
-    {
-     "typ": "zufall",
-     "name": "kapazitaet",
-     "quelle": "Eigene Zahlen, Weg wie TOPSIM-Handbuch, S. 20–21"
     }
    ]
   },
@@ -283,11 +248,6 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "personal",
-     "quelle": "Eigene Zahlen, Weg wie MSIM-Teilprüfung 2023, Aufgabe 2"
-    },
     {
      "typ": "ordnen",
      "frage": "<p>Wie wirkt die Maßnahme auf die <b>Fehlzeiten</b>?</p>",
@@ -351,16 +311,43 @@
       "Grundproduktivität <b>50</b> Geräte je Person",
       "Überstunden höchstens <b>10 %</b>"
      ],
-     "warum": "Diese Zahlen brauchst du beim Rechnen. Sie stehen nicht unbedingt in der Aufgabe.°",
+     "warum": "Diese Zahlen brauchst du in der Klausur beim Rechnen. Sie stehen nicht unbedingt in der Aufgabe.°",
      "quelle": "TOPSIM-Handbuch, S. 26, 31–32",
      "merke": "<b>40, 50, 500.000, 10</b>: Schreib sie einmal auf einen Zettel an den Kühlschrank."
     }
    ],
    "aufgaben": [
     {
-     "typ": "zufall",
-     "name": "zahlungsziel",
-     "quelle": "Eigene Zahlen, Weg wie TOPSIM-Handbuch, S. 28"
+     "typ": "ordnen",
+     "frage": "<p>Wirkt es sofort oder erst in der nächsten Periode?</p>",
+     "gruppen": [
+      "Sofort",
+      "Nächste Periode"
+     ],
+     "eintraege": [
+      [
+       "80 % vom normalen Umsatz kommen in die Kasse",
+       0
+      ],
+      [
+       "20 % vom normalen Umsatz kommen in die Kasse",
+       1
+      ],
+      [
+       "Der Großabnehmer zahlt",
+       0
+      ],
+      [
+       "Das neue Rating ändert deinen Zins",
+       1
+      ],
+      [
+       "Die Ausschreibung wird bezahlt",
+       0
+      ]
+     ],
+     "loesung": "<p>Nur die normalen Kunden zahlen zum Teil später. Auch das Rating wirkt erst eine Periode später.</p>",
+     "quelle": "TOPSIM-Handbuch, S. 28, 30"
     }
    ]
   },
@@ -420,9 +407,42 @@
    ],
    "aufgaben": [
     {
-     "typ": "zufall",
-     "name": "planspiel",
-     "quelle": "Eigene Zahlen, Weg wie MSIM-Teilprüfung 2023, Aufgabe 3"
+     "typ": "ordnen",
+     "frage": "<p>In welche Kennzahl gehört das?</p>",
+     "gruppen": [
+      "Umsatz&shy;rendite",
+      "EK-Rendite",
+      "Unterneh&shy;menswert",
+      "Shareholder Earnings"
+     ],
+     "eintraege": [
+      [
+       "Betriebsergebnis",
+       0
+      ],
+      [
+       "Eigenkapital der Vorperiode",
+       1
+      ],
+      [
+       "Anzahl der Aktien",
+       2
+      ],
+      [
+       "Dividenden",
+       3
+      ],
+      [
+       "Periodenüberschuss",
+       1
+      ],
+      [
+       "Kurssteigerung",
+       3
+      ]
+     ],
+     "loesung": "<p>Betriebsergebnis durch Umsatz, Periodenüberschuss durch altes Eigenkapital, Kurs mal Aktien, Dividende plus Kurssteigerung.</p>",
+     "quelle": "TOPSIM-Handbuch, S. 31–32"
     }
    ]
   }

@@ -21,7 +21,7 @@ const sperren = (el) => el.querySelectorAll("button, input, textarea").forEach((
 
 // Eingetippte Zahl lesen. Erlaubt sind "1.234,5", "1234,5", "0.5" und ein €-Zeichen. Leer oder Unsinn -> NaN
 function zahlLesen(text) {
-  let t = text.replace(/[\s€]/g, "").replace("−", "-");
+  let t = text.replace(/[\s€]/g, "");
   if (!t) return NaN;
   if (t.includes(",")) t = t.replace(/\./g, "").replace(",", ".");
   else if (/^-?\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, ""); // 1.234 ist hier Tausend, nicht 1,234
@@ -30,17 +30,9 @@ function zahlLesen(text) {
 // Kleine Rundungsfehler sind erlaubt. Bei ganzen Zahlen zählt alles, was gerundet stimmt.
 const zahlStimmt = (text, f) => Math.abs(zahlLesen(text) - f.ergebnis) <= (f.toleranz ?? (Number.isInteger(f.ergebnis) ? 0.4 : 0.006));
 
-// Eingabezeile für eine Zahl. Kann das Ergebnis negativ sein (f.vorzeichen), steht links im Feld ein ±-Knopf,
-// denn die Zahlentastatur vom iPhone hat kein Minus.
+// Eingabezeile für eine Zahl
 const zahlFeld = (f, i) => `<label class="zahlfeld"><span>${f.name}</span>
-  <span class="zahl-eingabe">${f.vorzeichen ? `<button type="button" class="plusminus" aria-label="Vorzeichen wechseln">±</button>` : ""}<input class="eingabe" data-zahl="${i}" inputmode="decimal" autocomplete="off"></span><span class="leise">${f.einheit || ""}</span></label>`;
-// Schaltet alle ±-Knöpfe in einem Feld der Seite ein
-const plusMinusEinschalten = (el) => el.querySelectorAll(".plusminus").forEach((b) => (b.onclick = (e) => {
-  e.preventDefault(); // sonst springt der Klick wegen des <label> noch einmal ins Eingabefeld
-  const eingabe = b.parentElement.querySelector("input");
-  eingabe.value = /^[-−]/.test(eingabe.value) ? eingabe.value.slice(1) : `-${eingabe.value}`;
-  eingabe.focus();
-}));
+  <input class="eingabe" data-zahl="${i}" inputmode="decimal" autocomplete="off"><span class="leise">${f.einheit || ""}</span></label>`;
 // Färbt ein Zahlenfeld grün oder rot und schreibt bei einem Fehler die richtige Zahl darunter
 function zahlFeldPruefen(el, f, i) {
   const eingabe = el.querySelector(`[data-zahl="${i}"]`);
@@ -151,7 +143,6 @@ const TYPEN = {
   // Rechenaufgabe mit einem oder mehreren Zahlenfeldern
   rechnen(el, a, fertig) {
     el.innerHTML = a.felder.map(zahlFeld).join("");
-    plusMinusEinschalten(el);
     pruefKnopf(el, () => {
       const offen = zahlenFehlen(el);
       if (offen) return offen === 1 ? "In einem Feld fehlt noch eine Zahl." : `In ${offen} Feldern fehlt noch eine Zahl.`;

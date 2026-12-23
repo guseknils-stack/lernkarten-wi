@@ -2,7 +2,7 @@
  "nr": 4,
  "titel": "Marketing",
  "herkunft": "BPM Kapitel 4",
- "kern": "Erst Begriffe und Modelle, dann zwei Themen zum Rechnen: Elastizität und Cournot. Die Formel der Preiselastizität steht in der Formelsammlung der Übungsklausur, die Cournot-Bedingung nicht.",
+ "kern": "Erst Begriffe und Modelle, dann die Regeln zu Elastizität und Cournot. Die Formel der Preiselastizität steht in der Formelsammlung der Übungsklausur, die Cournot-Bedingung nicht.",
  "lernziele": [
   {
    "titel": "Verkäufermarkt, Käufermarkt, Marketing-Mix",
@@ -491,11 +491,6 @@
    ],
    "aufgaben": [
     {
-     "typ": "zufall",
-     "name": "elastizitaet",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 215–222"
-    },
-    {
      "typ": "mehrere",
      "frage": "<p>Welche Aussagen stimmen?</p>",
      "optionen": [
@@ -575,11 +570,6 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "cournot",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 4, Folie 232–234"
-    },
     {
      "typ": "reihenfolge",
      "frage": "<p>Bring die Schritte zum Cournotschen Punkt in die Reihenfolge.</p>",

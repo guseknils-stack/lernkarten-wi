@@ -158,12 +158,8 @@ code { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-si
 .option small { display: block; margin-top: 4px; color: var(--leise); font-size: 14px; }
 .hinweis { font-size: 15px; margin: 4px 0 8px; } .hinweis:empty { margin: 0; }
 .hinweis.nok { color: #f08a8a; }
-.zahlfeld { display: grid; grid-template-columns: minmax(0, 1fr) 120px 62px; gap: 10px; align-items: center; margin: 8px 0; }
+.zahlfeld { display: grid; grid-template-columns: 1fr 120px 62px; gap: 10px; align-items: center; margin: 8px 0; }
 .zahlfeld .eingabe { padding: 10px; text-align: right; }
-.zahlfeld > span:first-child { hyphens: auto; overflow-wrap: break-word; }
-.zahl-eingabe { position: relative; }
-.plusminus { position: absolute; left: 4px; top: 4px; bottom: 4px; width: 36px; border: 0; border-radius: 9px; background: var(--akzent-hell); color: var(--akzent); font: inherit; font-size: 20px; cursor: pointer; }
-.plusminus + .eingabe { padding-left: 42px; }
 .eingabe.richtig { border-color: var(--gruen); } .eingabe.falsch { border-color: var(--rot); }
 .paare { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); column-gap: 18px; }
 .paare .zahlfeld { grid-template-columns: 1fr 90px; } .paare .zahlfeld .leise { display: none; }

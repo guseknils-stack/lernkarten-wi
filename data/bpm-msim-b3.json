@@ -2,7 +2,7 @@
  "nr": 3,
  "titel": "Strategisches Management",
  "herkunft": "BPM Kapitel 3",
- "kern": "Hier geht es um Modelle mit festen Bausteinen: Matrizen, Listen, Abkürzungen. Rechnen musst du kaum.",
+ "kern": "Hier geht es um Modelle mit festen Bausteinen: Matrizen, Listen, Abkürzungen.",
  "lernziele": [
   {
    "titel": "Leitbild und SMARTe Ziele",
@@ -374,11 +374,6 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "marktanteil",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 3, Folie 120–121"
-    },
     {
      "typ": "offen",
      "frage": "<p>Erkläre die BCG-Matrix: Aufbau, Idee und wie man sie anwendet.</p>",

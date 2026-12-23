@@ -2,7 +2,7 @@
  "nr": 6,
  "titel": "Kosten- und Leistungsrechnung",
  "herkunft": "BPM Kapitel 6",
- "kern": "Hier steckt das meiste Rechnen im BPM-Teil. Die Schemata und Formeln dieses Blocks stehen <b>nicht</b> in der Formelsammlung der Übungsklausur. Ausnahme: zwei Abschreibungsformeln.",
+ "kern": "Hier gibt es die meisten Schemata und Formeln. Sie stehen <b>nicht</b> in der Formelsammlung der Übungsklausur. Ausnahme: zwei Abschreibungsformeln.",
  "lernziele": [
   {
    "titel": "Auszahlung, Ausgabe, Aufwand, Kosten",
@@ -362,14 +362,37 @@
    ],
    "aufgaben": [
     {
-     "typ": "zufall",
-     "name": "fifo",
+     "typ": "ordnen",
+     "frage": "<p>Welches Verfahren ist gemeint?</p>",
+     "gruppen": [
+      "FIFO",
+      "LIFO",
+      "Durchschnitt"
+     ],
+     "eintraege": [
+      [
+       "Das älteste Material geht zuerst raus",
+       0
+      ],
+      [
+       "Das zuletzt gekaufte Material geht zuerst raus",
+       1
+      ],
+      [
+       "Jedes Stück bekommt denselben Mischpreis",
+       2
+      ],
+      [
+       "Preise steigen: hier ist der Gewinn am höchsten",
+       0
+      ],
+      [
+       "Preise steigen: hier ist der Lagerwert am kleinsten",
+       1
+      ]
+     ],
+     "loesung": "<p>FIFO: Altes zuerst. LIFO: Neues zuerst. Bei steigenden Preisen ist alt gleich billig, deshalb sind bei FIFO die Kosten klein und der Gewinn groß.</p>",
      "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 402–404"
-    },
-    {
-     "typ": "zufall",
-     "name": "lager",
-     "quelle": "Eigene Zahlen, Weg wie TOPSIM-Handbuch, S. 17"
     }
    ]
   },
@@ -425,11 +448,6 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "abschreibung",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 410–413"
-    },
     {
      "typ": "ordnen",
      "frage": "<p>Woran erkennst du das Verfahren?</p>",
@@ -521,11 +539,6 @@
    ],
    "aufgaben": [
     {
-     "typ": "zufall",
-     "name": "kalkulation",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 450"
-    },
-    {
      "typ": "reihenfolge",
      "frage": "<p>Bring die Zwischensummen in die richtige Reihenfolge.</p>",
      "eintraege": [
@@ -608,11 +621,6 @@
    ],
    "aufgaben": [
     {
-     "typ": "zufall",
-     "name": "gkv",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 457–465"
-    },
-    {
      "typ": "ordnen",
      "frage": "<p>Zu welchem Verfahren gehört das Merkmal?</p>",
      "gruppen": [
@@ -650,8 +658,8 @@
     "text": "<p>Von jedem verkauften Stück bleibt nach Abzug der variablen Kosten etwas übrig. Das ist der <b>Deckungsbeitrag</b> je Stück. Er hilft, die Fixkosten zu decken.</p><p>Sind alle Fixkosten gedeckt, bist du am <b>Break-even-Punkt</b>: Gewinn genau null. Ab dem nächsten Stück verdienst du Geld.</p><p>Beispiel: Preis 10 €, variable Kosten 6 €, Fixkosten 2.000 €. Jedes Stück bringt 4 €. Du brauchst 2.000 / 4 = 500 Stück.</p>",
     "bild": "bm_breakeven",
     "bildtext": "Wo Umsatz und Kosten sich treffen, ist der Gewinn null",
-    "denkfrage": "Der Preis sinkt von 10 € auf 9 €, also um 10 %. Steigt die Break-even-Menge auch um 10 %?",
-    "antwort": "Nein, viel stärker. Der Deckungsbeitrag fällt von 4 € auf 3 €. Du brauchst 2.000 / 3 = 667 Stück, das sind ein Drittel mehr.",
+    "denkfrage": "Der Preis sinkt nur ein wenig. Warum steigt die Break-even-Menge trotzdem stark?",
+    "antwort": "Die variablen Kosten bleiben gleich. Der ganze Preisverlust geht also vom kleinen Deckungsbeitrag ab. Der schrumpft prozentual viel stärker als der Preis.",
     "quelle": "BPM Kap. 6, Folie 466–488"
    },
    "karten": [
@@ -705,11 +713,6 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "breakeven",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 6, Folie 475–482"
-    },
     {
      "typ": "offen",
      "frage": "<p>Erkläre den Begriff Break-even-Punkt. Nenne zwei Fragen, die man damit beantworten kann, und beschreibe, wo er in der Zeichnung liegt.</p>",

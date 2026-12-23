@@ -7,9 +7,9 @@
 export const zahl = (x, stellen = 2) => Number(x.toFixed(stellen)).toLocaleString("de-DE", { maximumFractionDigits: stellen });
 const euro = (x) => `${zahl(x)}\u00a0€`;
 // Ein zufälliger Eintrag aus einer Liste
-export const wahl = (liste) => liste[Math.floor(Math.random() * liste.length)];
+const wahl = (liste) => liste[Math.floor(Math.random() * liste.length)];
 // Zufallszahl von "von" bis "bis" in festen Schritten, z. B. wuerfeln(50, 400, 50) -> 50, 100, … 400
-export const wuerfeln = (von, bis, schritt = 1) => von + schritt * Math.floor(Math.random() * ((bis - von) / schritt + 1));
+const wuerfeln = (von, bis, schritt = 1) => von + schritt * Math.floor(Math.random() * ((bis - von) / schritt + 1));
 const summeVon = (liste) => liste.reduce((s, x) => s + x, 0);
 
 // ---------- Entfernungen ----------

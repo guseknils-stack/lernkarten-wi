@@ -5,7 +5,7 @@
  "name": "Block",
  "buchstaben": true,
  "suchbeispiel": "Break-even",
- "hinweis": "Hier ist nur der Teil, den du <b>auswendig</b> können musst: Begriffe, Formeln, Schemata. Das ersetzt nicht das Rechnen auf Papier. Die Reihenfolge folgt den Unterlagen: erst BPM Kapitel 1 bis 6, dann MSIM Teil A bis C.",
+ "hinweis": "Hier ist nur der Teil, den du <b>auswendig</b> können musst: Begriffe, Formeln, Schemata. Rechnen übst du extra. Die Reihenfolge folgt den Unterlagen: erst BPM Kapitel 1 bis 6, dann MSIM Teil A bis C.",
  "vorlesungen": [
   "data/bpm-msim-b1.json",
   "data/bpm-msim-b2.json",

@@ -145,10 +145,10 @@
      "merke": "Schau, welche Seiten betroffen sind: <b>eine</b> Seite = Tausch, <b>beide</b> = länger oder kürzer."
     },
     {
-     "frage": "Pensionsrückstellung über 30.000 €: Was ändert sich?",
+     "frage": "Eine Pensionsrückstellung wird gebildet: Was ändert sich?",
      "antwort": [
-      "GuV: Betriebsergebnis <b>−30.000</b>, Jahresüberschuss <b>−30.000</b>",
-      "Bilanz: Eigenkapital <b>−30.000</b>, Rückstellungen (Fremdkapital) <b>+30.000</b>",
+      "GuV: Betriebsergebnis und Jahresüberschuss <b>sinken</b>",
+      "Bilanz: Eigenkapital <b>sinkt</b>, Rückstellungen (Fremdkapital) <b>steigen</b> um denselben Betrag",
       "Aktiva: <b>nichts</b>, es fließt kein Geld"
      ],
      "warum": "Du versprichst heute etwas, das du später zahlst. Der Aufwand gehört trotzdem in dieses Jahr.",
@@ -156,10 +156,11 @@
      "merke": "Eine Rückstellung ist ein <b>Versprechen</b>, keine Zahlung."
     },
     {
-     "frage": "Verkauf über dem Lagerwert: Ware für 40.000 € im Lager, bar verkauft für 55.000 €.",
+     "frage": "Ware wird bar über ihrem Lagerwert verkauft: Was ändert sich?",
      "antwort": [
-      "Kasse <b>+55.000</b>, Vorräte <b>−40.000</b>",
-      "Eigenkapital <b>+15.000</b>, Betriebsergebnis <b>+15.000</b>"
+      "Kasse steigt um den <b>Verkaufspreis</b>",
+      "Vorräte sinken um den <b>Lagerwert</b>",
+      "Eigenkapital und Betriebsergebnis steigen um den <b>Unterschied</b>"
      ],
      "warum": "Nur der Unterschied ist Gewinn. Der Rest war schon vorher dein Vermögen, nur in anderer Form.",
      "quelle": "MSIM Modul 2b, Folie 27–29"
@@ -215,36 +216,6 @@
      ],
      "loesung": "<p>Kundenrechnung: Aus der Forderung wird Bankguthaben, beides Aktiva. Der Gewinn war schon beim Verkauf da.</p>",
      "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 2b, Folie 10–18"
-    },
-    {
-     "typ": "zufall",
-     "name": "vorfaelle",
-     "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 2b, Folie 27–29"
-    },
-    {
-     "typ": "offen",
-     "frage": "<p>Zeige, wie die Vorfälle Bilanz und GuV verändern: a) 12.000 € werden bar von der Bank geholt. b) Ein Darlehen über 40.000 € wird per Überweisung getilgt. c) Für Pensionen werden 15.000 € zurückgestellt.</p>",
-     "punkte": 7,
-     "musterloesung": "<ul><li><b>a)</b> Kasse +12.000, Bank −12.000. Aktivtausch, keine GuV.</li><li><b>b)</b> Bank −40.000, Verbindlichkeiten −40.000. Bilanzverkürzung, keine GuV.</li><li><b>c)</b> Rückstellungen +15.000, Eigenkapital −15.000, in der GuV Betriebsergebnis −15.000.</li></ul>",
-     "raster": [
-      [
-       "a) Kasse + und Bank −, mit Betrag",
-       2
-      ],
-      [
-       "b) Bank − und Verbindlichkeiten −, mit Betrag",
-       2
-      ],
-      [
-       "c) Rückstellungen + und Eigenkapital −",
-       2
-      ],
-      [
-       "c) Betriebsergebnis −",
-       1
-      ]
-     ],
-     "quelle": "Aufbau wie MSIM-Teilprüfung 2023, Aufgabe 1, eigene Zahlen"
     }
    ]
   },
@@ -350,9 +321,29 @@
    ],
    "aufgaben": [
     {
-     "typ": "zufall",
-     "name": "leverage",
-     "quelle": "Eigene Zahlen, Weg wie MSIM Modul 3, Folie 12–13"
+     "typ": "ordnen",
+     "frage": "<p>Du nimmst mehr Kredit auf. Was macht die Eigenkapitalrendite?</p>",
+     "gruppen": [
+      "Steigt",
+      "Bleibt gleich",
+      "Sinkt"
+     ],
+     "eintraege": [
+      [
+       "Gesamtrendite größer als Kreditzins",
+       0
+      ],
+      [
+       "Gesamtrendite gleich Kreditzins",
+       1
+      ],
+      [
+       "Gesamtrendite kleiner als Kreditzins",
+       2
+      ]
+     ],
+     "loesung": "<p>Geliehenes Geld muss mehr verdienen, als es kostet. Sonst zieht der Hebel nach unten.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Modul 3, Folie 12–13"
     }
    ]
   }

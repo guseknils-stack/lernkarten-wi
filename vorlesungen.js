@@ -13,7 +13,6 @@
 
 import { bildSVG } from "./bilder.js";
 import { aufgabeBauen } from "./touren.js";
-import { RECHNUNGEN } from "./rechnungen.js";
 import { aufgabeZeigen, GESCHAFFT_AB } from "./aufgaben.js";
 
 // ---------- Einstellungen ----------
@@ -195,8 +194,6 @@ function klausurthemen(f) {
 const ARTNAME = { verstehen: "Verstehen", karte: "Karte", aufgabe: "Aufgabe" };
 const alsKarte = (x) => ({ art: "karte", x });
 const alsAufgabe = (x) => ({ art: "aufgabe", x });
-// Zufallsaufgaben von BPM / MSIM stehen in rechnungen.js, die der Logistik in touren.js
-const fertigeAufgabe = (a) => (a.typ === "zufall" && RECHNUNGEN[a.name] ? { ...RECHNUNGEN[a.name](), quelle: a.quelle } : aufgabeBauen(a));
 
 function runde({ titel, zurueck, schritte, start = 0, ende }) {
   let pos = start;
@@ -252,7 +249,7 @@ function runde({ titel, zurueck, schritte, start = 0, ende }) {
       lesen: () => stand().notizen[a.id] || "",
       schreiben: (text) => { stand().notizen[a.id] = text; W.speichern(); },
     };
-    aufgabeZeigen(document.getElementById("aufgabe"), fertigeAufgabe(a), notiz, (wieGut) => {
+    aufgabeZeigen(document.getElementById("aufgabe"), aufgabeBauen(a), notiz, (wieGut) => {
       merken(a, wieGut >= GESCHAFFT_AB);
       document.getElementById("danach").innerHTML = `<button class="knopf" id="weiter">Weiter</button><div class="abstand"></div>
         <button class="knopf zweit" id="nochmal">${a.typ === "zufall" ? "Nochmal mit neuen Zahlen" : "Nochmal versuchen"}</button>`;

@@ -41,9 +41,29 @@
    ],
    "aufgaben": [
     {
-     "typ": "zufall",
-     "name": "maschine",
-     "quelle": "Eigene Zahlen, Weg wie MSIM Maschinenstundensatz, Folie 7–18"
+     "typ": "ordnen",
+     "frage": "<p>Welche Formel gehört wozu?</p>",
+     "gruppen": [
+      "Abschreibung",
+      "Zinsen",
+      "Stundensatz"
+     ],
+     "eintraege": [
+      [
+       "(Anschaffung − Restwert) / Nutzungsdauer",
+       0
+      ],
+      [
+       "(Anschaffung + Restwert) / 2 · Zinssatz",
+       1
+      ],
+      [
+       "Alle Maschinenkosten pro Jahr / Laufstunden",
+       2
+      ]
+     ],
+     "loesung": "<p>Minus für den Verlust, Plus und halbieren für den Durchschnitt, zum Schluss durch die Stunden.</p>",
+     "quelle": "Eigenes Beispiel, Weg wie MSIM Maschinenstundensatz, Folie 4–18"
     }
    ]
   },
@@ -52,8 +72,8 @@
    "liste": "C.3 bis C.6",
    "verstehen": {
     "text": "<p>Soll ein Produkt raus, das laut Rechnung Verlust macht? Vorsicht: In den Vollkosten steckt ein Teil der Miete. Die Miete bleibt aber, auch wenn das Produkt weg ist.</p><p>Kurzfristig zählt deshalb nur der <b>Deckungsbeitrag</b>. Ist er positiv, hilft das Produkt noch, die Fixkosten zu tragen.</p><p>Hast du zu wenig Maschinenzeit für alles, zählt der Deckungsbeitrag <b>pro Minute</b>, nicht pro Stück.</p>",
-    "denkfrage": "Produkt A bringt 30 € Deckungsbeitrag und braucht 10 Minuten. B bringt 20 € und braucht 4 Minuten. Was baust du bei knapper Zeit zuerst?",
-    "antwort": "B. Es bringt 5 € pro Minute, A nur 3 €. Bei knapper Zeit gewinnt, wer die Minute am besten nutzt.",
+    "denkfrage": "Zwei Produkte bringen gleich viel Deckungsbeitrag pro Stück. Eines blockiert die Maschine doppelt so lange. Was baust du bei knapper Zeit zuerst?",
+    "antwort": "Das schnellere. Es bringt pro Minute doppelt so viel. Bei knapper Zeit gewinnt, wer die Minute am besten nutzt.",
     "quelle": "MSIM Teilkosten, Folie 2–22"
    },
    "karten": [
@@ -98,25 +118,20 @@
    ],
    "aufgaben": [
     {
-     "typ": "zufall",
-     "name": "engpass",
-     "quelle": "Eigene Zahlen, Weg wie MSIM Teilkosten, Folie 13–14"
-    },
-    {
      "typ": "auswahl",
-     "frage": "<p>Ein Produkt hat Vollkosten von 52 €, variable Kosten von 35 € und einen Preis von 45 €. Die Fabrik ist nicht ausgelastet. Was machst du kurzfristig?</p>",
+     "frage": "<p>Der Preis eines Produkts liegt über den variablen Kosten, aber unter den Vollkosten. Die Fabrik ist nicht ausgelastet. Was machst du kurzfristig?</p>",
      "optionen": [
       [
-       "Weiter produzieren",
-       "Genau. Jedes Stück bringt 10 € für die Fixkosten."
+       "Weiter verkaufen",
+       "Genau. Jedes Stück bringt noch einen positiven Deckungsbeitrag und hilft, die Fixkosten zu tragen."
       ],
       [
        "Sofort streichen",
-       "Dann fehlen 10 € pro Stück, die Fixkosten bleiben aber."
+       "Nein. Die Fixkosten bleiben auch ohne das Produkt. Dir fehlt dann nur sein Deckungsbeitrag."
       ],
       [
-       "Egal, der Gewinn ändert sich nicht",
-       "Doch. Ohne das Produkt wird der Verlust größer."
+       "Die Fixkosten auf andere Produkte verschieben",
+       "Nein. Dadurch ändert sich nur die Verteilung auf dem Papier, nicht der Gewinn."
       ]
      ],
      "quelle": "Eigenes Beispiel, Weg wie MSIM Teilkosten, Folie 2–5"
@@ -173,11 +188,6 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "ewigerente",
-     "quelle": "Eigene Zahlen, Weg wie MSIM Investitionsrechnung, Folie 54"
-    },
     {
      "typ": "ordnen",
      "frage": "<p>Was wird gesucht?</p>",
@@ -269,11 +279,6 @@
      ],
      "loesung": "<p>Alle: Dreifach. Eine: Sensitivität. Null setzen: kritischer Wert.</p>",
      "quelle": "Eigenes Beispiel, Weg wie MSIM Investitionsrechnung, Folie 70–83"
-    },
-    {
-     "typ": "zufall",
-     "name": "kritisch",
-     "quelle": "Eigene Zahlen, Weg wie MSIM Investitionsrechnung, Folie 81–83"
     }
    ]
   }

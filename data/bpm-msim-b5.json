@@ -166,8 +166,8 @@
    "liste": "5.4 und C.8",
    "verstehen": {
     "text": "<p>Statisch heißt: Du schaust auf <b>ein typisches Jahr</b> und ignorierst, wann das Geld fließt. Es gibt vier Verfahren. Jedes nächste braucht man, wenn beim vorigen etwas nicht mehr vergleichbar ist:</p><ol><li><b>Kosten</b> vergleichen, wenn die Erlöse gleich sind.</li><li><b>Gewinn</b> vergleichen, wenn die Erlöse verschieden sind.</li><li><b>Rentabilität</b> vergleichen, wenn auch der Kapitaleinsatz verschieden ist.</li><li><b>Amortisation:</b> Wann ist das Geld wieder da?</li></ol>",
-    "denkfrage": "Maschine A bringt 5.000 € Gewinn, B 6.000 €. Warum kann A trotzdem besser sein?",
-    "antwort": "Wenn A viel weniger Kapital braucht. 5.000 € aus 25.000 € sind 20 %, 6.000 € aus 60.000 € nur 10 %. Dafür gibt es die Rentabilität.",
+    "denkfrage": "Maschine B bringt etwas mehr Gewinn als A. Warum kann A trotzdem besser sein?",
+    "antwort": "Wenn A viel weniger Kapital braucht. Dann verdient jeder eingesetzte Euro bei A mehr. Dafür gibt es die Rentabilität.",
     "quelle": "BPM Kap. 5, Folie 310–327; MSIM Investitionsrechnung, Folie 7–23"
    },
    "karten": [
@@ -214,11 +214,6 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "statisch",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 313–326"
-    },
     {
      "typ": "auswahl",
      "frage": "<p>Zwei Maschinen bringen <b>gleiche Erlöse</b>, kosten aber unterschiedlich viel im Betrieb. Welches Verfahren reicht?</p>",
@@ -308,11 +303,6 @@
     }
    ],
    "aufgaben": [
-    {
-     "typ": "zufall",
-     "name": "kapitalwert",
-     "quelle": "Eigenes Beispiel, Weg wie BPM Kap. 5, Folie 335–341"
-    },
     {
      "typ": "mehrere",
      "frage": "<p>Was nimmst du in die Zahlungsreihe auf?</p>",

@@ -7,7 +7,7 @@ Kostenlose Karteikarten-Web-App (PWA) fürs Studium. Läuft offline und lässt s
 - **PaukBär:** Sein Trainingsfortschritt steigt pro Trainingstag (Tagesziel: 15 Minuten Lernzeit am Tag, alle Fächer zusammen) um 1, bis er nach 22 Tagen voll entwickelt ist. Ein verpasster Tag kostet 3 (nicht unter 0), danach 1 pro Tag bis -10 (dann ist er krank). Dazu gibt es eine goldene Sonnenbrille, wenn in einem Klausurfach die Hälfte der Lernziele grün ist, und eine Goldkette, wenn dort alle grün sind. Wer beides schon im früheren Kurztest verdient hat, behält es. Der **Trainingskalender** zeigt trainierte und verpasste Tage.
 - **Bilder** sind in `bilder.js` als SVG gezeichnet. Ein Lernziel zeigt ein Bild, wenn unter `verstehen` das Feld `bild` steht.
 - **Klausurfächer** (`vorlesungen.js`): Logistik ist nach Vorlesungen gegliedert, BPM / MSIM nach Blöcken. Darin gibt es Lernziele mit drei Schritten: Verstehen, Lernkarten, Aufgaben. „Wiederholen“ zeigt Karten nach 1, 4 und 10 Tagen wieder. „Nur Themen aus alten Klausuren“ zeigt alle Lernziele mit 🎯.
-- **BPM / MSIM** enthält nur den Teil, den man auswendig können muss: Begriffe, Formeln, Schemata. Die Lernziele sind aus den Unterlagen abgeleitet.
+- **BPM / MSIM** enthält nur den Teil, den man auswendig können muss: Begriffe, Formeln, Schemata. Rechenaufgaben gehören hier nicht hinein, die übt Nils getrennt. Die Lernziele sind aus den Unterlagen abgeleitet.
 
 ## Neues Klausurfach anlegen
 
@@ -33,9 +33,9 @@ Jedes Lernziel hat `verstehen` (Text, Bild aus `bilder.js`, Denkfrage, Antwort),
 | `mehrere` | mehrere richtige Antworten wählen | `optionen`: [Text, true/false] |
 | `auswahl` | eine richtige Antwort wählen | `optionen`: [Text, Begründung], richtige zuerst |
 | `reihenfolge` | Begriffe sortieren | `eintraege` in der richtigen Reihenfolge |
-| `rechnen` | Zahlen eintragen | `felder`: `name`, `einheit`, `ergebnis`, `toleranz`, `vorzeichen` (±-Knopf, wenn das Ergebnis negativ sein kann) |
+| `rechnen` | Zahlen eintragen | `felder`: `name`, `einheit`, `ergebnis`, `toleranz` |
 | `offen` | selbst schreiben, dann Punkte ankreuzen | `punkte`, `musterloesung`, `raster`: [Text, Punkte] |
-| `zufall` | Aufgabe mit immer neuen Zahlen | `name` einer Funktion aus `RECHNUNGEN` in `rechnungen.js` oder `ZUFALL` in `touren.js` |
+| `zufall` | Aufgabe mit immer neuen Zahlen | `name` einer Funktion aus `ZUFALL` in `touren.js` |
 | `netz` | Tour auf einer festen Karte planen | `netz`, `verfahren`, `lager`, beim Sweep `erster` |
 
 **Wichtig:** Neue Karten und Aufgaben immer hinten anhängen. Der Lernfortschritt hängt an der Position, z. B. `vl2-3-k1` = VL 2, Lernziel 3, Karte 1.
